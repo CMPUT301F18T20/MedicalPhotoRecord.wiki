@@ -1,77 +1,77 @@
-Use case name: 1) Create or Add Medical Record
-Participating Actors: User (patient, provider)
-Goal: create a medical record and add it to a specific problem
-Trigger: User indicates they want to create a record 
-Precondition: User logged in, know what they want to put in the medical record, problem exists 
-Postcondition: Record created
-Qualities:  title, comment, date, description, geolocation, body photos, photos
-Constraints: number of photos, size of photo <  65536 bytes, number of body photos >= 2
-Includes 
-Extends 
-Related Artifacts: US 01.05.01, US 02.02.01, US 02.03.01,US 02.04.01,US 02.05.01,US 02.06.01, US 02.07.01, US 02.08.01, US 09.01.02, US 09.03.01, US 11.03.01, US 08.01.01, US 09.01.01, US 10.01.01, US 11.01.01, US 11.02.01
-Notes: offline add 
-Open Issues
-Basic flow
-User inputs geolocation, title, comment, body photos, photos
-System generates date, saves record and its details into database
-Exception
-1 User inputs violate constraint
-1.1 System rejects inputs
-1.2 Go to 1
+## Use case name: 1) Create or Add Medical Record
+* Participating Actors: User (patient, provider)
+* Goal: create a medical record and add it to a specific problem
+* Trigger: User indicates they want to create a record 
+* Precondition: User logged in, know what they want to put in the medical record, problem exists 
+* Postcondition: Record created
+* Qualities:  title, comment, date, description, geolocation, body photos, photos
+* Constraints: number of photos, size of photo <  65536 bytes, number of body photos >= 2
+* Includes: 
+* Extends: 
+* Related Artifacts: US 01.05.01, US 02.02.01, US 02.03.01,US 02.04.01,US 02.05.01,US 02.06.01, US 02.07.01, US 02.08.01, US 09.01.02, US 09.03.01, US 11.03.01, US 08.01.01, US 09.01.01, US 10.01.01, US 11.01.01, US 11.02.01
+* Notes: offline add 
+* Open Issues
+#### Basic flow
+1. User inputs geolocation, title, comment, body photos, photos
+2. System generates date, saves record and its details into database
+#### Exception
+1 User inputs violate constraint <br />
+1.1 System rejects inputs <br />
+1.2 Go to 1 <br/>
 
 
-Use case name: 2) View a Medical Record
-Participating Actors: User (patient, provider)
-Goal: Displays all details about 1 record
-Trigger: User indicates they want to view a record 
-Precondition: User logged in, user specifies specific problem, specific record,  record exists
-Postcondition: Show details about record
-Qualities:  title, comment, date, description, geolocation, body photos, photos
-Constraints
-Includes 
-Extends 
-Related Artifacts: US 01.05.01, US 02.02.01, US 02.03.01,US 02.04.01,US 02.05.01,US 02.06.01, US 02.07.01, US 02.08.01, US 09.01.02, US 09.03.01, US 11.03.01, US 11.04.01, US 10.02.01, US 09.02.01, US 10.03.01, US 11.04.01, US 02.10.01
-Notes 
-Open Issues
-Basic flow
-System displays record
-User can choose to open map or display photo
-System display map or photo according to user’s choice
-Exception
+## Use case name: 2) View a Medical Record
+* Participating Actors: User (patient, provider)
+* Goal: Displays all details about 1 record
+* Trigger: User indicates they want to view a record 
+* Precondition: User logged in, user specifies specific problem, specific record,  record exists
+* Postcondition: Show details about record
+* Qualities:  title, comment, date, description, geolocation, body photos, photos
+* Constraints:
+* Includes: 
+* Extends: 
+* Related Artifacts: US 01.05.01, US 02.02.01, US 02.03.01,US 02.04.01,US 02.05.01,US 02.06.01, US 02.07.01, US 02.08.01, US 09.01.02, US 09.03.01, US 11.03.01, US 11.04.01, US 10.02.01, US 09.02.01, US 10.03.01, US 11.04.01, US 02.10.01
+* Notes: 
+* Open Issues:
+#### Basic flow
+1. System displays record
+2. User can choose to open map or display photo
+3. System display map or photo according to user’s choice
+#### Exception
 
-Use case name: 3) Modifying Medical Record
-Participating Actors: User (patient, provider)
-Goal: changes details of a record
-Trigger: User indicates they want to create a record 
-Precondition: User logged in, know what they want to put in the medical record, problem exists, record exists  
-Postcondition: Record modified
-Qualities:  title, comment, date, description, geolocation, body photos, photos
-Constraints: number of photos, size of photo <  65536 bytes, number of body photos >= 2
-Includes 
-Extends 
-Related Artifacts: US 01.05.01, US 02.02.01, US 02.03.01,US 02.04.01,US 02.05.01,US 02.06.01, US 02.07.01, US 02.08.01, US 09.01.02, US 09.03.01, US 11.03.01,  US 11.04.01, US 10.02.01, US 09.02.01, US 07.01.01, US 08.01.01, US 09.01.01, US 10.02.01, US 10.01.01, US 11.01.01, US 11.02.01
+## Use case name: 3) Modifying Medical Record
+* Participating Actors: User (patient, provider)
+* Goal: changes details of a record
+* Trigger: User indicates they want to create a record 
+* Precondition: User logged in, know what they want to put in the medical record, problem exists, record exists  
+* Postcondition: Record modified
+* Qualities:  title, comment, date, description, geolocation, body photos, photos
+* Constraints: number of photos, size of photo <  65536 bytes, number of body photos >= 2
+* Includes: 
+* Extends: 
+* Related Artifacts: US 01.05.01, US 02.02.01, US 02.03.01,US 02.04.01,US 02.05.01,US 02.06.01, US 02.07.01, US 02.08.01, US 09.01.02, US 09.03.01, US 11.03.01,  US 11.04.01, US 10.02.01, US 09.02.01, US 07.01.01, US 08.01.01, US 09.01.01, US 10.02.01, US 10.01.01, US 11.01.01, US 11.02.01
 
-Notes: offline edit 
-Open Issues
-Basic flow
-User edits geolocation, title, comment, body photos, photos
-System saves changed record and its details into database
-Exception
-1 User inputs violate constraint
-1.1 System rejects inputs
-1.2 Go to 1
+* Notes: offline edit 
+* Open Issues:
+#### Basic flow
+1. User edits geolocation, title, comment, body photos, photos
+2. System saves changed record and its details into database
+#### Exception
+1 User inputs violate constraint <br/>
+1.1 System rejects inputs <br/>
+1.2 Go to 1 <br/>
 
 ---------------------------------------------------------------------------------
-Use case name: 4) Create or Add Problem
-Participating Actors: User (patient, provider)
-Goal: create a problem
-Trigger: User indicates they want to create a problem
-Precondition: User logged in
-Postcondition: Problem created
-Qualities:  title, date, description, number of records
-Constraints: title < 30 chars; description < 300 chars
-Includes 
-Extends 
+## Use case name: 4) Create or Add Problem
+* Participating Actors: User (patient, provider)
+* Goal: create a problem
+* Trigger: User indicates they want to create a problem
+* Precondition: User logged in
+* Postcondition: Problem created
+* Qualities:  title, date, description, number of records
+* Constraints: title < 30 chars; description < 300 chars
+* Includes:
+* Extends: 
 Related Artifacts: US 01.01.01, US 01.01.02, US 01.01.03
 Notes: offline add 
 Open Issues
@@ -84,7 +84,7 @@ Exception
 1.2 Go to 1
 
 
-Use case name: 5) View a problem
+## Use case name: 5) View a problem
 Participating Actors: User (patient, provider)
 Goal: Displays all details about 1 problem
 Trigger: User indicates they want to view a problem
@@ -102,7 +102,7 @@ System displays problem details and its records
 User can click on records to go to use case 2,3
 Exception
 
-Use case name: 6) Modifying Problem
+## Use case name: 6) Modifying Problem
 Participating Actors: User (patient, provider)
 Goal: changes details of a problem
 Trigger: User indicates they want to modify a problem
@@ -125,7 +125,7 @@ Exception
 1.1 System rejects inputs
 1.2 Go to 1
 
-Use case name: 7) Browsing Problem
+## Use case name: 7) Browsing Problem
 Participating Actors: User (patient, provider)
 Goal:see all problems of a patient
 Trigger: User indicates they want to see problems
@@ -147,7 +147,7 @@ Exception
 1 Device is offline
 1.1 System go to 1 but use offline storage instead
 
-Use case name: 8) Create a patient
+## Use case name: 8) Create a patient
 Participating Actors: Patient database, User
 Goal: create a patient profile
 Trigger: User indicates they want to create a patient profile
@@ -167,7 +167,7 @@ Exception
 1 User input duplicate user name
 1.1 Go to 1
 
-Use case name: 9) View, Modify, Delete a patient’s info
+## Use case name: 9) View, Modify, Delete a patient’s info
 Participating Actors: Patient database, User
 Goal: view, modify and delete a patient profile
 Trigger: User indicates they want to view, modify and delete a patient profile
@@ -189,7 +189,7 @@ Exception
 1.1 Go to 1
 
 
-Use case name: 10) Notification
+## Use case name: 10) Notification
 Participating Actors: System, User
 Goal: notifies user to create a new record
 Trigger: alarm
@@ -207,7 +207,7 @@ System sets off alarm, creates push notification
 User clicks on notification, go to -> user case 1
 Exception
 
-Use case name: 11) Assignment of patient
+## Use case name: 11) Assignment of patient
 Participating Actors: Care provider
 Goal: assigning patient
 Trigger: care provider indicate they want to assign a patient
