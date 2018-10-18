@@ -19,6 +19,8 @@
 1.1 System rejects inputs <br />
 1.2 Go to 1 <br/>
 
+***
+
 
 ## Use case name: 2) View a Medical Record
 * Participating Actors: User (patient, provider)
@@ -38,6 +40,8 @@
 2. User can choose to open map or display photo
 3. System display map or photo according to user’s choice
 #### Exception
+
+***
 
 ## Use case name: 3) Modifying Medical Record
 * Participating Actors: User (patient, provider)
@@ -61,7 +65,8 @@
 1.1 System rejects inputs <br/>
 1.2 Go to 1 <br/>
 
----------------------------------------------------------------------------------
+***
+
 ## Use case name: 4) Create or Add Problem
 * Participating Actors: User (patient, provider)
 * Goal: create a problem
@@ -72,158 +77,171 @@
 * Constraints: title < 30 chars; description < 300 chars
 * Includes:
 * Extends: 
-Related Artifacts: US 01.01.01, US 01.01.02, US 01.01.03
-Notes: offline add 
-Open Issues
-Basic flow
-User inputs title, description
-System generates date, saves problem and its details into database
-Exception
-1 User inputs violate constraint
-1.1 System rejects inputs
-1.2 Go to 1
+* Related Artifacts: US 01.01.01, US 01.01.02, US 01.01.03
+* Notes: offline add 
+* Open Issues
+#### Basic flow
+1. User inputs title, description
+2. System generates date, saves problem and its details into database
+#### Exception
+1 User inputs violate constraint<br/>
+1.1 System rejects inputs<br/>
+1.2 Go to 1</br>
+
+***
 
 
 ## Use case name: 5) View a problem
-Participating Actors: User (patient, provider)
-Goal: Displays all details about 1 problem
-Trigger: User indicates they want to view a problem
-Precondition: User logged in, user specifies specific problem
-Postcondition: Show details about problem and list of record
-Qualities:  title, date, description, number of records
-Constraints
-Includes 
-Extends 
-Related Artifacts: US 02.01.01
-Notes 
-Open Issues
-Basic flow
-System displays problem details and its records
-User can click on records to go to use case 2,3
-Exception
+* Participating Actors: User (patient, provider)
+* Goal: Displays all details about 1 problem
+* Trigger: User indicates they want to view a problem
+* Precondition: User logged in, user specifies specific problem
+* Postcondition: Show details about problem and list of record
+* Qualities:  title, date, description, number of records
+* Constraints:
+* Includes:
+* Extends:
+* Related Artifacts: US 02.01.01
+* Notes:
+* Open Issues:
+#### Basic flow
+1. System displays problem details and its records
+2. User can click on records to go to use case 2,3
+#### Exception
+
+***
 
 ## Use case name: 6) Modifying Problem
-Participating Actors: User (patient, provider)
-Goal: changes details of a problem
-Trigger: User indicates they want to modify a problem
-Precondition: User logged in, select problem
-Postcondition: Problem modified
-Qualities:  title, date, description, number of records
-Constraints:  title < 30 chars; description < 300 chars
-Includes 
-Extends 
-Related Artifacts: US 01.03.01, US 01.04.01, US 08.01.01
-Notes: offline edit, deletion 
-Open Issues
-Basic flow
-User edits title, date, description
-System saves changed problem and its details into database
-User could also add a record
-Go to user case 1
-Exception
-1 User inputs violate constraint
-1.1 System rejects inputs
-1.2 Go to 1
+* Participating Actors: User (patient, provider)
+* Goal: changes details of a problem
+* Trigger: User indicates they want to modify a problem
+* Precondition: User logged in, select problem
+* Postcondition: Problem modified
+* Qualities:  title, date, description, number of records
+* Constraints:  title < 30 chars; description < 300 chars
+* Includes:
+* Extends:
+* Related Artifacts: US 01.03.01, US 01.04.01, US 08.01.01
+* Notes: offline edit, deletion 
+* Open Issues
+#### Basic flow
+1. User edits title, date, description
+2. System saves changed problem and its details into database
+3. User could also add a record
+4. Go to user case 1
+#### Exception
+1 User inputs violate constraint <br/>
+1.1 System rejects inputs <br/>
+1.2 Go to 1 <br/>
+
+***
 
 ## Use case name: 7) Browsing Problem
-Participating Actors: User (patient, provider)
-Goal:see all problems of a patient
-Trigger: User indicates they want to see problems
-Precondition: User logged in
-Postcondition: See all problems related to set of patient ids
-Qualities:  
-Constraints:  
-Includes 
-Extends 
-Related Artifacts: US 07.01.01, US 01.02.01, US 04.02.01, US 04.01.01, US 04.02.01
-Notes: 
-Open Issues
-Basic flow
-System displays all problems related to set of patient ids,
-User adds query filter to narrow the search results
-System update and display all related problems
-User can choose to select a problem -> go to use cases 5,6
-Exception
-1 Device is offline
-1.1 System go to 1 but use offline storage instead
+* Participating Actors: User (patient, provider)
+* Goal:see all problems of a patient
+* Trigger: User indicates they want to see problems
+* Precondition: User logged in
+* Postcondition: See all problems related to set of patient ids
+* Qualities:  
+* Constraints:  
+* Includes:
+* Extends:
+* Related Artifacts: US 07.01.01, US 01.02.01, US 04.02.01, US 04.01.01, US 04.02.01
+* Notes: 
+* Open Issues:
+#### Basic flow
+1. System displays all problems related to set of patient ids,
+2. User adds query filter to narrow the search results
+3. System update and display all related problems
+4. User can choose to select a problem -> go to use cases 5,6
+#### Exception
+1 Device is offline <br/>
+1.1 System go to 1 but use offline storage instead <br/>
+
+***
 
 ## Use case name: 8) Create a patient
-Participating Actors: Patient database, User
-Goal: create a patient profile
-Trigger: User indicates they want to create a patient profile
-Precondition: Start the app and connect to internet
-Postcondition: Patient profile created
-Qualities:  userid, username, contact information (email address and phone number) 
-Constraints:  userid >= 8 characters, user id has to be unique
-Includes 
-Extends 
-Related Artifacts: US 03.01.01, US 03.01.02, US 03.01.03, US 07.01.01
-Notes: 
-Open Issues
-Basic flow
-User inputs username, contact information
-System generates userid, check if username does not exist -> saves patient’s info into database
-Exception
-1 User input duplicate user name
-1.1 Go to 1
+* Participating Actors: Patient database, User
+* Goal: create a patient profile
+* Trigger: User indicates they want to create a patient profile
+* Precondition: Start the app and connect to internet
+* Postcondition: Patient profile created
+* Qualities:  userid, username, contact information (email address and phone number) 
+* Constraints:  userid >= 8 characters, user id has to be unique
+* Includes 
+* Extends 
+* Related Artifacts: US 03.01.01, US 03.01.02, US 03.01.03, US 07.01.01
+* Notes: 
+* Open Issues
+#### Basic flow
+1. User inputs username, contact information
+2. System generates userid, check if username does not exist -> saves patient’s info into database
+#### Exception
+1 User input duplicate user name <br/>
+1.1 Go to 1 <br/>
+
+***
 
 ## Use case name: 9) View, Modify, Delete a patient’s info
-Participating Actors: Patient database, User
-Goal: view, modify and delete a patient profile
-Trigger: User indicates they want to view, modify and delete a patient profile
-Precondition: User logged in (patient or health provider)
-Postcondition: Patient profile viewed and edited
-Qualities:  
-Constraints:  userid >= 8 characters, user id has to be unique
-Includes 
-Extends 
-Related Artifacts: US 03.02.01, US 03.03.01, US 06.01.01
-Notes: 
-Open Issues: need to separate into view and modify/ delete
-Basic flow
-System displays profile information
-User can choose to edit profile information (only patient)
-System updates changes 
-Exception
-1 User input duplicate user name
-1.1 Go to 1
+* Participating Actors: Patient database, User
+* Goal: view, modify and delete a patient profile
+* Trigger: User indicates they want to view, modify and delete a patient profile
+* Precondition: User logged in (patient or health provider)
+* Postcondition: Patient profile viewed and edited
+* Qualities:  
+* Constraints:  userid >= 8 characters, user id has to be unique
+* Includes 
+* Extends 
+* Related Artifacts: US 03.02.01, US 03.03.01, US 06.01.01
+* Notes: 
+* Open Issues: need to separate into view and modify/ delete
+#### Basic flow
+1. System displays profile information
+2. User can choose to edit profile information (only patient)
+3. System updates changes 
+#### Exception
+1 User input duplicate user name <br/>
+1.1 Go to 1 <br/>
 
+***
 
 ## Use case name: 10) Notification
-Participating Actors: System, User
-Goal: notifies user to create a new record
-Trigger: alarm
-Precondition: specified time for alarm
-Postcondition: patient was reminded
-Qualities:  
-Constraints:  
-Includes 
-Extends 
-Related Artifacts: US 02.09.01
-Notes: 
-Open Issues: 
-Basic flow
-System sets off alarm, creates push notification
-User clicks on notification, go to -> user case 1
-Exception
+* Participating Actors: System, User
+* Goal: notifies user to create a new record
+* Trigger: alarm
+* Precondition: specified time for alarm
+* Postcondition: patient was reminded
+* Qualities:  
+* Constraints:  
+* Includes 
+* Extends 
+* Related Artifacts: US 02.09.01
+* Notes: 
+* Open Issues: 
+#### Basic flow
+1. System sets off alarm, creates push notification
+2. User clicks on notification, go to -> user case 1
+#### Exception
+
+***
 
 ## Use case name: 11) Assignment of patient
-Participating Actors: Care provider
-Goal: assigning patient
-Trigger: care provider indicate they want to assign a patient
-Precondition: Starting the app, logged in as care provider, patient exists
-Postcondition: Patient assigned
-Qualities:  
-Constraints:  
-Includes 
-Extends 
-Related Artifacts: US 07.01.01
-Notes: 
-Open Issues: 
-Basic flow
-Care provider enters patient’s id they want to assign
-System checks if patient exists, if succeed, add to care provider’s roster
-Exception
+* Participating Actors: Care provider
+* Goal: assigning patient
+* Trigger: care provider indicate they want to assign a patient
+* Precondition: Starting the app, logged in as care provider, patient exists
+* Postcondition: Patient assigned
+* Qualities:  
+* Constraints:  
+* Includes 
+* Extends 
+* Related Artifacts: US 07.01.01
+* Notes: 
+* Open Issues: 
+#### Basic flow
+1. Care provider enters patient’s id they want to assign
+2. System checks if patient exists, if succeed, add to care provider’s roster
+#### Exception
 
 
 
