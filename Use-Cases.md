@@ -12,12 +12,12 @@
 * Notes: offline add 
 * Open Issues
 #### Basic flow
-1. User inputs geolocation, title, comment, body photos, photos
-2. System generates date, saves record and its details into database
+    1. User inputs geolocation, title, comment, body photos, photos
+    2. System generates date, saves record and its details into database
 #### Exception
-1 User inputs violate constraint <br />
-1.1 System rejects inputs <br />
-1.2 Go to 1 <br/>
+    1 User inputs violate constraint <br />
+    1.1 System rejects inputs <br />
+    1.2 Go to 1 <br/>
 
 ***
 
@@ -36,9 +36,9 @@
 * Notes: 
 * Open Issues:
 #### Basic flow
-1. System displays record
-2. User can choose to open map or display photo
-3. System display map or photo according to user’s choice
+    1. System displays record
+    2. User can choose to open map or display photo
+    3. System display map or photo according to user’s choice
 #### Exception
 
 ***
@@ -58,12 +58,12 @@
 * Notes: offline edit 
 * Open Issues:
 #### Basic flow
-1. User edits geolocation, title, comment, body photos, photos
-2. System saves changed record and its details into database
+    1. User edits geolocation, title, comment, body photos, photos
+    2. System saves changed record and its details into database
 #### Exception
-1 User inputs violate constraint <br/>
-1.1 System rejects inputs <br/>
-1.2 Go to 1 <br/>
+    1 User inputs violate constraint <br/>
+    1.1 System rejects inputs <br/>
+    1.2 Go to 1 <br/>
 
 ***
 
@@ -81,12 +81,12 @@
 * Notes: offline add 
 * Open Issues
 #### Basic flow
-1. User inputs title, description
-2. System generates date, saves problem and its details into database
+    1. User inputs title, description
+    2. System generates date, saves problem and its details into database
 #### Exception
-1 User inputs violate constraint<br/>
-1.1 System rejects inputs<br/>
-1.2 Go to 1</br>
+    1 User inputs violate constraint<br/>
+    1.1 System rejects inputs<br/>
+    1.2 Go to 1</br>
 
 ***
 
@@ -105,8 +105,8 @@
 * Notes:
 * Open Issues:
 #### Basic flow
-1. System displays problem details and its records
-2. User can click on records to go to use case 2,3
+    1. System displays problem details and its records
+    2. User can click on records to go to use case 2,3
 #### Exception
 
 ***
@@ -125,14 +125,14 @@
 * Notes: offline edit, deletion 
 * Open Issues
 #### Basic flow
-1. User edits title, date, description
-2. System saves changed problem and its details into database
-3. User could also add a record
-4. Go to user case 1
+    1. User edits title, date, description
+    2. System saves changed problem and its details into database
+    3. User could also add a record
+    4. Go to user case 1
 #### Exception
-1 User inputs violate constraint <br/>
-1.1 System rejects inputs <br/>
-1.2 Go to 1 <br/>
+    1 User inputs violate constraint <br/>
+    1.1 System rejects inputs <br/>
+    1.2 Go to 1 <br/>
 
 ***
 
@@ -150,13 +150,13 @@
 * Notes: 
 * Open Issues:
 #### Basic flow
-1. System displays all problems related to set of patient ids,
-2. User adds query filter to narrow the search results
-3. System update and display all related problems
-4. User can choose to select a problem -> go to use cases 5,6
+    1. System displays all problems related to set of patient ids,
+    2. User adds query filter to narrow the search results
+    3. System update and display all related problems
+    4. User can choose to select a problem -> go to use cases 5,6
 #### Exception
-1 Device is offline <br/>
-1.1 System go to 1 but use offline storage instead <br/>
+    1 Device is offline <br/>
+    1.1 System go to 1 but use offline storage instead <br/>
 
 ***
 
@@ -174,11 +174,11 @@
 * Notes: 
 * Open Issues
 #### Basic flow
-1. User inputs username, contact information
-2. System generates userid, check if username does not exist -> saves patient’s info into database
+    1. User inputs username, contact information
+    2. System generates userid, check if username does not exist -> saves patient’s info into database
 #### Exception
-1 User input duplicate user name <br/>
-1.1 Go to 1 <br/>
+    1 User input duplicate user name <br/>
+    1.1 Go to 1 <br/>
 
 ***
 
@@ -196,12 +196,12 @@
 * Notes: 
 * Open Issues: need to separate into view and modify/ delete
 #### Basic flow
-1. System displays profile information
-2. User can choose to edit profile information (only patient)
-3. System updates changes 
+    1. System displays profile information
+    2. User can choose to edit profile information (only patient)
+    3. System updates changes 
 #### Exception
-1 User input duplicate user name <br/>
-1.1 Go to 1 <br/>
+    1 User input duplicate user name <br/>
+    1.1 Go to 1 <br/>
 
 ***
 
@@ -219,8 +219,8 @@
 * Notes: 
 * Open Issues: 
 #### Basic flow
-1. System sets off alarm, creates push notification
-2. User clicks on notification, go to -> user case 1
+    1. System sets off alarm, creates push notification
+    2. User clicks on notification, go to -> user case 1
 #### Exception
 
 ***
@@ -239,8 +239,8 @@
 * Notes: 
 * Open Issues: 
 #### Basic flow
-1. Care provider enters patient’s id they want to assign
-2. System checks if patient exists, if succeed, add to care provider’s roster
+    1. Care provider enters patient’s id they want to assign
+    2. System checks if patient exists, if succeed, add to care provider’s roster
 #### Exception
 
 
