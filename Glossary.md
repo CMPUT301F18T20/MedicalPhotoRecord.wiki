@@ -35,3 +35,7 @@
 **Photo**: <br/>A single picture taken by user for a specific record. Must be associated with Body Location Photo.<br/>
 
 **Body Location Photo**:<br/>A front and back copy of paper-doll-cut-out like images. Can be of a whole body or any body part. Is had by record.<br/>
+
+
+Needed:
+User Account: consists of contact information (email/phone number) and userID.
