@@ -6,8 +6,6 @@
 * Postcondition: User successfully logged in
 * Qualities:  UserID
 * Constraints: UserID >= 8 characters
-
-
 * Related Artifacts: US 03.01.01, US 03.01.02
 * Notes:
 * Open Issues
@@ -41,14 +39,12 @@
 
 ## Use case name: 2) Create a User
 * Participating Actors: User database, User (Patient/Provider)
-* Goal: create a user profile
+* Goal: Create a user profile
 * Trigger: User indicates they want to create a user profile
 * Precondition: Start the app and connect to internet
 * Postcondition: User profile created
 * Qualities:  userid, contact information (email address and phone number)
 * Constraints:  userid >= 8 characters, user id has to be unique
-
-
 * Related Artifacts: US 03.01.01, US 03.01.02, US 03.01.03, US 07.01.01
 * Notes:
 * Open Issues
@@ -68,8 +64,6 @@
 * Postcondition: User profile viewed
 * Qualities:
 * Constraints:
-
-
 * Related Artifacts: US 03.02.01, US 03.03.01, US 06.01.01
 * Notes:
 * Open Issues: offline use
@@ -126,9 +120,7 @@
 * Precondition: Starting the app, logged in as care provider, patient exists
 * Postcondition: Patient assigned
 * Qualities:  
-* Constraints:  
-
-
+* Constraints:
 * Related Artifacts: US 07.01.01
 * Notes:
 * Open Issues:
@@ -166,8 +158,6 @@
 * Postcondition: See all problems (with filters) of a patient ids
 * Qualities:  
 * Constraints:  
-
-
 * Related Artifacts: US 07.01.01, US 01.02.01, US 04.02.01, US 04.01.01, US 04.02.01
 * Notes:
 * Open Issues:
@@ -186,8 +176,6 @@
 * Postcondition: Problem created
 * Qualities:  title, date, description, number of records
 * Constraints: title < 30 chars; description < 300 chars
-
-
 * Related Artifacts: US 01.01.01, US 01.01.02, US 01.01.03
 * Notes: offline add
 * Open Issues
@@ -209,8 +197,6 @@
 * Postcondition: Show details about problem and list of record
 * Qualities:  title, date, description, number of records
 * Constraints:
-
-
 * Related Artifacts: US 02.01.01
 * Notes:
 * Open Issues:
@@ -229,8 +215,6 @@
 * Postcondition: Problem modified
 * Qualities:  title, date, description, number of records
 * Constraints:  title < 30 chars; description < 300 chars
-
-
 * Related Artifacts: US 01.03.01, US 01.04.01, US 08.01.01
 * Notes: offline edit, deletion
 * Open Issues
@@ -280,8 +264,6 @@
 * Postcondition: Show details about record
 * Qualities:  title, comment, date, description, geolocation, body photos, photos
 * Constraints:
-
-
 * Related Artifacts: US 01.05.01, US 02.02.01, US 02.03.01,US 02.04.01,US 02.05.01,US 02.06.01, US 02.07.01, US 02.08.01, US 09.01.02, US 09.03.01, US 11.03.01, US 11.04.01, US 10.02.01, US 09.02.01, US 10.03.01, US 11.04.01, US 02.10.01
 * Notes:
 * Open Issues:
@@ -300,8 +282,6 @@
 * Postcondition: Record created
 * Qualities:  title, comment, date, description, geolocation, body photos, photos
 * Constraints: number of photos, size of photo <  65536 bytes, number of body photos >= 2
-
-
 * Related Artifacts: US 01.05.01, US 02.02.01, US 02.03.01,US 02.04.01,US 02.05.01,US 02.06.01, US 02.07.01, US 02.08.01, US 09.01.02, US 09.03.01, US 11.03.01, US 08.01.01, US 09.01.01, US 10.01.01, US 11.01.01, US 11.02.01
 * Notes: offline add
 * Open Issues
@@ -337,8 +317,6 @@
 * Postcondition: Record modified
 * Qualities:  title, comment, date, description, geolocation, body photos, photos
 * Constraints: number of photos, size of photo <  65536 bytes, number of body photos >= 2
-
-
 * Related Artifacts: US 01.05.01, US 02.02.01, US 02.03.01,US 02.04.01,US 02.05.01,US 02.06.01, US 02.07.01, US 02.08.01, US 09.01.02, US 09.03.01, US 11.03.01,  US 11.04.01, US 10.02.01, US 09.02.01, US 07.01.01, US 08.01.01, US 09.01.01, US 10.02.01, US 10.01.01, US 11.01.01, US 11.02.01
 
 * Notes: offline edit
