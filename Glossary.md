@@ -4,6 +4,7 @@
 **Provider**: <br/>Medical professional. Can use the same functionalities as patient. Additionally they can: 
 * Browse their patients
 * Assign a patient<br/>
+
 **Record**: <br/> A marker for a progression of a problem. It includes details such as: title, date, description, comment, photo, geolocation, body photo, body location. A patient can add/modify/view a record in a specific problem. Providers can view records of their patients. <br/> 
 **Geolocation**: <br/>Physical location recorded on a map. Is had by a record.<br/>
 **Photo**: <br/>A single picture taken by user for a specific record. Must be associated with body location photo.<br/>
