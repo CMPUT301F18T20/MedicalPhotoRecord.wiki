@@ -210,23 +210,23 @@
 
 ***
 
-## Use case name: 9) View, Modify, Delete a user info
+## Use case name: 9) View user info
 * Participating Actors: User database, User (patient/provider)
-* Goal: view, modify and delete a user profile
-* Trigger: User indicates they want to view, modify or delete a user profile
+* Goal: View a user profile
+* Trigger: User indicates they want to view a user's profile
 * Precondition: User logged in (patient or provider)
-* Postcondition: user profile viewed and edited or deleted
-* Qualities:  
-* Constraints:  userid >= 8 characters, user id has to be unique
+* Postcondition: User profile viewed
+* Qualities:
+* Constraints:
 * Includes 
 * Extends 
 * Related Artifacts: US 03.02.01, US 03.03.01, US 06.01.01
 * Notes: 
-* Open Issues: need to separate into view and modify/ delete
+* Open Issues: offline use
 #### Basic flow
-    1. System displays profile information
-    2. User can choose to edit profile information 
-    3. System updates changes 
+    1. User selects user they want to see information for.
+    2. System contacts server to get profile information and displays contact information.
+    3. User enjoys viewing the information.
 #### Exception
 
 ***
@@ -381,10 +381,31 @@
 #### Exception
 ***
 
+***
 
+## Use case name: 21) Modify user info
+* Participating Actors: User database, User (patient/provider)
+* Goal: modify personal user profile
+* Trigger: User indicates they want to modify their user profile
+* Precondition: User logged in (patient or provider)
+* Postcondition: user profile edited
+* Qualities:  
+* Constraints: userid >= 8 numeric-characters, user id has to be unique
+* Includes 
+* Extends 
+* Related Artifacts: US 03.02.01, US 03.03.01, US 06.01.01
+* Notes: 
+* Open Issues: offline use
+#### Basic flow
+    1. System displays profile information
+    2. User can choose to edit profile information (userID, email, phone number).  They hit save when finished.
+    3. System pushes changes to database or saves to local file if offline
+#### Exception
+    2 User enters less than 8 numeric-characters or at least one character is non numeric.
+    2.1 System notifies user that userID must be numeric and at least 8 characters
+    2.2 go to 2
 
-
-
-
-
-
+    2 User enters a userID that's already in use
+    2.1 System notifies the user that the userID is already in use
+    2.2 go to 2
+***
