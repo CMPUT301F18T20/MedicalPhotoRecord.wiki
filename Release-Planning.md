@@ -9,7 +9,7 @@
 # By project 5
 1. View, Modify, Add, Delete
 * Record (geolocation, photos, bodylocation photos)
-3. Searching for problems and records with specific search terms
-4. Slide show photos for a problem
-5. Alarm notification for a problem
+2. Searching for problems and records with specific search terms
+3. Slide show photos for a problem
+4. Alarm notification for a problem
 
