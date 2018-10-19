@@ -31,6 +31,6 @@
 
 **Geolocation**: <br/>Physical location recorded on a map. Is had by a record.<br/>
 
-**Photo**: <br/>A single picture taken by user for a specific record. Must be associated with body location photo.<br/>
+**Photo**: <br/>A single picture taken by user for a specific record. Must be associated with Body Location Photo.<br/>
 
-**Body location photo**:<br/>A front and back copy of paper-doll-cut-out like images. Can be of a whole body or any body part. Is had by record.<br/>
+**Body Location Photo**:<br/>A front and back copy of paper-doll-cut-out like images. Can be of a whole body or any body part. Is had by record.<br/>
