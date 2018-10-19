@@ -313,7 +313,6 @@
 * Qualities:  title, comment, date, description, geolocation, body photos, photos
 * Constraints: number of photos, size of photo <  65536 bytes, number of body photos >= 2
 * Related Artifacts: US 01.05.01, US 02.02.01, US 02.03.01,US 02.04.01,US 02.05.01,US 02.06.01, US 02.07.01, US 02.08.01, US 09.01.02, US 09.03.01, US 11.03.01,  US 11.04.01, US 10.02.01, US 09.02.01, US 07.01.01, US 08.01.01, US 09.01.01, US 10.02.01, US 10.01.01, US 11.01.01, US 11.02.01
-
 * Notes: offline edit
 * Open Issues:
 #### Basic flow
