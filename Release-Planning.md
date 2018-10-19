@@ -1,17 +1,15 @@
 # By project 4
-Connection with elastic search database and j-unit unit test cases
-
-Login, logout with userid
-
-Browse, View, Modify, Add, Delete
-Patients (email address, phone number)
-Problems (title, description, comment, date)
-Records (tile, description, comment, date)
+1. Connection with elastic search database and j-unit unit test cases
+2. Login, logout with userid
+3. Browse, View, Modify, Add, Delete
+* Patients (email address, phone number)
+* Problems (title, description, comment, date)
+* Records (tile, description, comment, date)
 
 # By project 5
-View, Modify, Add, Delete
-Record (geolocation, photos, bodylocation photos)
-Searching for problems and records with specific search terms
-Slide show photos for a problem
-Alarm notification for a problem
+1. View, Modify, Add, Delete
+2. Record (geolocation, photos, bodylocation photos)
+3. Searching for problems and records with specific search terms
+4. Slide show photos for a problem
+5. Alarm notification for a problem
 
