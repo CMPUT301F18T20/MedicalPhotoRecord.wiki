@@ -4,11 +4,8 @@
 * Trigger: User opens application
 * Precondition: User has not logged in or they logged out of previous session, user has internet connection
 * Postcondition: User successfully logged in
-* Qualities:  UserID
 * Constraints: UserID >= 8 characters
 * Related Artifacts: US 03.01.01, US 03.01.02
-* Notes:
-* Open Issues
 #### Basic flow
     1. User opens the application
     2. System prompts user to enter userID
