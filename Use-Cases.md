@@ -1,8 +1,8 @@
 ## Use case name: 0) Login
-* Participating Actors: User (patient, provider)
+* Participating Actors: User (patient, provider), User database
 * Goal: Login to the application
-* Trigger: User opens application 
-* Precondition: User has not logged in or they logged out of previous session
+* Trigger: User opens application
+* Precondition: User has not logged in or they logged out of previous session, user has internet connection
 * Postcondition: User successfully logged in 
 * Qualities:  UserID
 * Constraints: UserID >= 8 characters
@@ -17,8 +17,12 @@
     3. User enters their userID
     4. System checks database if userID is valid, if so they are logged in according to their role.
 #### Exception
-    4 User inputs invalid userID <br />
-    4.1 System prompts that userID does not exist suggests user to signup <br />
+    4 User has input an invalid userID <br />
+    4.1 System prompts that userID does not exist suggests user to signup. Does not erase entered userID so user can edit if they made a mistake. <br />
+    4.2 Go to 2 <br/>
+
+    4 User has input a userID with less than 8 characters <br />
+    4.1 System prompts that userID must be longer than 8 characters. Does not erase entered userID. <br />
     4.2 Go to 2 <br/>
 
 ***
@@ -186,7 +190,7 @@
 ***
 
 ## Use case name: 8) Create a User
-* Participating Actors: Patient database, User (Patient/Provider)
+* Participating Actors: User database, User (Patient/Provider)
 * Goal: create a user profile
 * Trigger: User indicates they want to create a user profile
 * Precondition: Start the app and connect to internet
@@ -200,18 +204,18 @@
 * Open Issues
 #### Basic flow
     1. User inputs contact information
-    2. System generates userid -> saves user's info into database
+    2. System generates userid -> saves user's info into database.  Informs user of their userID.
 #### Exception
  
 
 ***
 
 ## Use case name: 9) View, Modify, Delete a user info
-* Participating Actors: User database, User
+* Participating Actors: User database, User (patient/provider)
 * Goal: view, modify and delete a user profile
-* Trigger: User indicates they want to view, modify and delete a user profile
-* Precondition: User logged in (patient or health provider)
-* Postcondition: user profile viewed and edited
+* Trigger: User indicates they want to view, modify or delete a user profile
+* Precondition: User logged in (patient or provider)
+* Postcondition: user profile viewed and edited or deleted
 * Qualities:  
 * Constraints:  userid >= 8 characters, user id has to be unique
 * Includes 
@@ -376,7 +380,6 @@
     1. System displays marker of all records' locations on map
 #### Exception
 ***
-
 
 
 
