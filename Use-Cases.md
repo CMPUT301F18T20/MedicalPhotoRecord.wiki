@@ -40,13 +40,12 @@
 * Trigger: User indicates they want to create a user profile
 * Precondition: Start the app and connect to internet
 * Postcondition: User profile created
-* Qualities:  userid, contact information (email address and phone number)
 * Constraints:  userid >= 8 characters, user id has to be unique
 * Related Artifacts: US 03.01.01, US 03.01.02, US 03.01.03, US 07.01.01
 * Notes:
 * Open Issues
 #### Basic flow
-    1. User inputs contact information
+    1. User inputs contact information (email address and phone number)
     2. System generates userid -> saves user's info into database.  Informs user of their userID.
 #### Exception
  
@@ -59,7 +58,6 @@
 * Trigger: User indicates they want to view a user's profile
 * Precondition: User logged in (patient or provider)
 * Postcondition: User profile viewed
-* Qualities:
 * Constraints:
 * Related Artifacts: US 03.02.01, US 03.03.01, US 06.01.01
 * Notes:
@@ -78,7 +76,6 @@
 * Trigger: User indicates they want to modify their user profile
 * Precondition: User logged in (patient or provider)
 * Postcondition: user profile edited
-* Qualities:  
 * Constraints: userid >= 8 numeric-characters, user id has to be unique
 * Related Artifacts: US 03.02.01, US 03.03.01, US 06.01.01
 * Notes:
@@ -114,7 +111,6 @@
 * Trigger: care provider indicate they want to assign a patient
 * Precondition: Starting the app, logged in as care provider, patient exists
 * Postcondition: Patient assigned
-* Qualities:  
 * Constraints:
 * Related Artifacts: US 07.01.01
 * Notes:
@@ -151,7 +147,6 @@
 * Trigger: User indicates they want to see problems
 * Precondition: User logged in
 * Postcondition: See all problems (with filters) of a patient ids
-* Qualities:  
 * Constraints:  
 * Related Artifacts: US 07.01.01, US 01.02.01, US 04.02.01, US 04.01.01, US 04.02.01
 * Notes:
@@ -169,7 +164,6 @@
 * Trigger: User indicates they want to create a problem
 * Precondition: User logged in
 * Postcondition: Problem created
-* Qualities:  title, date, description, number of records
 * Constraints: title < 30 chars; description < 300 chars
 * Related Artifacts: US 01.01.01, US 01.01.02, US 01.01.03
 * Notes: offline add
@@ -190,13 +184,12 @@
 * Trigger: User indicates they want to view a problem
 * Precondition: User logged in, user specifies specific problem
 * Postcondition: Show details about problem and list of record
-* Qualities:  title, date, description, number of records
 * Constraints:
 * Related Artifacts: US 02.01.01
 * Notes:
 * Open Issues:
 #### Basic flow
-    1. System displays problem details and its records
+    1. System displays problem details (title, date, description, number of records) and its records
     2. User can click on records to go to use case 2,3
 #### Exception
 
@@ -208,7 +201,6 @@
 * Trigger: User indicates they want to modify a problem
 * Precondition: User logged in, select problem
 * Postcondition: Problem modified
-* Qualities:  title, date, description, number of records
 * Constraints:  title < 30 chars; description < 300 chars
 * Related Artifacts: US 01.03.01, US 01.04.01, US 08.01.01
 * Notes: offline edit, deletion
@@ -257,13 +249,12 @@
 * Trigger: User indicates they want to view a record
 * Precondition: User logged in, user specifies specific problem, specific record,  record exists
 * Postcondition: Show details about record
-* Qualities:  title, comment, date, description, geolocation, body photos, photos
 * Constraints:
 * Related Artifacts: US 01.05.01, US 02.02.01, US 02.03.01,US 02.04.01,US 02.05.01,US 02.06.01, US 02.07.01, US 02.08.01, US 09.01.02, US 09.03.01, US 11.03.01, US 11.04.01, US 10.02.01, US 09.02.01, US 10.03.01, US 11.04.01, US 02.10.01
 * Notes:
 * Open Issues:
 #### Basic flow
-    1. System displays record
+    1. System displays record (title, comment, date, description, geolocation, body photos, photos)
     2. User can choose to open map or display photo
     3. System display map or photo according to user’s choice
 #### Exception
@@ -275,7 +266,6 @@
 * Trigger: Patient indicates they want to create a record
 * Precondition: Patient logged in, know what they want to put in the medical record, problem exists
 * Postcondition: Record created
-* Qualities:  title, comment, date, description, geolocation, body photos, photos
 * Constraints: number of photos, size of photo <  65536 bytes, number of body photos >= 2
 * Related Artifacts: US 01.05.01, US 02.02.01, US 02.03.01,US 02.04.01,US 02.05.01,US 02.06.01, US 02.07.01, US 02.08.01, US 09.01.02, US 09.03.01, US 11.03.01, US 08.01.01, US 09.01.01, US 10.01.01, US 11.01.01, US 11.02.01
 * Notes: offline add
@@ -310,7 +300,6 @@
 * Trigger: User indicates they want to create a record
 * Precondition: User logged in, know what they want to put in the medical record, problem exists, record exists  
 * Postcondition: Record modified
-* Qualities:  title, comment, date, description, geolocation, body photos, photos
 * Constraints: number of photos, size of photo <  65536 bytes, number of body photos >= 2
 * Related Artifacts: US 01.05.01, US 02.02.01, US 02.03.01,US 02.04.01,US 02.05.01,US 02.06.01, US 02.07.01, US 02.08.01, US 09.01.02, US 09.03.01, US 11.03.01,  US 11.04.01, US 10.02.01, US 09.02.01, US 07.01.01, US 08.01.01, US 09.01.01, US 10.02.01, US 10.01.01, US 11.01.01, US 11.02.01
 * Notes: offline edit
@@ -486,7 +475,6 @@ User’s inputs does not match any problems or records
 * Trigger: alarm
 * Precondition: specified time for alarm
 * Postcondition: patient was reminded
-* Qualities:  
 * Constraints:  
 * Related Artifacts: US 02.09.01
 * Notes:
