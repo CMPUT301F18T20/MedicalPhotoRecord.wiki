@@ -23,13 +23,11 @@
 
 ***
 
-
-
 ## Use case name: 1) Create or Add Medical Record
-* Participating Actors: User (patient, provider)
+* Participating Actors: Patient
 * Goal: create a medical record and add it to a specific problem
-* Trigger: User indicates they want to create a record 
-* Precondition: User logged in, know what they want to put in the medical record, problem exists 
+* Trigger: Patient indicates they want to create a record 
+* Precondition: Patient logged in, know what they want to put in the medical record, problem exists 
 * Postcondition: Record created
 * Qualities:  title, comment, date, description, geolocation, body photos, photos
 * Constraints: number of photos, size of photo <  65536 bytes, number of body photos >= 2
@@ -39,10 +37,10 @@
 * Notes: offline add 
 * Open Issues
 #### Basic flow
-    1. User inputs geolocation, title, comment, body photos, photos
+    1. Patient inputs geolocation, title, comment, body photos, photos
     2. System generates date, saves record and its details into database
 #### Exception
-    1 User inputs violate constraint <br />
+    1 Patient inputs violate constraint <br />
     1.1 System rejects inputs <br />
     1.2 Go to 1 <br/>
 
@@ -266,6 +264,119 @@
     1. Care provider enters patient’s id they want to assign
     2. System checks if patient exists, if succeed, add to care provider’s roster
 #### Exception
+
+
+## Use case name: 12) Browsing Records (advance search?)
+* Participating Actors: User (patient, provider)
+* Goal:see all records of a problem of a patient
+* Trigger: User indicates they want to see records for a particular problem
+* Precondition: User logged in, selected a problem
+* Postcondition: See all records related to a specific problem of a specific patient
+#### Basic flow
+    1. System displays all records related to a specific problem of a specific patient
+    2. User can choose to select a specific record -> go to use cases 2
+#### Exception
+    1 Device is offline <br/>
+    1.1 System go to 1 but use offline storage instead <br/>
+***
+
+## Use case name: 13) Browsing Patients (advance search?)
+* Participating Actors: Health care provider
+* Goal:see all patients for a specific health care provider
+* Trigger: User indicates they want to see all their patients
+* Precondition: User logged in
+* Postcondition: See all patients
+#### Basic flow
+    1. System displays all patients
+    2. User can choose to select a specific patient -> go to use cases 7
+#### Exception
+    1 Device is offline <br/>
+    1.1 System go to 1 but use offline storage instead <br/>
+***
+
+## Use case name: 14) Log out
+* Participating Actors: User (patient or provider)
+* Goal: Log out of a user's own profile
+* Trigger: User indicates they want to log out of their profile
+* Precondition: User logged in
+* Postcondition: User logged out
+#### Basic flow
+    1. User selects option to log out
+    2. System logs user out 
+#### Exception
+***
+
+## Use case name: 15) Delete Problem
+* Participating Actors: Patient
+* Goal: Delete a problem of patient
+* Trigger: User indicates they want to delete a problem
+* Precondition: User logged in
+* Postcondition: Problem deleted from patient's profile
+#### Basic flow
+    1. User selects a problem to be deleted
+    2. System deletes the problem from user's profile in the database
+#### Exception
+***
+
+
+## Use case name: 16) Add Comment record
+* Participating Actors: Health care provider
+* Goal: create a medical record with only comment and add it to a problem
+* Trigger: Provider indicates they want to create a comment record 
+* Precondition: Provider logged in
+* Postcondition: Comment Record created
+#### Basic flow
+    1. Provider inputs comment
+    2. System generates date, saves record and its comment into database
+#### Exception
+***
+
+## Use case name: 17) View geolocation
+* Participating Actors: User(patient, provider)
+* Goal: view on a map location of a specific record
+* Trigger: User indicates they want to view geolocation
+* Precondition: User selected a record
+* Postcondition: A marker that indicates where the records was recorded is displayed on the map
+#### Basic flow
+    1. System displays marker of record on map
+#### Exception
+***
+
+## Use case name: 18) Add geolocation
+* Participating Actors: User(patient)
+* Goal: add a map location to a specific record
+* Trigger: User indicates they want to add geolocation
+* Precondition: User selected a record
+* Postcondition: Geolocation for record is saved into database
+#### Basic flow
+    1. User inputs map data 
+    2. System saves that map data into record
+#### Exception
+***
+
+## Use case name: 19) Modify geolocation
+* Participating Actors: User(patient)
+* Goal: modify a map location to a specific record
+* Trigger: User indicates they want to modify geolocation
+* Precondition: User selected a record
+* Postcondition: Geolocation for record is saved into database
+#### Basic flow
+    1. User inputs map data 
+    2. System saves that map data into record
+#### Exception
+***
+
+## Use case name: 20) View all geolocation of all records in a problem
+* Participating Actors: User(patient, provider)
+* Goal: view on a map location of all records associated with a problem
+* Trigger: User indicates they want to view a problem's geolocations
+* Precondition: User selected a problems
+* Postcondition: Multiple markers that indicates records' locations for a specific problem 
+#### Basic flow
+    1. System displays marker of all records' locations on map
+#### Exception
+***
+
 
 
 
