@@ -2,7 +2,7 @@
 1. Connection with elastic search database and j-unit unit test cases
 2. Login, logout with userid
 3. Browse, View, Modify, Add, Delete
-*_ Patients (email address, phone number)
+_ Patients (email address, phone number)
 * Problems (title, description, comment, date)
 * Records (tile, description, comment, date)
 
