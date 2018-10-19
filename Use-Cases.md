@@ -1,3 +1,30 @@
+## Use case name: 0) Login
+* Participating Actors: User (patient, provider)
+* Goal: Login to the application
+* Trigger: User opens application 
+* Precondition: User has not logged in or they logged out of previous session
+* Postcondition: User successfully logged in 
+* Qualities:  UserID
+* Constraints: UserID >= 8 characters
+* Includes: 
+* Extends: 
+* Related Artifacts: US 03.01.01, US 03.01.02
+* Notes:
+* Open Issues
+#### Basic flow
+    1. User opens the application
+    2. System prompts user to enter userID
+    3. User enters their userID
+    4. System checks database if userID is valid, if so they are logged in according to their role.
+#### Exception
+    4 User inputs invalid userID <br />
+    4.1 System prompts that userID does not exist suggests user to signup <br />
+    4.2 Go to 2 <br/>
+
+***
+
+
+
 ## Use case name: 1) Create or Add Medical Record
 * Participating Actors: User (patient, provider)
 * Goal: create a medical record and add it to a specific problem
@@ -44,7 +71,7 @@
 ***
 
 ## Use case name: 3) Modifying Medical Record
-* Participating Actors: User (patient, provider)
+* Participating Actors: User (patient)
 * Goal: changes details of a record
 * Trigger: User indicates they want to create a record 
 * Precondition: User logged in, know what they want to put in the medical record, problem exists, record exists  
@@ -160,13 +187,13 @@
 
 ***
 
-## Use case name: 8) Create a patient
-* Participating Actors: Patient database, User
-* Goal: create a patient profile
-* Trigger: User indicates they want to create a patient profile
+## Use case name: 8) Create a User
+* Participating Actors: Patient database, User (Patient/Provider)
+* Goal: create a user profile
+* Trigger: User indicates they want to create a user profile
 * Precondition: Start the app and connect to internet
-* Postcondition: Patient profile created
-* Qualities:  userid, username, contact information (email address and phone number) 
+* Postcondition: User profile created
+* Qualities:  userid, contact information (email address and phone number) 
 * Constraints:  userid >= 8 characters, user id has to be unique
 * Includes 
 * Extends 
@@ -174,20 +201,19 @@
 * Notes: 
 * Open Issues
 #### Basic flow
-    1. User inputs username, contact information
-    2. System generates userid, check if username does not exist -> saves patient’s info into database
+    1. User inputs contact information
+    2. System generates userid -> saves user's info into database
 #### Exception
-    1 User input duplicate user name <br/>
-    1.1 Go to 1 <br/>
+ 
 
 ***
 
-## Use case name: 9) View, Modify, Delete a patient’s info
-* Participating Actors: Patient database, User
-* Goal: view, modify and delete a patient profile
-* Trigger: User indicates they want to view, modify and delete a patient profile
+## Use case name: 9) View, Modify, Delete a user info
+* Participating Actors: User database, User
+* Goal: view, modify and delete a user profile
+* Trigger: User indicates they want to view, modify and delete a user profile
 * Precondition: User logged in (patient or health provider)
-* Postcondition: Patient profile viewed and edited
+* Postcondition: user profile viewed and edited
 * Qualities:  
 * Constraints:  userid >= 8 characters, user id has to be unique
 * Includes 
@@ -197,11 +223,9 @@
 * Open Issues: need to separate into view and modify/ delete
 #### Basic flow
     1. System displays profile information
-    2. User can choose to edit profile information (only patient)
+    2. User can choose to edit profile information 
     3. System updates changes 
 #### Exception
-    1 User input duplicate user name <br/>
-    1.1 Go to 1 <br/>
 
 ***
 
