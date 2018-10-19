@@ -1,6 +1,6 @@
 # Glossary
 
-**Patient**: <br/>A patient is a user that records their health problems. A user can:
+**Patient**: <br/>A patient is a user that records their health problems. A Patient can:
 * Sign up, login, and logout
 * Modify Contact Information
 * Browse, add, edit, view, and delete problems
@@ -13,7 +13,7 @@
 * View slideshow for a problem
 * View map view of all records for a problem<br/>
 
-**Provider**: <br/>A user that is a medical professional. A provider can: 
+**Provider**: <br/>A user that is a medical professional. A Provider can: 
 * Sign up, login, and logout
 * Modify Contact Information
 * Browse their patients
