@@ -80,8 +80,6 @@
 * Postcondition: user profile edited
 * Qualities:  
 * Constraints: userid >= 8 numeric-characters, user id has to be unique
-
-
 * Related Artifacts: US 03.02.01, US 03.03.01, US 06.01.01
 * Notes:
 * Open Issues: offline use
@@ -491,8 +489,6 @@ User’s inputs does not match any problems or records
 * Postcondition: patient was reminded
 * Qualities:  
 * Constraints:  
-
-
 * Related Artifacts: US 02.09.01
 * Notes:
 * Open Issues:
