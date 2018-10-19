@@ -19,7 +19,8 @@
 * Browse their patients
 * Assign a patient
 * Browse and view their patients’ problems
-* Browse, view, and comment on a patient’s records
+* Browse and view a patient’s records
+* Create a comment record for a patient's problem
 * View Photos, Geolocation, and Body location
 * Query problems and records
 * View slideshow for problem
