@@ -6,8 +6,8 @@
 * Postcondition: User successfully logged in
 * Qualities:  UserID
 * Constraints: UserID >= 8 characters
-* Includes:
-* Extends:
+
+
 * Related Artifacts: US 03.01.01, US 03.01.02
 * Notes:
 * Open Issues
@@ -47,8 +47,8 @@
 * Postcondition: User profile created
 * Qualities:  userid, contact information (email address and phone number)
 * Constraints:  userid >= 8 characters, user id has to be unique
-* Includes
-* Extends
+
+
 * Related Artifacts: US 03.01.01, US 03.01.02, US 03.01.03, US 07.01.01
 * Notes:
 * Open Issues
@@ -68,8 +68,8 @@
 * Postcondition: User profile viewed
 * Qualities:
 * Constraints:
-* Includes
-* Extends
+
+
 * Related Artifacts: US 03.02.01, US 03.03.01, US 06.01.01
 * Notes:
 * Open Issues: offline use
@@ -89,8 +89,8 @@
 * Postcondition: user profile edited
 * Qualities:  
 * Constraints: userid >= 8 numeric-characters, user id has to be unique
-* Includes
-* Extends
+
+
 * Related Artifacts: US 03.02.01, US 03.03.01, US 06.01.01
 * Notes:
 * Open Issues: offline use
@@ -127,8 +127,8 @@
 * Postcondition: Patient assigned
 * Qualities:  
 * Constraints:  
-* Includes
-* Extends
+
+
 * Related Artifacts: US 07.01.01
 * Notes:
 * Open Issues:
@@ -166,8 +166,8 @@
 * Postcondition: See all problems (with filters) of a patient ids
 * Qualities:  
 * Constraints:  
-* Includes:
-* Extends:
+
+
 * Related Artifacts: US 07.01.01, US 01.02.01, US 04.02.01, US 04.01.01, US 04.02.01
 * Notes:
 * Open Issues:
@@ -186,8 +186,8 @@
 * Postcondition: Problem created
 * Qualities:  title, date, description, number of records
 * Constraints: title < 30 chars; description < 300 chars
-* Includes:
-* Extends:
+
+
 * Related Artifacts: US 01.01.01, US 01.01.02, US 01.01.03
 * Notes: offline add
 * Open Issues
@@ -209,8 +209,8 @@
 * Postcondition: Show details about problem and list of record
 * Qualities:  title, date, description, number of records
 * Constraints:
-* Includes:
-* Extends:
+
+
 * Related Artifacts: US 02.01.01
 * Notes:
 * Open Issues:
@@ -229,8 +229,8 @@
 * Postcondition: Problem modified
 * Qualities:  title, date, description, number of records
 * Constraints:  title < 30 chars; description < 300 chars
-* Includes:
-* Extends:
+
+
 * Related Artifacts: US 01.03.01, US 01.04.01, US 08.01.01
 * Notes: offline edit, deletion
 * Open Issues
@@ -280,8 +280,8 @@
 * Postcondition: Show details about record
 * Qualities:  title, comment, date, description, geolocation, body photos, photos
 * Constraints:
-* Includes:
-* Extends:
+
+
 * Related Artifacts: US 01.05.01, US 02.02.01, US 02.03.01,US 02.04.01,US 02.05.01,US 02.06.01, US 02.07.01, US 02.08.01, US 09.01.02, US 09.03.01, US 11.03.01, US 11.04.01, US 10.02.01, US 09.02.01, US 10.03.01, US 11.04.01, US 02.10.01
 * Notes:
 * Open Issues:
@@ -300,8 +300,8 @@
 * Postcondition: Record created
 * Qualities:  title, comment, date, description, geolocation, body photos, photos
 * Constraints: number of photos, size of photo <  65536 bytes, number of body photos >= 2
-* Includes:
-* Extends:
+
+
 * Related Artifacts: US 01.05.01, US 02.02.01, US 02.03.01,US 02.04.01,US 02.05.01,US 02.06.01, US 02.07.01, US 02.08.01, US 09.01.02, US 09.03.01, US 11.03.01, US 08.01.01, US 09.01.01, US 10.01.01, US 11.01.01, US 11.02.01
 * Notes: offline add
 * Open Issues
@@ -337,8 +337,8 @@
 * Postcondition: Record modified
 * Qualities:  title, comment, date, description, geolocation, body photos, photos
 * Constraints: number of photos, size of photo <  65536 bytes, number of body photos >= 2
-* Includes:
-* Extends:
+
+
 * Related Artifacts: US 01.05.01, US 02.02.01, US 02.03.01,US 02.04.01,US 02.05.01,US 02.06.01, US 02.07.01, US 02.08.01, US 09.01.02, US 09.03.01, US 11.03.01,  US 11.04.01, US 10.02.01, US 09.02.01, US 07.01.01, US 08.01.01, US 09.01.01, US 10.02.01, US 10.01.01, US 11.01.01, US 11.02.01
 
 * Notes: offline edit
@@ -516,8 +516,8 @@ User’s inputs does not match any problems or records
 * Postcondition: patient was reminded
 * Qualities:  
 * Constraints:  
-* Includes
-* Extends
+
+
 * Related Artifacts: US 02.09.01
 * Notes:
 * Open Issues:
@@ -550,6 +550,7 @@ User’s inputs does not match any problems or records
     1. System displays marker of all records' locations on map
 #### Exception
 ***
+
 
 
 
