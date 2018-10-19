@@ -28,9 +28,9 @@
 
 **Problem**:<br/> A problem is a health concern that a patient has. It has attributes: title, date, description, comment and also has a list of records. A patient can add a problem and modify/view/delete any of their problems. The provider can browse their patients' problems and view a specific problem. <br/>
 
-**Record**: <br/> A marker for a progression of a problem. It includes details such as: title, date, description, comment, photo, geolocation, body photo, body location. A patient can add/modify/view a record in a specific problem. Providers can view records of their patients. <br/> 
+**Record**: <br/> A marker for a progression of a problem. It includes details such as: title, date, description, comment, photo, geolocation and body location photo. A patient can add/modify/view/delete a record in a specific problem. Providers can view records of their patients' problems and create a comment record for the problem. <br/> 
 
-**Geolocation**: <br/>Physical location recorded on a map. Is had by a record.<br/>
+**Geolocation**: <br/>Physical location recorded on a map. Is contained in a record.<br/>
 
 **Photo**: <br/>A single picture taken by user for a specific record. Must be associated with Body Location Photo.<br/>
 
