@@ -165,12 +165,12 @@
 
 ***
 
-## Use case name: 7) Browsing Problem
+## Use case name: 7) Browsing Problems
 * Participating Actors: User (patient, provider)
-* Goal:see all problems of a patient
+* Goal: See all problems of a patient (with filters available)
 * Trigger: User indicates they want to see problems
 * Precondition: User logged in
-* Postcondition: See all problems related to set of patient ids
+* Postcondition: See all problems (with filters) of a patient ids
 * Qualities:  
 * Constraints:  
 * Includes:
@@ -183,10 +183,6 @@
     2. User adds query filter to narrow the search results
     3. System update and display all related problems
     4. User can choose to select a problem -> go to use cases 5,6
-#### Exception
-    1 Device is offline <br/>
-    1.1 System go to 1 but use offline storage instead <br/>
-
 ***
 
 ## Use case name: 8) Create a User
@@ -284,18 +280,15 @@
     1.1 System go to 1 but use offline storage instead <br/>
 ***
 
-## Use case name: 13) Browsing Patients (advance search?)
+## Use case name: 13) Browsing Patients
 * Participating Actors: Health care provider
-* Goal:see all patients for a specific health care provider
-* Trigger: User indicates they want to see all their patients
+* Goal: See all patients for a specific health care provider (can filter results)
+* Trigger: User indicates they want to see their patients
 * Precondition: User logged in
-* Postcondition: See all patients
+* Postcondition: See patients based on filtering
 #### Basic flow
     1. System displays all patients
     2. User can choose to select a specific patient -> go to use cases 7
-#### Exception
-    1 Device is offline <br/>
-    1.1 System go to 1 but use offline storage instead <br/>
 ***
 
 ## Use case name: 14) Log out
