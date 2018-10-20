@@ -36,6 +36,4 @@
 
 **Body Location Photo**:<br/>A front and back copy of paper-doll-cut-out like images. Can be of a whole body or any body part. Is had by record.<br/>
 
-
-Needed:
-User Account: consists of contact information (email/phone number) and userID.
+**User Account**:<br/> Used to identify a patient or health provider in the application. Consists of contact information (email/phone number) and system generated userID<br/>
