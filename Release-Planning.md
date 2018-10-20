@@ -1,9 +1,6 @@
-## By project part 3 DUE: Friday, November 2
-# Week 1
-1. OOP Design, UML Diagram
-# Week 1.5
+# By project part 3 DUE: Friday, November 2
+1. OOP Design, UML Diagram 
 2. Unit test cases
-# Week 2
 3. Set up elastic search database and j-unit unit test cases
 
 # By project part 4 DUE: Tuesday, November 20
