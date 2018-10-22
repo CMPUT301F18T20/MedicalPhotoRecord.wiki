@@ -585,6 +585,59 @@ User’s inputs does not match any problems or records
     1.2 Go to 4.
 ***
 
+## Use case name: 35) Add Notification Alarm
+* Participating Actors:Patient
+* Goal: Patient set up a notification alarm.
+* Trigger: Patient indicates they want an alarm
+* Precondition: Patient logged in, Problem selected 
+* Postcondition: Notification alarm set
+* Related Artifacts: US 02.09.01
+#### Basic flow
+	1. System opens alarm clock and prompts Patient to enter time.
+	2. Patient sets time and recurrence of notification.
+        3. System adds notification to database, updates and displays "Browse Notifications Alarms."  
+***
 
+## Use case name: 36) Delete Notification
+* Participating Actors:Patient
+* Goal: Patient deletes a notification alarm.
+* Trigger: Patient indicates they want to delete an alarm
+* Precondition: Patient logged in, Problem selected 
+* Postcondition: Notification alarm deleted
+* Related Artifacts: US 02.09.01
+#### Basic flow
+	1. Patient selects alarm to be deleted.
+        2. System deletes alarm, updates database and "Browse Notification Alarms" view.
+***
+
+## Use case name: 37) Browse Notification Alarms
+* Participating Actors:Patient
+* Goal: Patient browses notification alarms for a problem
+* Trigger: Patient indicates they want to browse notification alarms for a problem
+* Precondition: Patient logged in, Problem selected 
+* Postcondition: Notification alarms displayed
+* Related Artifacts: US 02.09.01
+#### Basic flow
+	1. System displays notification alarms for problem selected
+        2. Patient is able to add, modify or delete an alarm
+
+#### Exception
+        1 No alarm set for problem
+        1.1 System displays "No alarm set for problem"
+        1.2 Go to 2
+***
+
+## Use case name: 32) Modify Notification Alarm
+* Participating Actors:Patient
+* Goal: Patient modifies a notification alarm.
+* Trigger: Patient indicates they want to modify an alarm
+* Precondition: Patient logged in, Problem selected , notification alarm selected
+* Postcondition: Notification alarm updated
+* Related Artifacts: US 02.09.01
+#### Basic flow
+	1. System opens alarm clock and prompts Patient to enter time.
+	2. Patient sets time and recurrence of notification.
+        3. System updates notification to database, updates and displays "Browse Notifications."  
+***
 
 
