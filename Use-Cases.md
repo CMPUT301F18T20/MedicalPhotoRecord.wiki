@@ -13,11 +13,13 @@
 	4. System checks database if UserID is valid, if so they are logged in according to their role.
 #### Exception
 	4 User has input an invalid UserID
-	4.1 System prompts that UserID does not exist suggests User to signup. Does not erase entered UserID so User can edit if they made a mistake.
+	4.1 System prompts that UserID does not exist suggests User to signup. 
+        Does not erase entered UserID so User can edit if they made a mistake.
 	4.2 Go to 2
 
 	4 User has input a UserID with less than 8 characters or non numeric characters
-	4.1 System prompts that UserID must be longer than 8 characters and they must all be numeric. Does not erase entered UserID.
+	4.1 System prompts that UserID must be longer than 8 characters and they must all be numeric. 
+        Does not erase entered UserID.
 	4.2 Go to 2
 
 ***
@@ -47,8 +49,8 @@
 #### Basic flow
 	1. User inputs contact information (email address and phone number)
 	2. System generates UserID -> saves User's info into database.
-     Informs User of their UserID. Returns user to Login 
-     screen with their new userID filled in.
+       Informs User of their UserID. Returns user to Login 
+       screen with their new userID filled in.
 ***
 
 
@@ -98,7 +100,8 @@
 * Related Artifacts: US 06.01.01
 #### Basic flow
 	1. System displays assigned Patients based on filters
-	2. Provider can choose to select a specific Patient -> go to use case “Browse Problems” for that patient.  Could also assign a Patient to themselves -> Go to use case "Assignment of Patient"
+	2. Provider can choose to select a specific Patient -> go to use case “Browse Problems” for that patient.  
+       Could also assign a Patient to themselves -> Go to use case "Assignment of Patient"
 #### Exception
 	1. No Patients assigned to Provider
 	1.1 List view displays "No Patients assigned"
@@ -122,7 +125,8 @@
 * Related Artifacts: US 07.01.01
 #### Basic flow
 	1. Provider enters Patient’s UserID they want to assign to themselves
-	2. System checks if Patient exists, if succeed, add to Provider’s roster.  Pushes changes to database. List of Patients in “Browse Patients” is updated accordingly. Provider is returned to "Browse Patients".
+	2. System checks if Patient exists, if succeed, add to Provider’s roster.  Pushes changes to database. 
+       List of Patients in “Browse Patients” is updated accordingly. Provider is returned to "Browse Patients".
 #### Exception
 	2. UserID does not exist or is not a Patient
 	2.1 System prompts Provider that they have entered an improper UserID
@@ -156,7 +160,8 @@
 * Notes: Does not appear in storyboard but will be implemented in the future.
 #### Basic flow
 	1. Provider selects Patient to unassign
-	2. System remove Patient from Provider’s list of Patients in the database and list of Patients in “Browse Patients” is updated.  Provider is returned to "Browse Patients" use case.
+	2. System remove Patient from Provider’s list of Patients in the database and 
+       list of Patients in “Browse Patients” is updated.  Provider is returned to "Browse Patients" use case.
 ***
 
 ## Use case name: 9) Browse Problems
@@ -168,7 +173,9 @@
 * Related Artifacts: US 01.02.01,US 07.01.02
 #### Basic flow
 	1. System displays all problems related to a UserID (Patient UserID) based on filtering
-	2. User can choose to select a problem -> go to use case “View a problem”.  If User is Patient, they can additionally add a new problem -> "Add a problem", delete a problem -> "Delete a problem", or edit a problem -> "Modify a problem"
+	2. User can choose to select a problem -> go to use case “View a problem”.  
+       If User is Patient, they can additionally add a new problem -> "Add a problem", 
+       delete a problem -> "Delete a problem", or edit a problem -> "Modify a problem"
 #### Exception
 	1. UserID has no problems associated.
 	1.1 System Displays "No problems found" in list view.
@@ -196,7 +203,7 @@
 	2. System loads view for creating a problem with fields for title and description
 	3. Patient inputs title, description
 	4. System generates date, saves problem and its details into database and goes back to “Browse Problems”. 
-     Updates the listview in the "Brows Problems" view.
+       Updates the listview in the "Brows Problems" view.
 #### Exception
 	3 Patient’s inputs violate a constraint
 	3.1 System rejects inputs and informs User as to what constraint was violated.
@@ -213,7 +220,8 @@
 #### Basic flow
 	1. User clicks on a problem list item from list view
 	2. System displays problem details (title, date, description, number of records) and its records
-	3. User can interact with records to go to use case “View a Medical Record”.  If they are a Patient, they can also trigger use cases “Modifying Medical Record” or "Delete Medical Record".
+	3. User can interact with records to go to use case “View a Medical Record”.  
+       If they are a Patient, they can also trigger use cases “Modifying Medical Record” or "Delete Medical Record".
 ***
 
 ## Use case name: 12) Modify Problem
@@ -227,7 +235,7 @@
 #### Basic flow
 	1. Patient edits title, date, description and hits save.
 	2. System saves changed problem and its details into database.  Returns Patient to "Browse Problems".
-    Updates the listview in the "Browse Problems" view.
+       Updates the listview in the "Browse Problems" view.
 #### Exception
 	1 Patient inputs violate constraint 
 	1.1 System rejects inputs with descriptive message about the violated constraint
@@ -248,13 +256,14 @@
 	3. Patient clicks delete button.
 	4. A popup confirmation dialog box opens.
 	5. Patient clicks yes
-	6. System deletes the problem and its related records from Patient profile in the database.  Problem list activity is updated.  Patient is returned to "Browse Problems"
+	6. System deletes the problem and its related records from Patient profile in the database.  
+       Problem list activity is updated.  Patient is returned to "Browse Problems"
 
 ***
 
 ## Use case name: 14) Browse Records
 * Participating Actors: User (Patient, Provider)
-* Goal:see all records associated with a problem of a Patient
+* Goal: See all records associated with a problem of a Patient
 * Trigger: User indicates they want to see records for a particular problem
 * Precondition: User logged in, selected a problem
 * Postcondition: See all records related to a specific problem of a specific Patient
@@ -293,7 +302,7 @@
 #### Basic flow
 	1. Patient inputs geolocation, title, comment, body photos, photos
 	2. System generates date, saves record and its details into database and returns user to "Browse Records".
-    Updates the listview in the "Browse Records" view.
+       Updates the listview in the "Browse Records" view.
 #### Exception
 	1 Patient’s inputs violate constraint 
 	1.1 System rejects inputs and notifies User as to which constraints were violated.
@@ -311,7 +320,8 @@
 * Related Artifacts: US 07.01.03, US 02.07.01
 #### Basic flow
 	1. Provider inputs comment
-	2. System generates date, saves record, its comment to a specific problem into database.  Returns to "Browse Records"
+	2. System generates date, saves record, its comment to a specific problem into database.  
+       Returns to "Browse Records"
 
 ***
 
@@ -326,8 +336,9 @@
 * Related Artifacts: US 01.05.01, US 02.02.01, US 02.03.01,US 02.04.01,US 02.05.01,US 02.06.01, US 02.08.01, US 08.01.01, US 09.01.01, US 09.01.02, US 09.03.01, US 11.01.01, US 11.02.01, US 11.03.01
 #### Basic flow
 	1. Patient edits geolocation, title, comment, body photos, photos
-	2. System saves changed record, its details to a specific problem into database and returns Patient to "Browse Records".
-    Updates the listview in the "Browse Records" view.
+	2. System saves changed record, its details to a specific problem into database and returns 
+       Patient to "Browse Records".
+       Updates the listview in the "Browse Records" view.
 #### Exception
 	1 Patient’s inputs violate constraint 
 	1.1 System rejects inputs 
@@ -362,7 +373,7 @@
 * Trigger: User indicates they want to view photos for a specific record
 * Precondition: User logged in, User specifies specific problem, specific record,  record exists
 * Postcondition: Show records’ photos
-* Related Artifacts:US 02.06.01, US 09.02.01
+* Related Artifacts: US 02.06.01, US 09.02.01
 #### Basic flow
 	1. System displays records’ photos in a slideshow view
 	2. User indicates they have finished interacting with photos
@@ -402,7 +413,8 @@
 
 #### Exception
 	1 Patient added more than 10 photos / Patient added a photo > 65536 bytes
-	1.1 If Patient added more than 10 photos -> System raises “Too many photos for a record” error; If Patient added a photo > 65536 bytes -> System raises “Size of photo is too big” error 
+	1.1 If Patient added more than 10 photos -> System raises “Too many photos for a record” error; 
+        If Patient added a photo > 65536 bytes -> System raises “Size of photo is too big” error 
 	1.2 Returns to 1
 ***
 
@@ -410,7 +422,7 @@
 * Participating Actors: User(Patient, Provider)
 * Goal: view on a map location of a specific record
 * Trigger: User indicates they want to view geolocation for specific record
-* Precondition:User logged in, User specifies specific problem, specific record,  record exists
+* Precondition: User logged in, User specifies specific problem, specific record,  record exists
 * Postcondition: A marker that indicates where the records was recorded is displayed on the map
 * Related Artifacts: US 10.02.01
 #### Basic flow
@@ -441,7 +453,7 @@
 * Participating Actors: Patient
 * Goal: modify a map location to a specific record
 * Trigger: Patient indicates they want to modify geolocation for specific record
-* Precondition:Patient logged in, Patient specifies specific problem, specific record, record exists
+* Precondition: Patient logged in, Patient specifies specific problem, specific record, record exists
 * Postcondition: Geolocation for specific record is saved into database
 * Related Artifacts: US 08.01.01, US 10.01.01
 #### Basic flow
@@ -455,7 +467,7 @@
 * Goal: Delete a specific geolocation of a record on database
 * Trigger: User indicates they want to modify geolocation  for specific record
 * Precondition: User logged in, User specifies specific problem, specific record,  record exists
-* Postcondition:Geolocation for specific record is deleted from database
+* Postcondition: Geolocation for specific record is deleted from database
 * Related Artifacts: US 02.03.01
 * Notes: Not included in the storyboard, will be implemented in the future.
 #### Basic flow
@@ -485,7 +497,8 @@
 * Related Artifacts: US 02.04.01,US 08.01.01
 #### Basic flow
 	1. Patient modifies body location data and hits save
-	2. System saves modified body location data for a specific record into database and returns Patient to "Modify a Record". Updates the record's view.
+	2. System saves modified body location data for a specific record into database
+       and returns Patient to "Modify a Record". Updates the record's view.
 
 ***
 
@@ -536,7 +549,7 @@ User’s inputs does not match any problems or records
 ***	 
 
 ## Use case name: 32) Notification
-* Participating Actors:Patient
+* Participating Actors: Patient
 * Goal: notifies Patient to create a new record
 * Trigger: alarm
 * Precondition: specified time for alarm
@@ -557,13 +570,13 @@ User’s inputs does not match any problems or records
 * Related Artifacts: US 02.10.01
 #### Basic flow
 	1. System displays all all photos for that problem in a slide show
-        2. User decides exit out of slideshow.
-        3. System displays "View a Problem."
+	2. User decides exit out of slideshow.
+	3. System displays "View a Problem."
 
 #### Exception
-    1. No photos to display
-    1.1 System displays "No Photos"
-    1.2 Go to 3
+	1. No photos to display
+	1.1 System displays "No Photos"
+	1.2 Go to 3
 
 ***
 
@@ -577,16 +590,16 @@ User’s inputs does not match any problems or records
 #### Basic flow
 	1. User viewing problem and clicks on "View all Records on Map" button
 	2. System displays a marker on a map for for all records in the problem
-        3. User exits out of map 
-        4. System displays "View Problem".
+	3. User exits out of map 
+	4. System displays "View Problem".
 #### Exception
-    1. No geolocation to display
-    1.1 System displays "No Geolocation Set"
-    1.2 Go to 4.
+	1. No geolocation to display
+	1.1 System displays "No Geolocation Set"
+	1.2 Go to 4.
 ***
 
 ## Use case name: 35) Add Notification Alarm
-* Participating Actors:Patient
+* Participating Actors: Patient
 * Goal: Patient set up a notification alarm.
 * Trigger: Patient indicates they want an alarm
 * Precondition: Patient logged in, Problem selected 
@@ -595,11 +608,11 @@ User’s inputs does not match any problems or records
 #### Basic flow
 	1. System opens alarm clock and prompts Patient to enter time.
 	2. Patient sets time and recurrence of notification.
-        3. System adds notification to database, updates and displays "Browse Notifications Alarms."  
+	3. System adds notification to database, updates and displays "Browse Notifications Alarms."  
 ***
 
 ## Use case name: 36) Delete Notification
-* Participating Actors:Patient
+* Participating Actors: Patient
 * Goal: Patient deletes a notification alarm.
 * Trigger: Patient indicates they want to delete an alarm
 * Precondition: Patient logged in, Problem selected 
@@ -607,11 +620,11 @@ User’s inputs does not match any problems or records
 * Related Artifacts: US 02.09.01
 #### Basic flow
 	1. Patient selects alarm to be deleted.
-        2. System deletes alarm, updates database and "Browse Notification Alarms" view.
+	2. System deletes alarm, updates database and "Browse Notification Alarms" view.
 ***
 
 ## Use case name: 37) Browse Notification Alarms
-* Participating Actors:Patient
+* Participating Actors: Patient
 * Goal: Patient browses notification alarms for a problem
 * Trigger: Patient indicates they want to browse notification alarms for a problem
 * Precondition: Patient logged in, Problem selected 
@@ -619,16 +632,16 @@ User’s inputs does not match any problems or records
 * Related Artifacts: US 02.09.01
 #### Basic flow
 	1. System displays notification alarms for problem selected
-        2. Patient is able to add, modify or delete an alarm
+	2. Patient is able to add, modify or delete an alarm
 
 #### Exception
-        1 No alarm set for problem
-        1.1 System displays "No alarm set for problem"
-        1.2 Go to 2
+	1 No alarm set for problem
+	1.1 System displays "No alarm set for problem"
+	1.2 Go to 2
 ***
 
-## Use case name: 32) Modify Notification Alarm
-* Participating Actors:Patient
+## Use case name: 38) Modify Notification Alarm
+* Participating Actors: Patient
 * Goal: Patient modifies a notification alarm.
 * Trigger: Patient indicates they want to modify an alarm
 * Precondition: Patient logged in, Problem selected , notification alarm selected
@@ -637,7 +650,6 @@ User’s inputs does not match any problems or records
 #### Basic flow
 	1. System opens alarm clock and prompts Patient to enter time.
 	2. Patient sets time and recurrence of notification.
-        3. System updates notification to database, updates and displays "Browse Notifications."  
+	3. System updates notification to database, updates and displays "Browse Notifications."  
 ***
-
 
