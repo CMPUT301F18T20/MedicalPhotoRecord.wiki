@@ -275,7 +275,7 @@
 * Related Artifacts: US 02.03.01,US 02.04.01,US 02.05.01,US 02.06.01, US 02.07.01, US 02.08.01, US 11.04.01, US 10.02.01, US 09.02.01
 #### Basic flow
 	1. System displays record (title, comment, date, description, geolocation, body photos, photos)
-	2. User can choose to open map or display photo (XXX which use cases are these?)
+	2. User can choose to open map("View Geolocation") or display photo("View a Photo") . 
 	3. System display map or photo according to User’s choice
 
 ***
@@ -292,7 +292,8 @@
 * Open Issues
 #### Basic flow
 	1. Patient inputs geolocation, title, comment, body photos, photos
-	2. System generates date, saves record and its details into database and returns user to "Browse Records" (XXX need to add that a list is updated if we want to be consistent)
+	2. System generates date, saves record and its details into database and returns user to "Browse Records".
+    Updates the listview in the "Browse Records" view.
 #### Exception
 	1 Patient’s inputs violate constraint 
 	1.1 System rejects inputs and notifies User as to which constraints were violated.
@@ -325,7 +326,8 @@
 * Related Artifacts: US 01.05.01, US 02.02.01, US 02.03.01,US 02.04.01,US 02.05.01,US 02.06.01, US 02.08.01, US 08.01.01, US 09.01.01, US 09.01.02, US 09.03.01, US 11.01.01, US 11.02.01, US 11.03.01
 #### Basic flow
 	1. Patient edits geolocation, title, comment, body photos, photos
-	2. System saves changed record, its details to a specific problem into database and returns Patient to "Browse Records" (XXX Need to update view if we want to be consistent)
+	2. System saves changed record, its details to a specific problem into database and returns Patient to "Browse Records".
+    Updates the listview in the "Browse Records" view.
 #### Exception
 	1 Patient’s inputs violate constraint 
 	1.1 System rejects inputs 
@@ -355,7 +357,6 @@
 
 
 ## Use case name: 20) View a photo
-XXX What if there are no photos to view?
 * Participating Actors: User (Patient, Provider)
 * Goal: Display records’ photos
 * Trigger: User indicates they want to view photos for a specific record
@@ -366,20 +367,25 @@ XXX What if there are no photos to view?
 	1. System displays records’ photos in a slideshow view
 	2. User indicates they have finished interacting with photos
 	3. System returns User to "View a record"
+
+#### Exception
+    1. No photos to display
+    1.1 System displays "No Photos"
+    1.2 Go to 3.
 	
 ***
 
 ## Use case name: 21) Delete a record’s photos
-XXX is this in the storyboard?
 * Participating Actors: User (Patient)
 * Goal: Delete a record’s photos
 * Trigger: User indicates they want to delete a photo for a specific record
 * Precondition: User logged in, User specifies specific problem, specific record,  record exists
 * Postcondition: Record’s photo deleted from database
 * Related Artifact: US 09.02.01
+* Notes: Not in the story board but will be implemented in the future.
 #### Basic flow
 	1. User selects and delete a record’s photo
-	2. System delete the photo from database (XXX would need to update a view if we want to be consistent)
+	2. System delete the photo from database. Updates record's view.
 
 ***
 
@@ -392,7 +398,7 @@ XXX is this in the storyboard?
 * Related Artifact: US 02.06.01, US 09.01.01, US 09.01.02, US 09.03.01
 #### Basic flow
 	1. Patient adds a record’s photo and hits save
-	2. System add record’s photo into database (XXX would need to update a view if we want to be consistent)
+	2. System add record’s photo into database. Updates record's view.
 
 #### Exception
 	1 Patient added more than 10 photos / Patient added a photo > 65536 bytes
@@ -401,7 +407,6 @@ XXX is this in the storyboard?
 ***
 
 ## Use case name: 23) View geolocation
-XXX What if no geolocation has been set?
 * Participating Actors: User(Patient, Provider)
 * Goal: view on a map location of a specific record
 * Trigger: User indicates they want to view geolocation for specific record
@@ -412,6 +417,10 @@ XXX What if no geolocation has been set?
 	1. System displays marker of record on map
 	2. User indicates they have finished interacting with map
 	3. System returns User to "View a record"
+#### Exception
+    1. No geolocation to display
+    1.1 System displays "No location set"
+    1.2 Go to 3.
 
 ***
 
@@ -448,8 +457,9 @@ XXX What if no geolocation has been set?
 * Precondition: User logged in, User specifies specific problem, specific record,  record exists
 * Postcondition:Geolocation for specific record is deleted from database
 * Related Artifacts: US 02.03.01
+* Notes: Not included in the storyboard, will be implemented in the future.
 #### Basic flow
-	1. System removes specific record’s specific geolocation from database (XXX Need to update a view to be consistent)
+	1. System removes specific record’s specific geolocation from database.Updated the record's view.
 
 ***
 
@@ -475,7 +485,7 @@ XXX What if no geolocation has been set?
 * Related Artifacts: US 02.04.01,US 08.01.01
 #### Basic flow
 	1. Patient modifies body location data and hits save
-	2. System saves modified body location data for a specific record into database and returns Patient to "Modify a Record" (XXX update a view to be consistent)
+	2. System saves modified body location data for a specific record into database and returns Patient to "Modify a Record". Updates the record's view.
 
 ***
 
@@ -504,8 +514,9 @@ XXX What if no geolocation has been set?
 * Precondition: User logged in, User specifies specific problem, specific record,  record exists
 * Postcondition: Delete body location data  from database
 * Related Artifacts: US 02.04.01
+* Notes: Not included in the storyboard, will be implemented in the future.
 #### Basic flow
-	1. System removes body location for a specific record data from database
+	1. System removes body location for a specific record data from database. Updates record's view.
 
 ***
 
@@ -513,7 +524,7 @@ XXX What if no geolocation has been set?
 * Participating Actors: User (Patient, Provider)
 * Goal: Queries all relevant problems and records that match search terms
 * Trigger: User inputs their search terms and search
-* Precondition: User logged in, User specifies specific problem, specific record,  record exists
+* Precondition: User logged in
 * Postcondition: Display all problems and records matching search terms
 * Related Artifacts: US 04.01.01, US 04.02.01, US 04.02.02
 #### Basic flow
@@ -546,6 +557,13 @@ User’s inputs does not match any problems or records
 * Related Artifacts: US 02.10.01
 #### Basic flow
 	1. System displays all all photos for that problem in a slide show
+        2. User decides exit out of slideshow.
+        3. System displays "View a Problem."
+
+#### Exception
+    1. No photos to display
+    1.1 System displays "No Photos"
+    1.2 Go to 3
 
 ***
 
@@ -559,6 +577,12 @@ User’s inputs does not match any problems or records
 #### Basic flow
 	1. User viewing problem and clicks on "View all Records on Map" button
 	2. System displays a marker on a map for for all records in the problem
+        3. User exits out of map 
+        4. System displays "View Problem".
+#### Exception
+    1. No geolocation to display
+    1.1 System displays "No Geolocation Set"
+    1.2 Go to 4.
 ***
 
 
