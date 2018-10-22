@@ -46,18 +46,20 @@
 * Related Artifacts: US 03.01.01, US 03.01.02, US 03.01.03
 #### Basic flow
 	1. User inputs contact information (email address and phone number)
-	2. System generates UserID -> saves User's info into database.  Informs User of their UserID. Returns user to Login screen with their new userID filled in. (XXX does this sound like a good plan?)
+	2. System generates UserID -> saves User's info into database.
+     Informs User of their UserID. Returns user to Login 
+     screen with their new userID filled in.
 ***
 
 
 ## Use case name: 3) View User info
-TODO: Only implemented for Patient in story board XXX
 * Participating Actors: User database, User (Patient/Provider)
 * Goal: View a User profile
 * Trigger: User indicates they want to view a User's profile
 * Precondition: User logged in (Patient/Provider)
 * Postcondition: User profile viewed
 * Related Artifacts: US 03.03.01
+* Note: In storyboard this is only implemented for patient but in the future will be implemented for provider.
 #### Basic flow
 	1. User selects User they want to see information for.
 	2. System contacts server to get profile information and displays contact information.
@@ -128,7 +130,6 @@ TODO: Only implemented for Patient in story board XXX
 	2.3 Return to 1
 ***
 
-TODO: Not implemented in story board XXX
 ## Use case name: 7) Delete a User
 * Participating Actors: User (Patient, Provider)
 * Goal: Delete a User and all their related data (problems, records, contact information and UserID)
@@ -137,6 +138,7 @@ TODO: Not implemented in story board XXX
 * Postcondition: User’s UserID, contact information, problems and records are all removed from the database
 * Related Artifacts: US 03.01.01, US 03.01.02, US 03.01.03
 * Notes: If the user is a Patient their problems, records, contact information and UserID are removed and they are forcibly unassigned from all providers, if user is a Provider then their contact info and UserID are removed (their UserID is invalidated and unavailable for reassignment).  All of their patients are unassigned from them as well. Their comment records remain in the system for posterity.
+* Note: Delete function is on the provider story board but will be implemented for patient as well. 
 #### Basic flow
 	1. User clicks button to delete their profile
 	2. System removes all User’s data from database and logs the User out
@@ -145,16 +147,16 @@ TODO: Not implemented in story board XXX
 ***
 
 ## Use case name: 8) Unassign a Patient
-XXX Is this implemented?
 * Participating Actors: Provider
 * Goal: Provider removes a Patient from their list of Patients
 * Trigger: Provider indicates they want to unassign a Patient
 * Precondition: Provider logged in
 * Postcondition: Patient is removed from the Provider’s list of Patients in the database
 * Related Artifacts: US 07.01.01
+* Notes: Does not appear in storyboard but will be implemented in the future.
 #### Basic flow
 	1. Provider selects Patient to unassign
-	2. System remove Patient from Provider’s list of Patients in the database and list of Patients in “Browse Patients” is updated.  Provider is returned to "Browse Patients" use case  (XXX Can we remove all the "and such and such list is updated" comments?)
+	2. System remove Patient from Provider’s list of Patients in the database and list of Patients in “Browse Patients” is updated.  Provider is returned to "Browse Patients" use case.
 ***
 
 ## Use case name: 9) Browse Problems
@@ -193,7 +195,8 @@ XXX Is this implemented?
 	1. Patient clicks button to create new problem
 	2. System loads view for creating a problem with fields for title and description
 	3. Patient inputs title, description
-	4. System generates date, saves problem and its details into database and goes back to “Browse Problems” (XXX need to add that a list is updated if we want to be consistent)
+	4. System generates date, saves problem and its details into database and goes back to “Browse Problems”. 
+     Updates the listview in the "Brows Problems" view.
 #### Exception
 	3 Patient’s inputs violate a constraint
 	3.1 System rejects inputs and informs User as to what constraint was violated.
@@ -223,7 +226,8 @@ XXX Is this implemented?
 * Related Artifacts: US 01.03.01, US 08.01.01
 #### Basic flow
 	1. Patient edits title, date, description and hits save.
-	2. System saves changed problem and its details into database.  Returns Patient to "Browse Problems" (XXX need to add that a list is updated if we want to be consistent)
+	2. System saves changed problem and its details into database.  Returns Patient to "Browse Problems".
+    Updates the listview in the "Browse Problems" view.
 #### Exception
 	1 Patient inputs violate constraint 
 	1.1 System rejects inputs with descriptive message about the violated constraint
@@ -259,9 +263,7 @@ XXX Is this implemented?
 #### Basic flow
 	1. System displays all records related to a specific problem of a specific Patient
 	2. User can choose to select a specific record -> go to use cases “View a Medical Record”
-#### Exception
-	1 Device is offline  XXX UNNEEDED
-	1.1 System go to 1 but use offline storage instead
+
 ***
 
 ## Use case name: 15) View a Medical Record
