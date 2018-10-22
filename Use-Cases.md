@@ -46,11 +46,12 @@
 * Related Artifacts: US 03.01.01, US 03.01.02, US 03.01.03
 #### Basic flow
 	1. User inputs contact information (email address and phone number)
-	2. System generates UserID -> saves User's info into database.  Informs User of their UserID.
+	2. System generates UserID -> saves User's info into database.  Informs User of their UserID. Returns user to Login screen with their new userID filled in. (XXX)
 ***
 
-TODO: Only implemented for Patient in story board XXX
+
 ## Use case name: 3) View User info
+TODO: Only implemented for Patient in story board XXX
 * Participating Actors: User database, User (Patient/Provider)
 * Goal: View a User profile
 * Trigger: User indicates they want to view a User's profile
@@ -95,8 +96,11 @@ TODO: Only implemented for Patient in story board XXX
 * Related Artifacts: US 06.01.01
 #### Basic flow
 	1. System displays all Patients
-	2. Provider can choose to select a specific Patient -> go to use case “Browsing Problems” for that patient.
-
+	2. Provider can choose to select a specific Patient -> go to use case “Browsing Problems” for that patient.  Could also assign a Patient to themselves -> Go to use case "Assignment of Patient"
+#### Exception
+        1. No Patients assigned to Provider
+        1.1 List view displays "No Patients assigned"
+        1.2 Go to 2, only options available for user are to assign a patient to themselves or to go back one screen.
 ***
 
 ## Use case name: 6) Assignment of Patient
@@ -109,7 +113,11 @@ TODO: Only implemented for Patient in story board XXX
 #### Basic flow
 	1. Provider enters Patient’s UserID they want to assign to themselves
 	2. System checks if Patient exists, if succeed, add to Provider’s roster.  Pushes changes to database. List of Patients in “Browsing Patients” is updated accordingly
-
+#### Exception
+        2. UserID does not exist or is not a Patient
+        2.1 System prompts Provider that they have entered an improper UserID
+        2.2 System does not clear the entered UserID as the Provider may have made a simple mistake they may want to correct.
+        2.3 Return to 1
 ***
 
 TODO: Not implemented in story board XXX
@@ -122,13 +130,14 @@ TODO: Not implemented in story board XXX
 * Related Artifacts: US 03.01.01, US 03.01.02, US 03.01.03
 * Notes: If the user is a Patient their problems, records, contact information and UserID are removed and they are forcibly unassigned from all providers, if user is a Provider then their contact info and UserID are removed (their UserID is invalidated and unavailable for reassignment).  All of their patients are unassigned from them as well. Their comment records remain in the system.
 #### Basic flow
-User clicks button to delete their profile
-System removes all User’s data from database and logs the User out
-User is shown Login/Signup screen
+         1. User clicks button to delete their profile
+         2. System removes all User’s data from database and logs the User out
+         3. User is shown Login/Signup screen
 
 ***
 
 ## Use case name: 8) Unassign a Patient
+XXX Is this implemented?
 * Participating Actors: Provider
 * Goal: Provider removes a Patient from their list of Patients
 * Trigger: Provider indicates they want to unassign a Patient
@@ -149,10 +158,13 @@ User is shown Login/Signup screen
 * Postcondition: See all problems (with filters) of a Patient
 * Related Artifacts: US 01.02.01,US 07.01.02
 #### Basic flow
-	1. System displays all problems related to set of Patient ids,
+	1. System displays all problems related to a UserID (Patient UserID)
 	2. User adds query filter to narrow the search results
-	3. System update and display all related problems
+	3. System updates display to match filter requirements
 	4. User can choose to select a problem -> go to use case “View a problem”
+#### Exception
+        1. UserID has no problems associated.
+        2. System 
 
 ***
 
@@ -201,11 +213,9 @@ System generates date, saves problem and its details into database and goes back
 #### Basic flow
 	1. Patient edits title, date, description
 	2. System saves changed problem and its details into database
-	3. Patient could also add a record  XXX
-	4. Go to use case “Create or Add Medical Record”
 #### Exception
 	1 Patient inputs violate constraint 
-	1.1 System rejects inputs 
+	1.1 System rejects inputs with descriptive message
 	1.2 Go to 1 
 
 ***
@@ -526,9 +536,9 @@ User’s inputs does not match any problems or records
 * Postcondition: Multiple markers that indicates records' locations for a specific problem
 * Related Artifacts: US 10.03.01
 #### Basic flow
-	1. System displays marker of all records' locations on map
+        1. User viewing problem and clicks on "View all Records on Map" button
+	1. System displays a marker on a map for for all records in the problem
 ***
-
 
 
 
