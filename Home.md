@@ -1,1 +1,1 @@
-Welcome to the MedicalPhotoRecord wiki!
+## Welcome to the MedicalPhotoRecord wiki!
