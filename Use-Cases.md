@@ -1,7 +1,8 @@
 
+# Table of contents
+1. [Login](#Login)
 
-
-| Use case name:| 0) Login <img width=1000/> |
+| Use case name: <a name="login"></a> | 0) Login <img width=1000/> |
 | ------------- | :----------------------------------------------------------------------------------------------|
 | Participating Actors: | User (Patient, Provider), User database |
 | Goal: | Login to the application |
@@ -659,7 +660,7 @@ User’s inputs does not match any problems or records
 	1.2 Go to 2
 ***
 
-| Use case name: 38) Modify Notification Alarm <img width=1000/> |
+| Use case name: | 38) Modify Notification Alarm <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors: | Patient  |
 | Goal: | Patient modifies a notification alarm. |
