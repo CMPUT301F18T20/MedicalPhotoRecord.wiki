@@ -1,1 +1,0 @@
-[Glossary](https://github.com/CMPUT301F18T20/MedicalPhotoRecord/wiki/Glossary)
