@@ -1,5 +1,8 @@
-| Use case name:| 0) Login <img width=500/> |
-| ------------- | :----------|
+
+
+
+| Use case name:| 0) Login <img width=1000/> |
+| ------------- | :----------------------------------------------------------------------------------------------|
 | Participating Actors: | User (Patient, Provider), User database |
 | Goal: | Login to the application |
 | Trigger: | User opens application |
@@ -12,8 +15,8 @@
 
 ***
 
-| Use case name: | 1) Log out <img width=615/>|
-| ---------------| :----------|
+| Use case name: | 1) Log out <img width=1000/>|
+| ------------- | :----------------------------------------------------------------------------------------------|
 | Participating Actors: | User (Patient/Provider) |
 | Goal: | Log out of a User's own profile |
 | Trigger: | User indicates they want to log out of their profile |
@@ -24,44 +27,42 @@
 
 ***
 
-## Use case name: 2) Create a User
-* Participating Actors: User database, User (Patient/Provider)
-* Goal: Create a User profile
-* Trigger: User indicates they want to create a User profile
-* Precondition: Start the app and connect to internet
-* Postcondition: User profile created
-* Constraints:  UserID >= 8 numeric characters, UserID has to be unique
-* Related Artifacts: US 03.01.01, US 03.01.02, US 03.01.03
-#### Basic flow
-	1. User inputs contact information (email address and phone number)
-	2. System generates UserID -> saves User's info into database.
-       Informs User of their UserID. Returns user to Login 
-       screen with their new userID filled in.
+| Use case name:| 2) Create a User <img width=1000/> |
+| --------------| :----------------|
+| Participating Actors: | User database, User (Patient/Provider)|
+| Goal: | Create a User profile |
+| Trigger: | User indicates they want to create a User profile |
+| Precondition: | Start the app and connect to internet |
+| Postcondition: | User profile created |
+| Constraints: | UserID >= 8 numeric characters, UserID has to be unique |
+| Related Artifacts: | US 03.01.01, US 03.01.02, US 03.01.03 |
+| Basic flow | 1. User inputs contact information (email address and phone number) <br> 2. System generates UserID -> saves User's info into database. <br> Informs User of their UserID. Returns user to Login  <br> screen with their new userID filled in. |
+
 ***
 
 
-## Use case name: 3) View User info
-* Participating Actors: User database, User (Patient/Provider)
-* Goal: View a User profile
-* Trigger: User indicates they want to view a User's profile
-* Precondition: User logged in (Patient/Provider)
-* Postcondition: User profile viewed
-* Related Artifacts: US 03.03.01
-* Note: In storyboard this is only implemented for patient but in the future will be implemented for provider.
-#### Basic flow
-	1. User selects User they want to see information for.
-	2. System contacts server to get profile information and displays contact information.
-	3. User views the information.
+| Use case name: | 3) View User info <img width=1000/> |
+| --------------| :----------------|
+| Participating Actors: | User database, User (Patient/Provider) |
+| Goal: | View a User profile |
+| Trigger: | User indicates they want to view a User's profile |
+| Precondition: | User logged in (Patient/Provider) |
+| Postcondition: | User profile viewed |
+| Related Artifacts: | US 03.03.01 |
+| Note: | In storyboard this is only implemented for patient but in the future will be implemented for provider. |
+| Basic flow | 1. User selects User they want to see information for. <br> <br> 2. System contacts server to get profile information and displays contact information. <br> 3. User views the information. |
+
 ***
 
-## Use case name: 4) Modify User info
-* Participating Actors: User database, User (Patient/Provider)
-* Goal: User’s profile is modified as they wish
-* Trigger: User indicates they want to modify their own User profile
-* Precondition: User logged in (Patient/Provider)
-* Postcondition: User profile edited
-* Constraints: UserID >= 8 numeric characters, UserID has to be unique
-* Related Artifacts: US 03.02.01
+| Use case name: | 4) Modify User info <img width=1000/>
+| --------------| :----------------|
+| Participating Actors: | User database, User (Patient/Provider) |
+| Goal: | User’s profile is modified as they wish |
+| Trigger:  |User indicates they want to modify their own User profile |
+| Precondition:  | User logged in (Patient/Provider) |
+| Postcondition:  |User profile edited |
+| Constraints:  | UserID >= 8 numeric characters, UserID has to be unique |
+| Related Artifacts: | US 03.02.01| 
 #### Basic flow
 	1. System displays profile information
 	2. User can choose to edit profile information (UserID,  email, phone number).  They hit save when finished.
@@ -77,13 +78,14 @@
 
 ***
 
-## Use case name: 5) Browse Patients
-* Participating Actors: Provider
-* Goal: See all Patients for a specific Provider (can filter results)
-* Trigger: Provider indicates they want to see their Patients
-* Precondition: Provider logged in
-* Postcondition: See Patients based on filtering
-* Related Artifacts: US 06.01.01
+| Use case name:  | 5) Browse Patients <img width=1000/> |
+| --------------| :----------------|
+| Participating Actors:  |Provider |
+| Goal: See all | Patients for a specific Provider (can filter results) |
+| Trigger: | Provider indicates they want to see their Patients |
+| Precondition:  |Provider logged in |
+| Postcondition: | See Patients based on filtering |
+| Related Artifacts: | US 06.01.01 |
 #### Basic flow
 	1. System displays assigned Patients based on filters
 	2. Provider can choose to select a specific Patient -> go to use case “Browse Problems” for that patient.  
@@ -102,13 +104,14 @@
 	1.2 Go to 2.
 ***
 
-## Use case name: 6) Assignment of Patient
-* Participating Actors: Provider
-* Goal: assigning Patient to a Provider
-* Trigger: Provider indicates they want to assign a Patient to themself
-* Precondition: Logged in as Provider, Patient exists
-* Postcondition: Patient assigned to Provider
-* Related Artifacts: US 07.01.01
+| Use case name: | 6) Assignment of Patient <img width=1000/> |
+| --------------| :----------------|
+| Participating Actors: | Provider |
+| Goal: | assigning Patient to a Provider |
+| Trigger:|  Provider indicates they want to assign a Patient to themself |
+| Precondition: | Logged in as Provider, Patient exists |
+| Postcondition:  |Patient assigned to Provider |
+| Related Artifacts:  |US 07.01.01 |
 #### Basic flow
 	1. Provider enters Patient’s UserID they want to assign to themselves
 	2. System checks if Patient exists, if succeed, add to Provider’s roster.  Pushes changes to database. 
@@ -120,15 +123,16 @@
 	2.3 Return to 1
 ***
 
-## Use case name: 7) Delete a User
-* Participating Actors: User (Patient, Provider)
-* Goal: Delete a User and all their related data (problems, records, contact information and UserID)
-* Trigger: User indicates they want to delete their User Account
-* Precondition: User logged in
-* Postcondition: User’s UserID, contact information, problems and records are all removed from the database
-* Related Artifacts: US 03.01.01, US 03.01.02, US 03.01.03
-* Notes: If the user is a Patient their problems, records, contact information and UserID are removed and they are forcibly unassigned from all providers, if user is a Provider then their contact info and UserID are removed (their UserID is invalidated and unavailable for reassignment).  All of their patients are unassigned from them as well. Their comment records remain in the system for posterity.
-* Note: Delete function is on the provider story board but will be implemented for patient as well. 
+| Use case name: | 7) Delete a User <img width=1000/> |
+| --------------| :----------------|
+| Participating Actors: | User (Patient, Provider) |
+| Goal: | Delete a User and all their related data (problems, records, contact information and UserID) |
+| Trigger: | User indicates they want to delete their User Account |
+| Precondition:|  User logged in |
+| Postcondition: | User’s UserID, contact information, problems and records are all removed from the database |
+| Related Artifacts: | US 03.01.01, US 03.01.02, US 03.01.03 |
+| Notes: | If the user is a Patient their problems, records, contact information and UserID are removed and they are forcibly unassigned from all providers, if user is a Provider then their contact info and UserID are removed (their UserID is invalidated and unavailable for reassignment).  All of their patients are unassigned from them as well. Their comment records remain in the system for posterity. |
+| Note: | Delete function is on the provider story board but will be implemented for patient as well.  |
 #### Basic flow
 	1. User clicks button to delete their profile
 	2. System removes all User’s data from database and logs the User out
@@ -136,27 +140,29 @@
 
 ***
 
-## Use case name: 8) Unassign a Patient
-* Participating Actors: Provider
-* Goal: Provider removes a Patient from their list of Patients
-* Trigger: Provider indicates they want to unassign a Patient
-* Precondition: Provider logged in
-* Postcondition: Patient is removed from the Provider’s list of Patients in the database
-* Related Artifacts: US 07.01.01
-* Notes: Does not appear in storyboard but will be implemented in the future.
+| Use case name: | 8) Unassign a Patient <img width=1000/> |
+| --------------| :----------------|
+| Participating Actors: | Provider |
+| Goal:  | Provider removes a Patient from their list of Patients |
+| Trigger: | Provider indicates they want to unassign a Patient |
+| Precondition: |  Provider logged in | 
+| Postcondition: | Patient is removed from the Provider’s list of Patients in the database |
+| Related Artifacts: |  US 07.01.01 |
+| Notes: | Does not appear in storyboard but will be implemented in the future. |
 #### Basic flow
 	1. Provider selects Patient to unassign
 	2. System remove Patient from Provider’s list of Patients in the database and 
        list of Patients in “Browse Patients” is updated.  Provider is returned to "Browse Patients" use case.
 ***
 
-## Use case name: 9) Browse Problems
-* Participating Actors: User (Patient, Provider)
-* Goal: See all problems of a Patient (with filters available)
-* Trigger: User indicates they want to see problems
-* Precondition: User logged in
-* Postcondition: See all problems (with filters) of a Patient
-* Related Artifacts: US 01.02.01,US 07.01.02
+|Use case name: | 9) Browse Problems <img width=1000/> |
+| --------------| :----------------|
+| Participating Actors: | User (Patient, Provider) |
+| Goal: | See all problems of a Patient (with filters available) |
+| Trigger: | User indicates they want to see problems |
+| Precondition: | User logged in |
+| Postcondition: | See all problems (with filters) of a Patient |
+| Related Artifacts: | US 01.02.01,US 07.01.02 |
 #### Basic flow
 	1. System displays all problems related to a UserID (Patient UserID) based on filtering
 	2. User can choose to select a problem -> go to use case “View a problem”.  
@@ -176,14 +182,15 @@
 	1.2 Go to 2.
 ***
 
-## Use case name: 10) Add a Problem
-* Participating Actors: Patient
-* Goal: Create a problem 
-* Trigger: Patient indicates they want to create a problem in the "Browse problems" view
-* Precondition: Patient logged in
-* Postcondition: Problem created
-* Constraints: title < 30 chars; description < 300 chars
-* Related Artifacts: US 01.01.01, US 01.01.02, US 01.01.03
+| Use case name:  | 10) Add a Problem <img width=1000/> |
+| --------------| :----------------|
+| Participating Actors: | Patient |
+| Goal: | Create a problem |
+| Trigger: | Patient indicates they want to create a problem in the "Browse problems" view |
+| Precondition: | Patient logged in |
+| Postcondition: | Problem created |
+| Constraints: | title < 30 chars; description < 300 chars |
+| Related Artifacts:  | US 01.01.01, US 01.01.02, US 01.01.03 |
 #### Basic flow
 	1. Patient clicks button to create new problem
 	2. System loads view for creating a problem with fields for title and description
@@ -197,12 +204,13 @@
 
 ***
 
-## Use case name: 11) View a problem
-* Participating Actors: User (Patient, Provider)
-* Goal: Displays all details about 1 problem
-* Trigger: User indicates they want to view a problem
-* Precondition: User logged in, User specifies specific problem
-* Postcondition: Show details about problem and list of record
+| Use case name:| 11) View a problem <img width=1000/> |
+| --------------| :----------------|
+| Participating Actors: | User (Patient, Provider) |
+| Goal: | Displays all details about 1 problem |
+| Trigger: | User indicates they want to view a problem |
+| Precondition:  | User logged in, User specifies specific problem |
+| Postcondition: | Show details about problem and list of record |
 #### Basic flow
 	1. User clicks on a problem list item from list view
 	2. System displays problem details (title, date, description, number of records) and its records
@@ -210,14 +218,15 @@
        If they are a Patient, they can also trigger use cases “Modifying Medical Record” or "Delete Medical Record".
 ***
 
-## Use case name: 12) Modify Problem
-* Participating Actors: Patient
-* Goal: changes details of a problem
-* Trigger: Patient indicates they want to modify a problem
-* Precondition: Patient logged in, problem selected
-* Postcondition: Problem modified
-* Constraints:  title < 30 chars; description < 300 chars
-* Related Artifacts: US 01.03.01, US 08.01.01
+| Use case name: | 12) Modify Problem <img width=1000/> |
+| --------------| :----------------|
+| Participating Actors: | Patient |
+| Goal: | changes details of a problem |
+| Trigger: |  Patient indicates they want to modify a problem |
+| Precondition: | Patient logged in, problem selected |
+| Postcondition: | Problem modified |
+| Constraints: | title < 30 chars; description < 300 chars |
+| Related Artifacts: | US 01.03.01, US 08.01.01 |
 #### Basic flow
 	1. Patient edits title, date, description and hits save.
 	2. System saves changed problem and its details into database.  Returns Patient to "Browse Problems".
@@ -229,13 +238,14 @@
 
 ***
 
-## Use case name: 13) Delete a Problem
-* Participating Actors: Patient
-* Goal: Delete a problem of Patient
-* Trigger: Patient indicates they want to delete a problem
-* Precondition: Patient logged in, problem exists
-* Postcondition: Problem and its related records are deleted from Patient's profile
-* Related Artifacts: US 01.04.01
+| Use case name: | 13) Delete a Problem <img width=1000/> |
+| --------------| :----------------|
+| Participating Actors: | Patient |
+| Goal: | Delete a problem of Patient |
+| Trigger: | Patient indicates they want to delete a problem |
+| Precondition: | Patient logged in, problem exists |
+| Postcondition: | Problem and its related records are deleted from Patient's profile |
+|  Related Artifacts:| US 01.04.01 |
 #### Basic flow
 	1. Patient long clicks a problem to be deleted
 	2. An edit and a delete button appears on the record list item.
@@ -247,13 +257,14 @@
 
 ***
 
-## Use case name: 14) Browse Records
-* Participating Actors: User (Patient, Provider)
-* Goal: See all records associated with a problem of a Patient
-* Trigger: User indicates they want to see records for a particular problem
-* Precondition: User logged in, selected a problem
-* Postcondition: See all records related to a specific problem of a specific Patient
-* Related Artifacts: US 02.01.01
+| Use case name: | 14) Browse Records <img width=1000/> |
+| --------------| :----------------|
+| Participating Actors: | User (Patient, Provider) |
+| Goal:  | See all records associated with a problem of a Patient |
+| Trigger: | User indicates they want to see records for a particular problem |
+| Precondition: |  User logged in, selected a problem |
+| Postcondition: |  See all records related  to a specific problem of a specific Patient |
+|  Related Artifacts: | US 02.01.01 |
 
 #### Basic flow
 	1. System displays all records related to a specific problem of a specific Patient
@@ -261,13 +272,14 @@
 
 ***
 
-## Use case name: 15) View a Medical Record
-* Participating Actors: User (Patient, Provider)
-* Goal: Displays all details about 1 record
-* Trigger: User indicates they want to view a record
-* Precondition: User logged in, record exists
-* Postcondition: Show details about record
-* Related Artifacts: US 02.03.01,US 02.04.01,US 02.05.01,US 02.06.01, US 02.07.01, US 02.08.01, US 11.04.01, US 10.02.01, US 09.02.01
+| Use case name: | 15) View a Medical Record <img width=1000/> | 
+| --------------| :----------------|
+| Participating Actors: | User (Patient, Provider) |
+| Goal: | Displays all details about 1 record |
+| Trigger: | User indicates they want to view a record |
+| Precondition: | User logged in, record exists |
+| Postcondition: | Show details about record|
+| Related Artifacts: | US 02.03.01,US 02.04.01,US 02.05.01,US 02.06.01, US 02.07.01, US 02.08.01, US 11.04.01, US 10.02.01, US 09.02.01 | 
 #### Basic flow
 	1. System displays record (title, comment, date, description, geolocation, body photos, photos)
 	2. User can choose to open map("View Geolocation") or display photo("View a Photo") . 
@@ -275,16 +287,16 @@
 
 ***
 
-## Use case name: 16) Create or Add Medical Record
-* Participating Actors: Patient
-* Goal: create a medical record and add it to a specific problem
-* Trigger: Patient indicates they want to create a record
-* Precondition: Patient logged in, know what they want to put in the medical record, problem exists
-* Postcondition: Record created
-* Constraints: number of photos, size of photo <  65536 bytes, number of body photos >= 2
-* Related Artifacts: US 01.05.01, US 02.02.01, US 02.03.01,US 02.04.01,US 02.05.01,US 02.06.01, US 02.08.01, US 08.01.01, US 09.01.01, US 09.01.02, US 09.03.01, US 11.01.01, US 11.02.01, US 11.03.01
-* Notes: offline add
-* Open Issues
+| Use case name: | 16) Create or Add Medical Record <img width=1000/> |
+| --------------| :----------------|
+| Participating Actors: | Patient 
+| Goal:  | create a medical record and add it to a specific problem |
+| Trigger: | Patient indicates they want to create a record |
+| Precondition: | Patient logged in, know what they want to put in the medical record, problem exists |
+| Postcondition: | Record created |
+| Constraints: | number of photos, size of photo <  65536 bytes, number of body photos >= 2 | 
+| Related Artifacts: | US 01.05.01, US 02.02.01, US 02.03.01,US 02.04.01,US 02.05.01,US 02.06.01, US 02.08.01, US 08.01.01, US 09.01.01, US 09.01.02, US 09.03.01, US 11.01.01, US 11.02.01, US 11.03.01 |
+| Notes: | offline add  Open Issues|
 #### Basic flow
 	1. Patient inputs geolocation, title, comment, body photos, photos
 	2. System generates date, saves record and its details into database and returns user to "Browse Records".
@@ -297,13 +309,14 @@
 ***
 
 
-## Use case name: 17) Add Comment record
-* Participating Actors: Provider
-* Goal: creates a medical record with only comment and add it to a problem
-* Trigger: Provider specifies a problem and indicates that they want to create a comment record
-* Precondition: Provider logged in, know what they want to put in the medical record, problem exists, record exists 
-* Postcondition: Comment Record created
-* Related Artifacts: US 07.01.03, US 02.07.01
+| Use case name: | 17) Add Comment record <img width=1000/> |
+| --------------| :----------------|
+| Participating Actors: | Provider |
+| Goal: | creates a medical record with only comment and add it to a problem |
+| Trigger: | Provider specifies a problem and indicates that they want to create a comment record |
+| Precondition: | Provider logged in, know what they want to put in the medical record, problem exists, record exists  |
+| Postcondition: | Comment Record created |
+| Related Artifacts: | US 07.01.03, US 02.07.01 |
 #### Basic flow
 	1. Provider inputs comment
 	2. System generates date, saves record, its comment to a specific problem into database.  
@@ -312,14 +325,15 @@
 ***
 
 
-## Use case name: 18) Modify Medical Record
-* Participating Actors: Patient
-* Goal: changes details of a record
-* Trigger: Patient indicates a problem and that they want to modify a record
-* Precondition: Patient logged in, know what they want to put in the medical record, problem exists, record exists  
-* Postcondition: Record modified
-* Constraints: number of photos, size of photo <  65536 bytes, number of body photos >= 2
-* Related Artifacts: US 01.05.01, US 02.02.01, US 02.03.01,US 02.04.01,US 02.05.01,US 02.06.01, US 02.08.01, US 08.01.01, US 09.01.01, US 09.01.02, US 09.03.01, US 11.01.01, US 11.02.01, US 11.03.01
+| Use case name: | 18) Modify Medical Record <img width=1000/> |
+| --------------| :----------------|
+| Participating Actors: | Patient |
+| Goal: | changes details of a record |
+| Trigger: | Patient indicates a problem and that they want to modify a record |
+| Precondition: | Patient logged in, know what they want to put in the medical record, problem exists, record exists |  
+| Postcondition: | Record modified |
+| Constraints:| number of photos, size of photo <  65536 bytes, number of body photos >= 2 |
+| Related Artifacts: |US 01.05.01, US 02.02.01, US 02.03.01,US 02.04.01,US 02.05.01,US 02.06.01, US 02.08.01, US 08.01.01, US 09.01.01, US 09.01.02, US 09.03.01, US 11.01.01, US 11.02.01, US 11.03.01 | 
 #### Basic flow
 	1. Patient edits geolocation, title, comment, body photos, photos
 	2. System saves changed record, its details to a specific problem into database and returns 
@@ -333,7 +347,8 @@
 ***
 
 
-## Use case name: 19) Delete a Record
+## Use case name: 19) Delete a Record <img width=1000/>
+| --------------| :----------------|
 * Participating Actors: Patient
 * Goal: Delete a specific record on database
 * Trigger: Patient clicks yes on confirmation dialog box
@@ -353,7 +368,8 @@
 ***
 
 
-## Use case name: 20) View a photo
+## Use case name: 20) View a photo <img width=1000/>
+| --------------| :----------------|
 * Participating Actors: User (Patient, Provider)
 * Goal: Display records’ photos
 * Trigger: User indicates they want to view photos for a specific record
@@ -372,7 +388,8 @@
 	
 ***
 
-## Use case name: 21) Delete a record’s photos
+## Use case name: 21) Delete a record’s photos <img width=1000/>
+| --------------| :----------------|
 * Participating Actors: User (Patient)
 * Goal: Delete a record’s photos
 * Trigger: User indicates they want to delete a photo for a specific record
@@ -386,7 +403,8 @@
 
 ***
 
-## Use case name: 22) Add a record’s photo
+## Use case name: 22) Add a record’s photo <img width=1000/>
+| --------------| :----------------|
 * Participating Actors: Patient
 * Goal: Add record’s photo
 * Trigger: Patient indicates they want to add photo to a specific record
@@ -404,7 +422,8 @@
 	1.2 Returns to 1
 ***
 
-## Use case name: 23) View geolocation
+## Use case name: 23) View geolocation <img width=1000/>
+| --------------| :----------------|
 * Participating Actors: User(Patient, Provider)
 * Goal: view on a map location of a specific record
 * Trigger: User indicates they want to view geolocation for specific record
@@ -422,7 +441,8 @@
 
 ***
 
-## Use case name: 24) Add geolocation
+## Use case name: 24) Add geolocation <img width=1000/>
+| --------------| :----------------|
 * Participating Actors: User(Patient)
 * Goal: add a map location to a specific record
 * Trigger: User indicates they want to add geolocation for specific record
@@ -435,7 +455,8 @@
 
 ***
 
-## Use case name: 25) Modify geolocation
+## Use case name: 25) Modify geolocation <img width=1000/>
+| --------------| :----------------|
 * Participating Actors: Patient
 * Goal: modify a map location to a specific record
 * Trigger: Patient indicates they want to modify geolocation for specific record
@@ -448,8 +469,9 @@
 
 ***
 
-## Use case name: 26) Delete a Geolocation
-* Participating Actors: User (Patient)
+## Use case name: 26) Delete a Geolocation <img width=1000/>
+| --------------| :----------------|
+* Participating Actors: User (Patient) 
 * Goal: Delete a specific geolocation of a record on database
 * Trigger: User indicates they want to modify geolocation  for specific record
 * Precondition: User logged in, User specifies specific problem, specific record,  record exists
@@ -461,40 +483,43 @@
 
 ***
 
-## Use case name: 27) View a Body location
-* Participating Actors: User (Patient, Provider)
-* Goal: Display body location data for a specific record
-* Trigger: User indicates they want to view a body location data for a specific record
-* Precondition: User logged in, User specifies specific problem, specific record,  record exists
-* Postcondition: Show  body location data
-* Related Artifacts: US 02.04.01,US 11.02.01, US 11.04.01
+| Use case name:| 27) View a Body location <img width=1000/>|
+| --------------| :----------------|
+| Participating Actors: |User (Patient, Provider)|
+| Goal: |Display body location data for a specific record|
+| Trigger:| User indicates they want to view a body location data for a specific record|
+| Precondition: |User logged in, User specifies specific problem, specific record,  record exists|
+| Postcondition: |Show  body location data|
+| Related Artifacts: |US 02.04.01,US 11.02.01, US 11.04.01|
 #### Basic flow
 	1. System displays body location data
 	2. User indicates they have finished interacting with body locations
 	3. System returns User to "View a record"
 ***
 
-## Use case name: 28) Modify a Body location
-* Participating Actors: Patient
-* Goal: Modify a record’s body location data  for a specific record
-* Trigger: User indicates they want to modify body location data  for a specific record
-* Precondition: User logged in, User specifies specific problem, specific record,  record exists
-* Postcondition: Modifies body location data and saves into database
-* Related Artifacts: US 02.04.01,US 08.01.01
-#### Basic flow
+| Use case name: | 28) Modify a Body location <img width=1000/> |
+| --------------| :----------------|
+| Participating Actors:| Patient |
+| Goal:| Modify a record’s body location data  for a specific record |
+| Trigger:| User indicates they want to modify body location data  for a specific record |
+| Precondition:| User logged in, User specifies specific problem, specific record,  record exists |
+| Postcondition:| Modifies body location data and saves into database |
+| Related Artifacts:| US 02.04.01,US 08.01.01| 
+#### Basic flow 
 	1. Patient modifies body location data and hits save
 	2. System saves modified body location data for a specific record into database
        and returns Patient to "Modify a Record". Updates the record's view.
 
 ***
 
-## Use case name: 29) Add a Body location
-* Participating Actors: Patient
-* Goal: Add a record’s body location data  for a specific record
-* Trigger: User indicates they want to add body location data  for a specific record
-* Precondition: User logged in, User specifies specific problem, specific record,  record exists
-* Postcondition: Add body location data and saves into database
-* Related Artifacts: US 02.04.01, US 11.02.01, US 11.03.01
+| Use case name: | 29) Add a Body location <img width=1000/> |
+| --------------| :----------------|
+| Participating Actors: | Patient |
+| Goal: | Add a record’s body location data  for a specific record |
+| Trigger: | User indicates they want to add body location data  for a specific record |
+| Precondition: | User logged in, User specifies specific problem, specific record,  record exists |
+| Postcondition: | Add body location data and saves into database |
+| Related Artifacts: | US 02.04.01, US 11.02.01, US 11.03.01 |
 #### Basic flow
 	1. Patient add body location data
 	2. System saves body location data  for a specific record  into database
@@ -506,26 +531,28 @@
 	1.1  System raises error “Body location data should have at least front and back pictures”, go to 1
 ***
 
-## Use case name: 30) Delete a Body location data
-* Participating Actors: User (Patient)
-* Goal: Delete a specific body location data for a specific record
-* Trigger: User indicates they want to delete body location data of for a specific record
-* Precondition: User logged in, User specifies specific problem, specific record,  record exists
-* Postcondition: Delete body location data  from database
-* Related Artifacts: US 02.04.01
-* Notes: Not included in the storyboard, will be implemented in the future.
+| Use case name: 30) Delete a Body location data <img width=1000/> |
+| --------------| :----------------|
+| Participating Actors: | User (Patient) |
+| Goal: | Delete a specific body location data for a specific record |
+| Trigger: | User indicates they want to delete body location data of for a specific record |
+| Precondition: | User logged in, User specifies specific problem, specific record,  record exists |
+| Postcondition: | Delete body location data  from database |
+| Related Artifacts: | US 02.04.01 |
+| Notes: | Not included in the storyboard, will be implemented in the future. |
 #### Basic flow
 	1. System removes body location for a specific record data from database. Updates record's view.
 
 ***
 
-## Use case name: 31) Search
-* Participating Actors: User (Patient, Provider)
-* Goal: Queries all relevant problems and records that match search terms
-* Trigger: User inputs their search terms and search
-* Precondition: User logged in
-* Postcondition: Display all problems and records matching search terms
-* Related Artifacts: US 04.01.01, US 04.02.01, US 04.02.02
+| Use case name: | 31) Search <img width=1000/> |
+| --------------| :----------------|
+| Participating Actors: | User (Patient, Provider) |
+| Goal: | Queries all relevant problems and records that match search terms |
+| Trigger: | User inputs their search terms and search |
+| Precondition:|  User logged in |
+| Postcondition: | Display all problems and records matching search terms |
+| Related Artifacts: | US 04.01.01, US 04.02.01, US 04.02.02 |
 #### Basic flow
 	1. User inputs search terms
 	2. System displays all problems and records matching search terms
@@ -534,26 +561,28 @@ User’s inputs does not match any problems or records
   	1.1 System raises “no results”
 ***	 
 
-## Use case name: 32) Notification
-* Participating Actors: Patient
-* Goal: notifies Patient to create a new record
-* Trigger: alarm
-* Precondition: specified time for alarm
-* Postcondition: Patient was reminded
-* Related Artifacts: US 02.09.01
+| Use case name: | 32) Notification <img width=1000/> |
+| --------------| :----------------|
+| Participating Actors: | Patient |
+| Goal: | notifies Patient to create a new record  |
+| Trigger: | alarm |
+| Precondition: | specified time for alarm |
+| Postcondition: | Patient was reminded |
+| Related Artifacts: | US 02.09.01 |
 #### Basic flow
 	1. System sets off alarm, creates push notification
 	2. User clicks on notification, go to -> User case “Create or Add Medical Record”
 ***
 
 
-## Use case name: 33) Show slideshows photos for a problem
-* Participating Actors: User (Patient, Provider)
-* Goal: Displays all photos for a problem
-* Trigger: User indicates which problem they want to see photos for
-* Precondition: User logged in, User specifies specific problem, problem exists
-* Postcondition: Display all photos for that problem in a slide show
-* Related Artifacts: US 02.10.01
+| Use case name: | 33) Show slideshows photos for a problem <img width=1000/> |
+| --------------| :----------------|
+| Participating Actors: | User (Patient, Provider) |
+| Goal: | Displays all photos for a problem |
+| Trigger: | User indicates which problem they want to see photos for |
+| Precondition: | User logged in, User specifies specific problem, problem exists |
+| Postcondition: | Display all photos for that problem in a slide show |
+| Related Artifacts: | US 02.10.01 |
 #### Basic flow
 	1. System displays all all photos for that problem in a slide show
 	2. User decides exit out of slideshow.
@@ -566,13 +595,14 @@ User’s inputs does not match any problems or records
 
 ***
 
-## Use case name: 34) View all geolocation of all records in a problem
-* Participating Actors: User(Patient, Provider)
-* Goal: view on a map locations of all records associated with a problem
-* Trigger: User indicates they want to view a problem's geolocations
-* Precondition: User logged in, User specifies specific problem, problem exists
-* Postcondition: Multiple markers that indicates records' locations for a specific problem
-* Related Artifacts: US 10.03.01
+| Use case name: | 34) View all geolocation of all records in a problem <img width=1000/> |
+| --------------| :----------------|
+| Participating Actors: | User(Patient, Provider) |
+| Goal: | view on a map locations of all records associated with a problem |
+| Trigger: | User indicates they want to view a problem's geolocations |
+| Precondition: | User logged in, User specifies specific problem, problem exists |
+| Postcondition: | Multiple markers that indicates records' locations for a specific problem |
+| Related Artifacts: | US 10.03.01 |
 #### Basic flow
 	1. User viewing problem and clicks on "View all Records on Map" button
 	2. System displays a marker on a map for for all records in the problem
@@ -584,38 +614,41 @@ User’s inputs does not match any problems or records
 	1.2 Go to 4.
 ***
 
-## Use case name: 35) Add Notification Alarm
-* Participating Actors: Patient
-* Goal: Patient set up a notification alarm.
-* Trigger: Patient indicates they want an alarm
-* Precondition: Patient logged in, Problem selected 
-* Postcondition: Notification alarm set
-* Related Artifacts: US 02.09.01
+| Use case name: | 35) Add Notification Alarm <img width=1000/> |
+| --------------| :----------------|
+| Participating Actors: | Patient |
+| Goal: | Patient set up a notification alarm. |
+| Trigger: | Patient indicates they want an alarm |
+| Precondition: | Patient logged in, Problem selected  |
+| Postcondition: | Notification alarm set |
+| Related Artifacts: | US 02.09.01 |
 #### Basic flow
 	1. System opens alarm clock and prompts Patient to enter time.
 	2. Patient sets time and recurrence of notification.
 	3. System adds notification to database, updates and displays "Browse Notifications Alarms."  
 ***
 
-## Use case name: 36) Delete Notification
-* Participating Actors: Patient
-* Goal: Patient deletes a notification alarm.
-* Trigger: Patient indicates they want to delete an alarm
-* Precondition: Patient logged in, Problem selected 
-* Postcondition: Notification alarm deleted
-* Related Artifacts: US 02.09.01
+| Use case name: | 36) Delete Notification <img width=1000/> |
+| --------------| :----------------|
+| Participating Actors: | Patient |
+| Goal: | Patient deletes a notification alarm. |
+| Trigger: | Patient indicates they want to delete an alarm |
+| Precondition: Patient logged in, Problem selected  |
+| Postcondition: | Notification alarm deleted | 
+| Related Artifacts: | US 02.09.01 | 
 #### Basic flow
 	1. Patient selects alarm to be deleted.
 	2. System deletes alarm, updates database and "Browse Notification Alarms" view.
 ***
 
-## Use case name: 37) Browse Notification Alarms
-* Participating Actors: Patient
-* Goal: Patient browses notification alarms for a problem
-* Trigger: Patient indicates they want to browse notification alarms for a problem
-* Precondition: Patient logged in, Problem selected 
-* Postcondition: Notification alarms displayed
-* Related Artifacts: US 02.09.01
+| Use case name: | 37) Browse Notification Alarms <img width=1000/> |
+| --------------| :----------------|
+| Participating Actors: | Patient | 
+| Goal: | Patient browses notification alarms for a problem |
+| Trigger: | Patient indicates they want to browse notification alarms for a problem |
+| Precondition: | Patient logged in, Problem selected  |
+| Postcondition: | Notification alarms displayed |
+| Related Artifacts: | US 02.09.01 |
 #### Basic flow
 	1. System displays notification alarms for problem selected
 	2. Patient is able to add, modify or delete an alarm
@@ -626,13 +659,14 @@ User’s inputs does not match any problems or records
 	1.2 Go to 2
 ***
 
-## Use case name: 38) Modify Notification Alarm
-* Participating Actors: Patient
-* Goal: Patient modifies a notification alarm.
-* Trigger: Patient indicates they want to modify an alarm
-* Precondition: Patient logged in, Problem selected , notification alarm selected
-* Postcondition: Notification alarm updated
-* Related Artifacts: US 02.09.01
+| Use case name: 38) Modify Notification Alarm <img width=1000/> |
+| --------------| :----------------|
+| Participating Actors: | Patient  |
+| Goal: | Patient modifies a notification alarm. |
+| Trigger: | Patient indicates they want to modify an alarm |
+| Precondition: | Patient logged in, Problem selected , notification alarm selected |
+| Postcondition: | Notification alarm updated |
+| Related Artifacts: | US 02.09.01 |
 #### Basic flow
 	1. System opens alarm clock and prompts Patient to enter time.
 	2. Patient sets time and recurrence of notification.
