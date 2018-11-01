@@ -469,15 +469,15 @@
 
 ***
 
-## Use case name: 26) Delete a Geolocation <img width=1000/>
+| Use case name: |26) Delete a Geolocation <img width=1000/>|
 | --------------| :----------------|
-* Participating Actors: User (Patient) 
-* Goal: Delete a specific geolocation of a record on database
-* Trigger: User indicates they want to modify geolocation  for specific record
-* Precondition: User logged in, User specifies specific problem, specific record,  record exists
-* Postcondition: Geolocation for specific record is deleted from database
-* Related Artifacts: US 02.03.01
-* Notes: Not included in the storyboard, will be implemented in the future.
+| Participating Actors:| User (Patient) |
+| Goal:| Delete a specific geolocation of a record on database|
+| Trigger: |User indicates they want to modify geolocation  for specific record|
+| Precondition: |User logged in, User specifies specific problem, specific record,  record exists|
+| Postcondition:| Geolocation for specific record is deleted from database|
+| Related Artifacts:| US 02.03.01|
+| Notes: |Not included in the storyboard, will be implemented in the future.|
 #### Basic flow
 	1. System removes specific record’s specific geolocation from database.Updated the record's view.
 
