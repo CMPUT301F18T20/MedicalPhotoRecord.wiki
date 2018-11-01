@@ -531,7 +531,7 @@
 	1.1  System raises error “Body location data should have at least front and back pictures”, go to 1
 ***
 
-| Use case name: 30) Delete a Body location data <img width=1000/> |
+| Use case name: | 30) Delete a Body location data <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors: | User (Patient) |
 | Goal: | Delete a specific body location data for a specific record |
