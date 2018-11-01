@@ -347,14 +347,14 @@
 ***
 
 
-## Use case name: 19) Delete a Record <img width=1000/>
+| Use case name: | 19) Delete a Record <img width=1000/> |
 | --------------| :----------------|
-* Participating Actors: Patient
-* Goal: Delete a specific record on database
-* Trigger: Patient clicks yes on confirmation dialog box
-* Precondition: Patient logged in, know what they want to put in the medical record, problem exists, record exists 
-* Postcondition: Record deleted from database
-* Related Artifacts: US 02.02.01
+| Participating Actors: | Patient |
+| Goal: | Delete a specific record on database|
+| Trigger:| Patient clicks yes on confirmation dialog box|
+| Precondition:| Patient logged in, know what they want to put in the medical record, problem exists, record exists |
+| Postcondition:| Record deleted from database|
+| Related Artifacts: |US 02.02.01|
 #### Basic flow
 	1. Patient long clicks on record list item to be deleted.
 	2. An edit and a delete button appears on the record list item.
@@ -368,14 +368,14 @@
 ***
 
 
-## Use case name: 20) View a photo <img width=1000/>
+| Use case name: | 20) View a photo <img width=1000/> |
 | --------------| :----------------|
-* Participating Actors: User (Patient, Provider)
-* Goal: Display records’ photos
-* Trigger: User indicates they want to view photos for a specific record
-* Precondition: User logged in, User specifies specific problem, specific record,  record exists
-* Postcondition: Show records’ photos
-* Related Artifacts: US 02.06.01, US 09.02.01
+| Participating Actors: | User (Patient, Provider) |
+| Goal: | Display records’ photos |
+| Trigger: | User indicates they want to view photos for a specific record |
+| Precondition: | User logged in, User specifies specific problem, specific record,  record exists |
+| Postcondition: | Show records’ photos |
+| Related Artifacts: | US 02.06.01, US 09.02.01 |
 #### Basic flow
 	1. System displays records’ photos in a slideshow view
 	2. User indicates they have finished interacting with photos
@@ -388,29 +388,29 @@
 	
 ***
 
-## Use case name: 21) Delete a record’s photos <img width=1000/>
+| Use case name: | 21) Delete a record’s photos <img width=1000/> |
 | --------------| :----------------|
-* Participating Actors: User (Patient)
-* Goal: Delete a record’s photos
-* Trigger: User indicates they want to delete a photo for a specific record
-* Precondition: User logged in, User specifies specific problem, specific record,  record exists
-* Postcondition: Record’s photo deleted from database
-* Related Artifact: US 09.02.01
-* Notes: Not in the story board but will be implemented in the future.
+| Participating Actors:|  User (Patient) |
+| Goal: | Delete a record’s photos |
+| Trigger: | User indicates they want to delete a photo for a specific record |
+| Precondition: | User logged in, User specifies specific problem, specific record,  record exists |
+| Postcondition: | Record’s photo deleted from database |
+| Related Artifact: | US 09.02.01 |
+| Notes: | Not in the story board but will be implemented in the future. |
 #### Basic flow
 	1. User selects and delete a record’s photo
 	2. System delete the photo from database. Updates record's view.
 
 ***
 
-## Use case name: 22) Add a record’s photo <img width=1000/>
+| Use case name: | 22) Add a record’s photo <img width=1000/> |
 | --------------| :----------------|
-* Participating Actors: Patient
-* Goal: Add record’s photo
-* Trigger: Patient indicates they want to add photo to a specific record
-* Precondition: Patient logged in, Patient specifies specific problem, specific record,  record exists
-* Postcondition: Record’s photo added into database
-* Related Artifact: US 02.06.01, US 09.01.01, US 09.01.02, US 09.03.01
+| Participating Actors: | Patient |
+| Goal: | Add record’s photo |
+| Trigger: | Patient indicates they want to add photo to a specific record |
+| Precondition: | Patient logged in, Patient specifies specific problem, specific record,  record exists |
+| Postcondition: | Record’s photo added into database |
+| Related Artifact: | US 02.06.01, US 09.01.01, US 09.01.02, US 09.03.01 |
 #### Basic flow
 	1. Patient adds a record’s photo and hits save
 	2. System add record’s photo into database. Updates record's view.
@@ -422,14 +422,14 @@
 	1.2 Returns to 1
 ***
 
-## Use case name: 23) View geolocation <img width=1000/>
+| Use case name: | 23) View geolocation <img width=1000/> |
 | --------------| :----------------|
-* Participating Actors: User(Patient, Provider)
-* Goal: view on a map location of a specific record
-* Trigger: User indicates they want to view geolocation for specific record
-* Precondition: User logged in, User specifies specific problem, specific record,  record exists
-* Postcondition: A marker that indicates where the records was recorded is displayed on the map
-* Related Artifacts: US 10.02.01
+| Participating Actors: | User(Patient, Provider) |
+| Goal: | view on a map location of a specific record |
+| Trigger: | User indicates they want to view geolocation for specific record |
+| Precondition: | User logged in, User specifies specific problem, specific record,  record exists |
+| Postcondition: | A marker that indicates where the records was recorded is displayed on the map |
+| Related Artifacts: | US 10.02.01 |
 #### Basic flow
 	1. System displays marker of record on map
 	2. User indicates they have finished interacting with map
@@ -441,28 +441,28 @@
 
 ***
 
-## Use case name: 24) Add geolocation <img width=1000/>
+| Use case name: | 24) Add geolocation <img width=1000/> |
 | --------------| :----------------|
-* Participating Actors: User(Patient)
-* Goal: add a map location to a specific record
-* Trigger: User indicates they want to add geolocation for specific record
-* Precondition: User logged in, User specifies specific problem, specific record,  record exists
-* Postcondition: Geolocation for specific record is saved into database
-* Related Artifacts: US 10.01.01, US 02.03.01
+| Participating Actors: | User(Patient) |
+| Goal: | add a map location to a specific record |
+| Trigger: | User indicates they want to add geolocation for specific record |
+| Precondition: | User logged in, User specifies specific problem, specific record,  record exists |
+| Postcondition: | Geolocation for specific record is saved into database |
+| Related Artifacts: | US 10.01.01, US 02.03.01 |
 #### Basic flow
 	1. User inputs map data
 	2. System saves that map data into record and into database
 
 ***
-
-## Use case name: 25) Modify geolocation <img width=1000/>
+ 
+| Use case name: | 25) Modify geolocation <img width=1000/> |
 | --------------| :----------------|
-* Participating Actors: Patient
-* Goal: modify a map location to a specific record
-* Trigger: Patient indicates they want to modify geolocation for specific record
-* Precondition: Patient logged in, Patient specifies specific problem, specific record, record exists
-* Postcondition: Geolocation for specific record is saved into database
-* Related Artifacts: US 08.01.01, US 10.01.01
+| Participating Actors: | Patient |
+| Goal: | modify a map location to a specific record |
+| Trigger: | Patient indicates they want to modify geolocation for specific record |
+| Precondition: | Patient logged in, Patient specifies specific problem, specific record, record exists |
+| Postcondition: | Geolocation for specific record is saved into database |
+| Related Artifacts: | US 08.01.01, US 10.01.01 |
 #### Basic flow
 	1. Patient inputs modified map data and hits save
 	2. System saves that modified map data into record and into database and returns Patient to "Modify a Record"
