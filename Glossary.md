@@ -39,5 +39,5 @@
 
 **User Account**:<br/> Used to identify a Patient or Provider in the application. Consists of contact information (email/phone number) and system generated userID<br/>
 
-## License
+## Open Sources License
 **GPL-3.0** [ Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>](https://github.com/CMPUT301F18T20/MedicalPhotoRecord/blob/master/LICENSE)
