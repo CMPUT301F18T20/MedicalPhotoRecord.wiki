@@ -1,1 +1,0 @@
-https://github.com/CMPUT301F18T20/MedicalPhotoRecord/blob/master/LICENSE
