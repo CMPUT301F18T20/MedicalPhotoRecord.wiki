@@ -1,26 +1,14 @@
-## Use case name: 0) Login
-* Participating Actors: User (Patient, Provider), User database
-* Goal: Login to the application
-* Trigger: User opens application
-* Precondition: User has not logged in or they logged out of previous session, User has internet connection
-* Postcondition: User successfully logged in
-* Constraints: UserID >= 8 numeric characters
-* Related Artifacts: US 03.01.01, US 03.01.02
-#### Basic flow
-	1. User opens the application
-	2. System prompts User to enter UserID
-	3. User enters their UserID
-	4. System checks database if UserID is valid, if so they are logged in according to their role.
-#### Exception
-	4 User has input an invalid UserID
-	4.1 System prompts that UserID does not exist suggests User to signup. 
-        Does not erase entered UserID so User can edit if they made a mistake.
-	4.2 Go to 2
-
-	4 User has input a UserID with less than 8 characters or non numeric characters
-	4.1 System prompts that UserID must be longer than 8 characters and they must all be numeric. 
-        Does not erase entered UserID.
-	4.2 Go to 2
+| Use case name:| 0) Login |
+| ------------- | :----------|
+| Participating Actors: | User (Patient, Provider), User database
+| Goal: | Login to the application
+| Trigger: | User opens application
+| Precondition: | User has not logged in or they logged out of previous session, User has internet connection
+| Postcondition: | User successfully logged in
+| Constraints: | UserID >= 8 numeric characters
+| Related Artifacts: |US 03.01.01, US 03.01.02
+| Basic flow |1. User opens the application <br> 2. System prompts User to enter UserID <br> 3. User enters their UserID <br> 4. System checks database if UserID is valid, if so they are logged in according to their role. |
+| Exception | 4 User has input an invalid UserID <br> 4.1 System prompts that UserID does not exist suggests User to signup. <br> Does not erase entered UserID so User can edit if they made a mistake. <br> 4.2 Go to 2 <br><br> 4 User has input a UserID with less than 8 characters or non numeric characters <br> 4.1 System prompts that UserID must be longer than 8 characters and they must all be numeric. <br> Does not erase entered UserID. <br> 4.2 Go to 2
 
 ***
 
