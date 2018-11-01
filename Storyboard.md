@@ -1,1 +1,6 @@
-![Storyboard](https://drive.google.com/open?id=1VMeq2n9gep8Glr4OXtDdF_HXjFFIHdJY)
+# Storyboard
+This is the storyboard for use cases of MedicalPhotoRecord.
+***
+## Patient
+
+## Provider
