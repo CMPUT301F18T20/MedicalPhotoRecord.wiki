@@ -506,11 +506,7 @@
 | Precondition:| User logged in, User specifies specific problem, specific record,  record exists |
 | Postcondition:| Modifies body location data and saves into database |
 | Related Artifacts:| US 02.04.01,US 08.01.01| 
-#### Basic flow 
-	1. Patient modifies body location data and hits save
-	2. System saves modified body location data for a specific record into database
-       and returns Patient to "Modify a Record". Updates the record's view.
-
+| Basic flow  | 1. Patient modifies body location data and hits save <br> 2. System saves modified body location data for a specific record into database and returns Patient to "Modify a Record". Updates the record's view. | 
 ***
 
 | Use case name: | 29) Add a Body location <img width=1000/> |
@@ -521,15 +517,8 @@
 | Precondition: | User logged in, User specifies specific problem, specific record,  record exists |
 | Postcondition: | Add body location data and saves into database |
 | Related Artifacts: | US 02.04.01, US 11.02.01, US 11.03.01 |
-#### Basic flow
-	1. Patient add body location data
-	2. System saves body location data  for a specific record  into database
-#### Exceptions
-	1. Patient did not input 2 or more body location pictures
-	1.1 System raises error “Body location data should have at least 2 body location pictures”, go to 1
-
-	1. Patient did not input front and back body location photos
-	1.1  System raises error “Body location data should have at least front and back pictures”, go to 1
+| Basic flow | 1. Patient add body location data <br> 2. System saves body location data  for a specific record  into database | 
+| Exceptions | 1. Patient did not input 2 or more body location pictures <br> 1.1 System raises error “Body location data should have at least 2 body location pictures”, go to 1 <br><br> 1. Patient did not input front and back body location photos <br> 1.1  System raises error “Body location data should have at least front and back pictures”, go to 1 | 
 ***
 
 | Use case name: | 30) Delete a Body location data <img width=1000/> |
@@ -541,8 +530,7 @@
 | Postcondition: | Delete body location data  from database |
 | Related Artifacts: | US 02.04.01 |
 | Notes: | Not included in the storyboard, will be implemented in the future. |
-#### Basic flow
-	1. System removes body location for a specific record data from database. Updates record's view.
+| Basic flow | 1. System removes body location for a specific record data from database. Updates record's view. |
 
 ***
 
@@ -554,12 +542,8 @@
 | Precondition:|  User logged in |
 | Postcondition: | Display all problems and records matching search terms |
 | Related Artifacts: | US 04.01.01, US 04.02.01, US 04.02.02 |
-#### Basic flow
-	1. User inputs search terms
-	2. System displays all problems and records matching search terms
-#### Exception
-User’s inputs does not match any problems or records
-  	1.1 System raises “no results”
+| Basic flow | 1. User inputs search terms <br> 2. System displays all problems and records matching search terms |
+| Exception | 1 User’s inputs does not match any problems or records <br> 1.1 System raises “no results” | 
 ***	 
 
 | Use case name: | 32) Notification <img width=1000/> |
@@ -570,9 +554,7 @@ User’s inputs does not match any problems or records
 | Precondition: | specified time for alarm |
 | Postcondition: | Patient was reminded |
 | Related Artifacts: | US 02.09.01 |
-#### Basic flow
-	1. System sets off alarm, creates push notification
-	2. User clicks on notification, go to -> User case “Create or Add Medical Record”
+| Basic flow | 1. System sets off alarm, creates push notification <br> 2. User clicks on notification, go to -> User case “Create or Add Medical Record” |
 ***
 
 
@@ -584,15 +566,9 @@ User’s inputs does not match any problems or records
 | Precondition: | User logged in, User specifies specific problem, problem exists |
 | Postcondition: | Display all photos for that problem in a slide show |
 | Related Artifacts: | US 02.10.01 |
-#### Basic flow
-	1. System displays all all photos for that problem in a slide show
-	2. User decides exit out of slideshow.
-	3. System displays "View a Problem."
-
-#### Exception
-	1. No photos to display
-	1.1 System displays "No Photos"
-	1.2 Go to 3
+| Basic flow | 1. System displays all all photos for that problem in a slide show <br> 2. User decides exit out of slideshow. <br> 3. System displays "View a Problem." | 
+ 
+| Exception | 1. No photos to display <br> 1.1 System displays "No Photos" <br>1.2 Go to 3 | 
 
 ***
 
@@ -604,15 +580,8 @@ User’s inputs does not match any problems or records
 | Precondition: | User logged in, User specifies specific problem, problem exists |
 | Postcondition: | Multiple markers that indicates records' locations for a specific problem |
 | Related Artifacts: | US 10.03.01 |
-#### Basic flow
-	1. User viewing problem and clicks on "View all Records on Map" button
-	2. System displays a marker on a map for for all records in the problem
-	3. User exits out of map 
-	4. System displays "View Problem".
-#### Exception
-	1. No geolocation to display
-	1.1 System displays "No Geolocation Set"
-	1.2 Go to 4.
+| Basic flow | 1. User viewing problem and clicks on "View all Records on Map" button <br> 2. System displays a marker on a map for for all records in the problem<br> 3. User exits out of map  <br> 4. System displays "View Problem". |
+| Exception |1. No geolocation to display <br> 1.1 System displays "No Geolocation Set" <br> 1.2 Go to 4. |
 ***
 
 | Use case name: | 35) Add Notification Alarm <img width=1000/> |
@@ -623,10 +592,7 @@ User’s inputs does not match any problems or records
 | Precondition: | Patient logged in, Problem selected  |
 | Postcondition: | Notification alarm set |
 | Related Artifacts: | US 02.09.01 |
-#### Basic flow
-	1. System opens alarm clock and prompts Patient to enter time.
-	2. Patient sets time and recurrence of notification.
-	3. System adds notification to database, updates and displays "Browse Notifications Alarms."  
+| Basic flow | 1. System opens alarm clock and prompts Patient to enter time. <br> 2. Patient sets time and recurrence of notification. <br> 3. System adds notification to database, updates and displays "Browse Notifications Alarms."  |
 ***
 
 | Use case name: | 36) Delete Notification <img width=1000/> |
@@ -637,9 +603,7 @@ User’s inputs does not match any problems or records
 | Precondition: Patient logged in, Problem selected  |
 | Postcondition: | Notification alarm deleted | 
 | Related Artifacts: | US 02.09.01 | 
-#### Basic flow
-	1. Patient selects alarm to be deleted.
-	2. System deletes alarm, updates database and "Browse Notification Alarms" view.
+| Basic flow | 1. Patient selects alarm to be deleted. <br> 2. System deletes alarm, updates database and "Browse Notification Alarms" view.|
 ***
 
 | Use case name: | 37) Browse Notification Alarms <img width=1000/> |
@@ -650,14 +614,9 @@ User’s inputs does not match any problems or records
 | Precondition: | Patient logged in, Problem selected  |
 | Postcondition: | Notification alarms displayed |
 | Related Artifacts: | US 02.09.01 |
-#### Basic flow
-	1. System displays notification alarms for problem selected
-	2. Patient is able to add, modify or delete an alarm
+| Basic flow | 1. System displays notification alarms for problem selected <br>2. Patient is able to add, modify or delete an alarm |
 
-#### Exception
-	1 No alarm set for problem
-	1.1 System displays "No alarm set for problem"
-	1.2 Go to 2
+| Exception| 1 No alarm set for problem <br> 1.1 System displays "No alarm set for problem" <br> 1.2 Go to 2 |
 ***
 
 | Use case name: | 38) Modify Notification Alarm <img width=1000/> |
@@ -668,9 +627,6 @@ User’s inputs does not match any problems or records
 | Precondition: | Patient logged in, Problem selected , notification alarm selected |
 | Postcondition: | Notification alarm updated |
 | Related Artifacts: | US 02.09.01 |
-#### Basic flow
-	1. System opens alarm clock and prompts Patient to enter time.
-	2. Patient sets time and recurrence of notification.
-	3. System updates notification to database, updates and displays "Browse Notifications."  
+| Basic flow | 1. System opens alarm clock and prompts Patient to enter time. <br> 2. Patient sets time and recurrence of notification. <br> 3. System updates notification to database, updates and displays "Browse Notifications." |
 ***
 
