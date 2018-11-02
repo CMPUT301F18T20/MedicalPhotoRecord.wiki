@@ -1,26 +1,26 @@
 
 # Table of contents
 
-|0.[Login](#login) | 20. [Login](#Login)  |
+|0.[Login](#login) | 20. [View a Photo](#viewphoto)  |
 |:-------------------|:-------|
-|1. [Log Out](#logout) | 21. [Login](#Login)  |
-|2. [Create A User](#createuser) | 22. [Login](#Login)  |
-|3. [View User Info](#viewuser) | 23. [Login](#Login)  |
-|4. [Modify User Info](#modifyuserinfo) | 24. [Login](#Login)  |
-|5. [Browse Patients](#browsepatients) | 25. [Login](#Login)  |
-|6. [Assignment of Patient](#assignmentpatient) | 26. [Login](#Login)  |
-|7. [Delete a User](#deleteuser) | 27. [Login](#Login)  |
-|8. [Unassign a Patient](#unassignpatient) | 28. [Login](#Login)  |
-|9. [Browse Problems](#browseproblems) | 29. [Login](#Login)  |
-|10. [Add a Problem](#addproblem) | 30. [Login](#Login) | 
-|11. [View a problem](#viewproblem) | 31. [Login](#Login) |
-|12. [Modify Problem](#modifyproblem) | 32. [Login](#Login) |
-|13. [Delete a Problem](#deleteproblem) | 33. [Login](#Login) |
-|14. [Browse Records](#browserecords) | 34. [Login](#Login) |
-|15. [View a Medical Record](#viewmedicalrecord) | 35. [Login](#Login) |
-|16. [Create or Add Medical Record](#addmedicalrecord) | 36. [Login](#Login) |
-|17. [Add Comment record](#addcommentrecord) | 37. [Login](#Login) |
-|18. [Modify Medical Record](#modifymedicalrecord) | 38. [Login](#Login) |
+|1. [Log Out](#logout) | 21. [Delete a record’s photos](#derp)  |
+|2. [Create A User](#createuser) | 22. [Add a record’s photo](#arp)  |
+|3. [View User Info](#viewuser) | 23. [View geolocation](#vgl)  |
+|4. [Modify User Info](#modifyuserinfo) | 24. [Add geolocation](#agl)  |
+|5. [Browse Patients](#browsepatients) | 25. [Modify geolocation](#mgl)  |
+|6. [Assignment of Patient](#assignmentpatient) | 26. [Delete a Geolocation](#dgl)  |
+|7. [Delete a User](#deleteuser) | 27. [View a Body location](#vbl)  |
+|8. [Unassign a Patient](#unassignpatient) | 28. [Modify a Body location](#mbl)  |
+|9. [Browse Problems](#browseproblems) | 29. [Add a Body location](#abl)  |
+|10. [Add a Problem](#addproblem) | 30. [Delete a Body location data](#deletebody) | 
+|11. [View a problem](#viewproblem) | 31. [Search](#search) |
+|12. [Modify Problem](#modifyproblem) | 32. [Notification](#notif) |
+|13. [Delete a Problem](#deleteproblem) | 33. [Show Slideshows Photos For A Problem](#ssp) |
+|14. [Browse Records](#browserecords) | 34. [View All Geolocation of All Records in A Problem](#viewgeoprob) |
+|15. [View a Medical Record](#viewmedicalrecord) | 35. [Add Notification Alarm](#ana) |
+|16. [Create or Add Medical Record](#addmedicalrecord) | 36. [Delete Notification](#deletenotification) |
+|17. [Add Comment record](#addcommentrecord) | 37. [Browse Notification Alarms](#bna) |
+|18. [Modify Medical Record](#modifymedicalrecord) | 38. [Modify Notification Alarm](#mna) |
 |19. [Delete a Record](#deleterecord) | |
 
 
@@ -285,7 +285,7 @@
 ***
 
 
-| Use case name: <a name="login"></a> | 20) View a photo <img width=1000/> |
+| Use case name: <a name="viewphoto"></a> | 20) View a Photo <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors: | User (Patient, Provider) |
 | Goal: | Display records’ photos |
@@ -298,7 +298,7 @@
 	
 ***
 
-| Use case name: <a name="login"></a> | 21) Delete a record’s photos <img width=1000/> |
+| Use case name: <a name="derp"></a> | 21) Delete a record’s photos <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors:|  User (Patient) |
 | Goal: | Delete a record’s photos |
@@ -311,7 +311,7 @@
 
 ***
 
-| Use case name: <a name="login"></a> | 22) Add a record’s photo <img width=1000/> |
+| Use case name: <a name="arp"></a> | 22) Add a record’s photo <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors: | Patient |
 | Goal: | Add record’s photo |
@@ -323,7 +323,7 @@
 | Exception| 1 Patient added more than 10 photos / Patient added a photo > 65536 bytes<br>1.1 If Patient added more than 10 photos -> System raises “Too many photos for a record” error; <br> If Patient added a photo > 65536 bytes -> System raises “Size of photo is too big” error <br> 1.2 Returns to 1 | 
 ***
 
-| Use case name: <a name="login"></a> | 23) View geolocation <img width=1000/> |
+| Use case name: <a name="vgl"></a> | 23) View geolocation <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors: | User(Patient, Provider) |
 | Goal: | view on a map location of a specific record |
@@ -336,7 +336,7 @@
 
 ***
 
-| Use case name: <a name="login"></a> | 24) Add geolocation <img width=1000/> |
+| Use case name: <a name="agl"></a> | 24) Add geolocation <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors: | User(Patient) |
 | Goal: | add a map location to a specific record |
@@ -348,7 +348,7 @@
 
 ***
  
-| Use case name: <a name="login"></a> | 25) Modify geolocation <img width=1000/> |
+| Use case name: <a name="mgl"></a> | 25) Modify geolocation <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors: | Patient |
 | Goal: | modify a map location to a specific record |
@@ -360,7 +360,7 @@
 
 ***
 
-| Use case name: <a name="login"></a> |26) Delete a Geolocation <img width=1000/>|
+| Use case name: <a name="dgl"></a> |26) Delete a Geolocation <img width=1000/>|
 | --------------| :----------------|
 | Participating Actors:| User (Patient) |
 | Goal:| Delete a specific geolocation of a record on database|
@@ -372,7 +372,7 @@
 | Basic flow| 1. System removes specific record’s specific geolocation from database.Updated the record's view. |
 ***
 
-| Use case name: <a name="login"></a> | 27) View a Body location <img width=1000/>|
+| Use case name: <a name="vbl"></a> | 27) View a Body location <img width=1000/>|
 | --------------| :----------------|
 | Participating Actors: |User (Patient, Provider)|
 | Goal: |Display body location data for a specific record|
@@ -383,7 +383,7 @@
 | Basic flow | 1. System displays body location data <br> 2. User indicates they have finished interacting with body locations <br> 3. System returns User to "View a record" | 
 ***
 
-| Use case name: <a name="login"></a> | 28) Modify a Body location <img width=1000/> |
+| Use case name: <a name="mbl"></a> | 28) Modify a Body location <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors:| Patient |
 | Goal:| Modify a record’s body location data  for a specific record |
@@ -394,7 +394,7 @@
 | Basic flow  | 1. Patient modifies body location data and hits save <br> 2. System saves modified body location data for a specific record into database and returns Patient to "Modify a Record". Updates the record's view. | 
 ***
 
-| Use case name: <a name="login"></a> | 29) Add a Body location <img width=1000/> |
+| Use case name: <a name="abl"></a> | 29) Add a Body location <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors: | Patient |
 | Goal: | Add a record’s body location data  for a specific record |
@@ -406,7 +406,7 @@
 | Exceptions | 1. Patient did not input 2 or more body location pictures <br> 1.1 System raises error “Body location data should have at least 2 body location pictures”, go to 1 <br><br> 1. Patient did not input front and back body location photos <br> 1.1  System raises error “Body location data should have at least front and back pictures”, go to 1 | 
 ***
 
-| Use case name: | 30) Delete a Body location data <img width=1000/> |
+| Use case name: <a name="deletebody"></a>  | 30) Delete a Body location data <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors: | User (Patient) |
 | Goal: | Delete a specific body location data for a specific record |
@@ -419,7 +419,7 @@
 
 ***
 
-| Use case name: <a name="login"></a> | 31) Search <img width=1000/> |
+| Use case name: <a name="search"></a> | 31) Search <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors: | User (Patient, Provider) |
 | Goal: | Queries all relevant problems and records that match search terms |
@@ -431,7 +431,7 @@
 | Exception | 1 User’s inputs does not match any problems or records <br> 1.1 System raises “no results” | 
 ***	 
 
-| Use case name: <a name="login"></a> | 32) Notification <img width=1000/> |
+| Use case name: <a name="notif"></a> | 32) Notification <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors: | Patient |
 | Goal: | notifies Patient to create a new record  |
@@ -443,7 +443,7 @@
 ***
 
 
-| Use case name: <a name="login"></a> | 33) Show slideshows photos for a problem <img width=1000/> |
+| Use case name: <a name="ssp"></a> | 33) Show Slideshows Photos For A Problem <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors: | User (Patient, Provider) |
 | Goal: | Displays all photos for a problem |
@@ -456,7 +456,7 @@
 
 ***
 
-| Use case name: <a name="login"></a> | 34) View all geolocation of all records in a problem <img width=1000/> |
+| Use case name: <a name="viewgeoprob"></a> | 34) View All Geolocation of All Records in A Problem <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors: | User(Patient, Provider) |
 | Goal: | view on a map locations of all records associated with a problem |
@@ -468,7 +468,7 @@
 | Exception |1. No geolocation to display <br> 1.1 System displays "No Geolocation Set" <br> 1.2 Go to 4. |
 ***
 
-| Use case name: <a name="login"></a> | 35) Add Notification Alarm <img width=1000/> |
+| Use case name: <a name="ana"></a> | 35) Add Notification Alarm <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors: | Patient |
 | Goal: | Patient set up a notification alarm. |
@@ -479,7 +479,7 @@
 | Basic flow | 1. System opens alarm clock and prompts Patient to enter time. <br> 2. Patient sets time and recurrence of notification. <br> 3. System adds notification to database, updates and displays "Browse Notifications Alarms."  |
 ***
 
-| Use case name: <a name="login"></a> | 36) Delete Notification <img width=1000/> |
+| Use case name: <a name="deletenotification"></a> | 36) Delete Notification <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors: | Patient |
 | Goal: | Patient deletes a notification alarm. |
@@ -490,7 +490,7 @@
 | Basic flow | 1. Patient selects alarm to be deleted. <br> 2. System deletes alarm, updates database and "Browse Notification Alarms" view.|
 ***
 
-| Use case name: <a name="login"></a> | 37) Browse Notification Alarms <img width=1000/> |
+| Use case name: <a name="bna"></a> | 37) Browse Notification Alarms <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors: | Patient | 
 | Goal: | Patient browses notification alarms for a problem |
@@ -503,7 +503,7 @@
 
 ***
 
-| Use case name: <a name="login"></a> | 38) Modify Notification Alarm <img width=1000/> |
+| Use case name: <a name="mna"></a> | 38) Modify Notification Alarm <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors: | Patient  |
 | Goal: | Patient modifies a notification alarm. |
