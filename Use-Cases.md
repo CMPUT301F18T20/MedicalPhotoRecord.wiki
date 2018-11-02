@@ -1,6 +1,28 @@
 
 # Table of contents
-1. [Login](#Login)
+
+|0.[Login](#login) | 20. [Login](#Login)  |
+|:-------------------|:-------|
+|1. [Log Out](#logout) | 21. [Login](#Login)  |
+|2. [Create A User](#createuser) | 22. [Login](#Login)  |
+|3. [View User Info](#viewuser) | 23. [Login](#Login)  |
+|4. [Modify User Info](#modifyuserinfo) | 24. [Login](#Login)  |
+|5. [Browse Patients](#browsepatients) | 25. [Login](#Login)  |
+|6. [Assignment of Patient](#assignmentpatient) | 26. [Login](#Login)  |
+|7. [Delete a User](#deleteuser) | 27. [Login](#Login)  |
+|8. [Unassign a Patient](#unassignpatient) | 28. [Login](#Login)  |
+|9. [Browse Problems](#browseproblems) | 29. [Login](#Login)  |
+|10. [Add a Problem](#addproblem) | 30. [Login](#Login) | 
+|11. [View a problem](#viewproblem) | 31. [Login](#Login) |
+|12. [Modify Problem](#modifyproblem) | 32. [Login](#Login) |
+|13. [Delete a Problem](#deleteproblem) | 33. [Login](#Login) |
+|14. [Browse Records](#browserecords) | 34. [Login](#Login) |
+|15. [View a Medical Record](#viewmedicalrecord) | 35. [Login](#Login) |
+|16. [Create or Add Medical Record](#addmedicalrecord) | 36. [Login](#Login) |
+|17. [Add Comment record](#addcommentrecord) | 37. [Login](#Login) |
+|18. [Modify Medical Record](#modifymedicalrecord) | 38. [Login](#Login) |
+|19. [Delete a Record](#deleterecord) | |
+
 
 | Use case name: <a name="login"></a> | 0) Login <img width=1000/> |
 | ------------- | :----------------------------------------------------------------------------------------------|
@@ -16,7 +38,7 @@
 
 ***
 
-| Use case name: | 1) Log out <img width=1000/>|
+| Use case name: <a name="logout"></a>| 1) Log out <img width=1000/>|
 | ------------- | :----------------------------------------------------------------------------------------------|
 | Participating Actors: | User (Patient/Provider) |
 | Goal: | Log out of a User's own profile |
@@ -28,7 +50,7 @@
 
 ***
 
-| Use case name:| 2) Create a User <img width=1000/> |
+| Use case name: <a name="createuser"></a>| 2) Create a User <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors: | User database, User (Patient/Provider)|
 | Goal: | Create a User profile |
@@ -42,7 +64,7 @@
 ***
 
 
-| Use case name: | 3) View User info <img width=1000/> |
+| Use case name: <a name="viewuser"></a> | 3) View User info <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors: | User database, User (Patient/Provider) |
 | Goal: | View a User profile |
@@ -55,7 +77,7 @@
 
 ***
 
-| Use case name: | 4) Modify User info <img width=1000/>
+| Use case name: <a name="modifyuserinfo"></a> | 4) Modify User info <img width=1000/>
 | --------------| :----------------|
 | Participating Actors: | User database, User (Patient/Provider) |
 | Goal: | User’s profile is modified as they wish |
@@ -69,7 +91,7 @@
 
 ***
 
-| Use case name:  | 5) Browse Patients <img width=1000/> |
+| Use case name:  <a name="browsepatients"></a> | 5) Browse Patients <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors:  |Provider |
 | Goal: See all | Patients for a specific Provider (can filter results) |
@@ -81,7 +103,7 @@
 | Exception | 1. No Patients assigned to Provider <br> 1.1 List view displays "No Patients assigned" <br> 1.2 Go to 2. <br><br>1 User adds query filter to narrow the search results <br> 1.1 System updates display to match filter requirements <br> 1.2 Go to 2. <br><br>1 User adds query filter and now no results match <br> 1.1 System updates display to say "No results match query" <br> 1.2 Go to 2. | 
 *** 
 
-| Use case name: | 6) Assignment of Patient <img width=1000/> |
+| Use case name: <a name="assignmentpatient"></a> | 6) Assignment of Patient <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors: | Provider |
 | Goal: | assigning Patient to a Provider |
@@ -93,7 +115,7 @@
 | Exception | 2. UserID does not exist or is not a Patient <br> 2.1 System prompts Provider that they have entered an improper UserID <br> 2.2 System does not clear the entered UserID as the Provider may have made a simple mistake they may want to correct. <br>2.3 Return to 1 |
 ***
 
-| Use case name: | 7) Delete a User <img width=1000/> |
+| Use case name: <a name="deleteuser"></a> | 7) Delete a User <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors: | User (Patient, Provider) |
 | Goal: | Delete a User and all their related data (problems, records, contact information and UserID) |
@@ -107,7 +129,7 @@
 
 ***
 
-| Use case name: | 8) Unassign a Patient <img width=1000/> |
+| Use case name: <a name="unassignpatient"></a> | 8) Unassign a Patient <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors: | Provider |
 | Goal:  | Provider removes a Patient from their list of Patients |
@@ -119,7 +141,7 @@
 | Basic flow | 1. Provider selects Patient to unassign <br> 2. System remove Patient from Provider’s list of Patients in the database and list of Patients in “Browse Patients” is updated.  Provider is returned to "Browse Patients" use case. |
 ***
 
-|Use case name: | 9) Browse Problems <img width=1000/> |
+|Use case name: <a name="browseproblems"></a> | 9) Browse Problems <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors: | User (Patient, Provider) |
 | Goal: | See all problems of a Patient (with filters available) |
@@ -131,7 +153,7 @@
 | Exception | 1. UserID has no problems associated. <br> 1.1 System Displays "No problems found" in list view. <br> 1.2 Go to 2 <br><br> 1 User adds query filter to narrow the search results <br> 1.1 System updates display to match filter requirements<br> 1.2 go to 2. <br><br> 1 User adds query filter and now no results match <br> 1.1 System updates display to say "No results match query" <br> 1.2 Go to 2. | 
 ***
 
-| Use case name:  | 10) Add a Problem <img width=1000/> |
+| Use case name:  <a name="addproblem"></a> | 10) Add a Problem <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors: | Patient |
 | Goal: | Create a problem |
@@ -145,7 +167,7 @@
 
 ***
 
-| Use case name:| 11) View a problem <img width=1000/> |
+| Use case name: <a name="viewproblem"></a> | 11) View a problem <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors: | User (Patient, Provider) |
 | Goal: | Displays all details about 1 problem |
@@ -155,7 +177,7 @@
 | Basic flow | 1. User clicks on a problem list item from list view <br> 2. System displays problem details (title, date, description, number of records) and its records <br> 3. User can interact with records to go to use case “View a Medical Record”.  <br> If they are a Patient, they can also trigger use cases “Modifying Medical Record” or "Delete Medical Record". |
 ***
 
-| Use case name: | 12) Modify Problem <img width=1000/> |
+| Use case name: <a name="modifyproblem"></a> | 12) Modify Problem <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors: | Patient |
 | Goal: | changes details of a problem |
@@ -169,7 +191,7 @@
 
 ***
 
-| Use case name: | 13) Delete a Problem <img width=1000/> |
+| Use case name: <a name="deleteproblem"></a> | 13) Delete a Problem <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors: | Patient |
 | Goal: | Delete a problem of Patient |
@@ -181,7 +203,7 @@
 
 ***
 
-| Use case name: | 14) Browse Records <img width=1000/> |
+| Use case name: <a name="browserecords"></a> | 14) Browse Records <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors: | User (Patient, Provider) |
 | Goal:  | See all records associated with a problem of a Patient |
@@ -193,7 +215,7 @@
 
 ***
 
-| Use case name: | 15) View a Medical Record <img width=1000/> | 
+| Use case name: <a name="viewmedicalrecord"></a> | 15) View a Medical Record <img width=1000/> | 
 | --------------| :----------------|
 | Participating Actors: | User (Patient, Provider) |
 | Goal: | Displays all details about 1 record |
@@ -205,7 +227,7 @@
 
 ***
 
-| Use case name: | 16) Create or Add Medical Record <img width=1000/> |
+| Use case name: <a name="addmedicalrecord"></a> | 16) Create or Add Medical Record <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors: | Patient 
 | Goal:  | create a medical record and add it to a specific problem |
@@ -221,7 +243,7 @@
 ***
 
 
-| Use case name: | 17) Add Comment record <img width=1000/> |
+| Use case name: <a name="addcommentrecord"></a> | 17) Add Comment record <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors: | Provider |
 | Goal: | creates a medical record with only comment and add it to a problem |
@@ -234,7 +256,7 @@
 ***
 
 
-| Use case name: | 18) Modify Medical Record <img width=1000/> |
+| Use case name: <a name="modifymedicalrecord"></a> | 18) Modify Medical Record <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors: | Patient |
 | Goal: | changes details of a record |
@@ -249,7 +271,7 @@
 ***
 
 
-| Use case name: | 19) Delete a Record <img width=1000/> |
+| Use case name: <a name="deleterecord"></a> | 19) Delete a Record <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors: | Patient |
 | Goal: | Delete a specific record on database|
@@ -263,7 +285,7 @@
 ***
 
 
-| Use case name: | 20) View a photo <img width=1000/> |
+| Use case name: <a name="login"></a> | 20) View a photo <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors: | User (Patient, Provider) |
 | Goal: | Display records’ photos |
@@ -276,7 +298,7 @@
 	
 ***
 
-| Use case name: | 21) Delete a record’s photos <img width=1000/> |
+| Use case name: <a name="login"></a> | 21) Delete a record’s photos <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors:|  User (Patient) |
 | Goal: | Delete a record’s photos |
@@ -289,7 +311,7 @@
 
 ***
 
-| Use case name: | 22) Add a record’s photo <img width=1000/> |
+| Use case name: <a name="login"></a> | 22) Add a record’s photo <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors: | Patient |
 | Goal: | Add record’s photo |
@@ -301,7 +323,7 @@
 | Exception| 1 Patient added more than 10 photos / Patient added a photo > 65536 bytes<br>1.1 If Patient added more than 10 photos -> System raises “Too many photos for a record” error; <br> If Patient added a photo > 65536 bytes -> System raises “Size of photo is too big” error <br> 1.2 Returns to 1 | 
 ***
 
-| Use case name: | 23) View geolocation <img width=1000/> |
+| Use case name: <a name="login"></a> | 23) View geolocation <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors: | User(Patient, Provider) |
 | Goal: | view on a map location of a specific record |
@@ -314,7 +336,7 @@
 
 ***
 
-| Use case name: | 24) Add geolocation <img width=1000/> |
+| Use case name: <a name="login"></a> | 24) Add geolocation <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors: | User(Patient) |
 | Goal: | add a map location to a specific record |
@@ -326,7 +348,7 @@
 
 ***
  
-| Use case name: | 25) Modify geolocation <img width=1000/> |
+| Use case name: <a name="login"></a> | 25) Modify geolocation <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors: | Patient |
 | Goal: | modify a map location to a specific record |
@@ -338,7 +360,7 @@
 
 ***
 
-| Use case name: |26) Delete a Geolocation <img width=1000/>|
+| Use case name: <a name="login"></a> |26) Delete a Geolocation <img width=1000/>|
 | --------------| :----------------|
 | Participating Actors:| User (Patient) |
 | Goal:| Delete a specific geolocation of a record on database|
@@ -350,7 +372,7 @@
 | Basic flow| 1. System removes specific record’s specific geolocation from database.Updated the record's view. |
 ***
 
-| Use case name:| 27) View a Body location <img width=1000/>|
+| Use case name: <a name="login"></a> | 27) View a Body location <img width=1000/>|
 | --------------| :----------------|
 | Participating Actors: |User (Patient, Provider)|
 | Goal: |Display body location data for a specific record|
@@ -361,7 +383,7 @@
 | Basic flow | 1. System displays body location data <br> 2. User indicates they have finished interacting with body locations <br> 3. System returns User to "View a record" | 
 ***
 
-| Use case name: | 28) Modify a Body location <img width=1000/> |
+| Use case name: <a name="login"></a> | 28) Modify a Body location <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors:| Patient |
 | Goal:| Modify a record’s body location data  for a specific record |
@@ -372,7 +394,7 @@
 | Basic flow  | 1. Patient modifies body location data and hits save <br> 2. System saves modified body location data for a specific record into database and returns Patient to "Modify a Record". Updates the record's view. | 
 ***
 
-| Use case name: | 29) Add a Body location <img width=1000/> |
+| Use case name: <a name="login"></a> | 29) Add a Body location <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors: | Patient |
 | Goal: | Add a record’s body location data  for a specific record |
@@ -397,7 +419,7 @@
 
 ***
 
-| Use case name: | 31) Search <img width=1000/> |
+| Use case name: <a name="login"></a> | 31) Search <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors: | User (Patient, Provider) |
 | Goal: | Queries all relevant problems and records that match search terms |
@@ -409,7 +431,7 @@
 | Exception | 1 User’s inputs does not match any problems or records <br> 1.1 System raises “no results” | 
 ***	 
 
-| Use case name: | 32) Notification <img width=1000/> |
+| Use case name: <a name="login"></a> | 32) Notification <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors: | Patient |
 | Goal: | notifies Patient to create a new record  |
@@ -421,7 +443,7 @@
 ***
 
 
-| Use case name: | 33) Show slideshows photos for a problem <img width=1000/> |
+| Use case name: <a name="login"></a> | 33) Show slideshows photos for a problem <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors: | User (Patient, Provider) |
 | Goal: | Displays all photos for a problem |
@@ -434,7 +456,7 @@
 
 ***
 
-| Use case name: | 34) View all geolocation of all records in a problem <img width=1000/> |
+| Use case name: <a name="login"></a> | 34) View all geolocation of all records in a problem <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors: | User(Patient, Provider) |
 | Goal: | view on a map locations of all records associated with a problem |
@@ -446,7 +468,7 @@
 | Exception |1. No geolocation to display <br> 1.1 System displays "No Geolocation Set" <br> 1.2 Go to 4. |
 ***
 
-| Use case name: | 35) Add Notification Alarm <img width=1000/> |
+| Use case name: <a name="login"></a> | 35) Add Notification Alarm <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors: | Patient |
 | Goal: | Patient set up a notification alarm. |
@@ -457,7 +479,7 @@
 | Basic flow | 1. System opens alarm clock and prompts Patient to enter time. <br> 2. Patient sets time and recurrence of notification. <br> 3. System adds notification to database, updates and displays "Browse Notifications Alarms."  |
 ***
 
-| Use case name: | 36) Delete Notification <img width=1000/> |
+| Use case name: <a name="login"></a> | 36) Delete Notification <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors: | Patient |
 | Goal: | Patient deletes a notification alarm. |
@@ -468,7 +490,7 @@
 | Basic flow | 1. Patient selects alarm to be deleted. <br> 2. System deletes alarm, updates database and "Browse Notification Alarms" view.|
 ***
 
-| Use case name: | 37) Browse Notification Alarms <img width=1000/> |
+| Use case name: <a name="login"></a> | 37) Browse Notification Alarms <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors: | Patient | 
 | Goal: | Patient browses notification alarms for a problem |
@@ -481,7 +503,7 @@
 
 ***
 
-| Use case name: | 38) Modify Notification Alarm <img width=1000/> |
+| Use case name: <a name="login"></a> | 38) Modify Notification Alarm <img width=1000/> |
 | --------------| :----------------|
 | Participating Actors: | Patient  |
 | Goal: | Patient modifies a notification alarm. |
