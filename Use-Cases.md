@@ -64,18 +64,8 @@
 | Postcondition:  |User profile edited |
 | Constraints:  | UserID >= 8 numeric characters, UserID has to be unique |
 | Related Artifacts: | US 03.02.01| 
-#### Basic flow
-	1. System displays profile information
-	2. User can choose to edit profile information (UserID,  email, phone number).  They hit save when finished.
-	3. System pushes changes to database and returns User to previous screen
-#### Exception
-	2 User enters less than 8 numeric characters or at least one character is non numeric.
-	2.1 System notifies User that UserID must be numeric and at least 8 characters
-	2.2 go to 2
-
-	2 User enters a UserID that's already in use
-	2.1 System notifies the User that the UserID is already in use
-	2.2 go to 2
+| Basic flow | 1. System displays profile information <br> 2. User can choose to edit profile information (UserID,  email, phone number).  They hit save when finished. <br> 3. System pushes changes to database and returns User to previous screen | 
+| Exception | 2 User enters less than 8 numeric characters or at least one character is non numeric. <br> 2.1 System notifies User that UserID must be numeric and at least 8 characters <br> 2.2 go to 2<br><br>2 User enters a UserID that's already in use <br> 2.1 System notifies the User that the UserID is already in use <br> 2.2 go to 2 |
 
 ***
 
@@ -87,23 +77,9 @@
 | Precondition:  |Provider logged in |
 | Postcondition: | See Patients based on filtering |
 | Related Artifacts: | US 06.01.01 |
-#### Basic flow
-	1. System displays assigned Patients based on filters
-	2. Provider can choose to select a specific Patient -> go to use case “Browse Problems” for that patient.  
-       Could also assign a Patient to themselves -> Go to use case "Assignment of Patient"
-#### Exception
-	1. No Patients assigned to Provider
-	1.1 List view displays "No Patients assigned"
-	1.2 Go to 2.
-
-	1 User adds query filter to narrow the search results
-	1.1 System updates display to match filter requirements
-	1.2 Go to 2.
-
-	1 User adds query filter and now no results match
-	1.1 System updates display to say "No results match query"
-	1.2 Go to 2.
-***
+| Basic flow | 1. System displays assigned Patients based on filters<br> 2. Provider can choose to select a specific Patient -> go to use case “Browse Problems” for that patient. Could also assign a Patient to themselves -> Go to use case "Assignment of Patient" | 
+| Exception | 1. No Patients assigned to Provider <br> 1.1 List view displays "No Patients assigned" <br> 1.2 Go to 2. <br><br>1 User adds query filter to narrow the search results <br> 1.1 System updates display to match filter requirements <br> 1.2 Go to 2. <br><br>1 User adds query filter and now no results match <br> 1.1 System updates display to say "No results match query" <br> 1.2 Go to 2. | 
+*** 
 
 | Use case name: | 6) Assignment of Patient <img width=1000/> |
 | --------------| :----------------|
@@ -113,15 +89,8 @@
 | Precondition: | Logged in as Provider, Patient exists |
 | Postcondition:  |Patient assigned to Provider |
 | Related Artifacts:  |US 07.01.01 |
-#### Basic flow
-	1. Provider enters Patient’s UserID they want to assign to themselves
-	2. System checks if Patient exists, if succeed, add to Provider’s roster.  Pushes changes to database. 
-       List of Patients in “Browse Patients” is updated accordingly. Provider is returned to "Browse Patients".
-#### Exception
-	2. UserID does not exist or is not a Patient
-	2.1 System prompts Provider that they have entered an improper UserID
-	2.2 System does not clear the entered UserID as the Provider may have made a simple mistake they may want to correct.
-	2.3 Return to 1
+| Basic flow | 1. Provider enters Patient’s UserID they want to assign to themselves <br> 2. System checks if Patient exists, if succeed, add to Provider’s roster.  Pushes changes to database. List of Patients in “Browse Patients” is updated accordingly. Provider is returned to "Browse Patients". |
+| Exception | 2. UserID does not exist or is not a Patient <br> 2.1 System prompts Provider that they have entered an improper UserID <br> 2.2 System does not clear the entered UserID as the Provider may have made a simple mistake they may want to correct. <br>2.3 Return to 1 |
 ***
 
 | Use case name: | 7) Delete a User <img width=1000/> |
@@ -134,10 +103,7 @@
 | Related Artifacts: | US 03.01.01, US 03.01.02, US 03.01.03 |
 | Notes: | If the user is a Patient their problems, records, contact information and UserID are removed and they are forcibly unassigned from all providers, if user is a Provider then their contact info and UserID are removed (their UserID is invalidated and unavailable for reassignment).  All of their patients are unassigned from them as well. Their comment records remain in the system for posterity. |
 | Note: | Delete function is on the provider story board but will be implemented for patient as well.  |
-#### Basic flow
-	1. User clicks button to delete their profile
-	2. System removes all User’s data from database and logs the User out
-	3. User is shown Login/Signup screen
+| Basic flow | 1. User clicks button to delete their profile <br> 2. System removes all User’s data from database and logs the User out <br> 3. User is shown Login/Signup screen | 
 
 ***
 
@@ -150,10 +116,7 @@
 | Postcondition: | Patient is removed from the Provider’s list of Patients in the database |
 | Related Artifacts: |  US 07.01.01 |
 | Notes: | Does not appear in storyboard but will be implemented in the future. |
-#### Basic flow
-	1. Provider selects Patient to unassign
-	2. System remove Patient from Provider’s list of Patients in the database and 
-       list of Patients in “Browse Patients” is updated.  Provider is returned to "Browse Patients" use case.
+| Basic flow | 1. Provider selects Patient to unassign <br> 2. System remove Patient from Provider’s list of Patients in the database and list of Patients in “Browse Patients” is updated.  Provider is returned to "Browse Patients" use case. |
 ***
 
 |Use case name: | 9) Browse Problems <img width=1000/> |
@@ -164,23 +127,8 @@
 | Precondition: | User logged in |
 | Postcondition: | See all problems (with filters) of a Patient |
 | Related Artifacts: | US 01.02.01,US 07.01.02 |
-#### Basic flow
-	1. System displays all problems related to a UserID (Patient UserID) based on filtering
-	2. User can choose to select a problem -> go to use case “View a problem”.  
-       If User is Patient, they can additionally add a new problem -> "Add a problem", 
-       delete a problem -> "Delete a problem", or edit a problem -> "Modify a problem"
-#### Exception
-	1. UserID has no problems associated.
-	1.1 System Displays "No problems found" in list view.
-	1.2 Go to 2
-
-	1 User adds query filter to narrow the search results
-	1.1 System updates display to match filter requirements
-	1.2 go to 2.
-
-	1 User adds query filter and now no results match
-	1.1 System updates display to say "No results match query"
-	1.2 Go to 2.
+| Basic flow | 1. System displays all problems related to a UserID (Patient UserID) based on filtering <br> 2. User can choose to select a problem -> go to use case “View a problem”. <br> If User is Patient, they can additionally add a new problem -> "Add a problem", delete a problem -> "Delete a problem", or edit a problem -> "Modify a problem" |
+| Exception | 1. UserID has no problems associated. <br> 1.1 System Displays "No problems found" in list view. <br> 1.2 Go to 2 <br><br> 1 User adds query filter to narrow the search results <br> 1.1 System updates display to match filter requirements<br> 1.2 go to 2. <br><br> 1 User adds query filter and now no results match <br> 1.1 System updates display to say "No results match query" <br> 1.2 Go to 2. | 
 ***
 
 | Use case name:  | 10) Add a Problem <img width=1000/> |
@@ -192,16 +140,8 @@
 | Postcondition: | Problem created |
 | Constraints: | title < 30 chars; description < 300 chars |
 | Related Artifacts:  | US 01.01.01, US 01.01.02, US 01.01.03 |
-#### Basic flow
-	1. Patient clicks button to create new problem
-	2. System loads view for creating a problem with fields for title and description
-	3. Patient inputs title, description
-	4. System generates date, saves problem and its details into database and goes back to “Browse Problems”. 
-       Updates the listview in the "Brows Problems" view.
-#### Exception
-	3 Patient’s inputs violate a constraint
-	3.1 System rejects inputs and informs User as to what constraint was violated.
-	3.2 Go to 3
+| Basic flow | 1. Patient clicks button to create new problem <br> 2. System loads view for creating a problem with fields for title and description <br> 3. Patient inputs title, description <br> 4. System generates date, saves problem and its details into database and goes back to “Browse Problems” <br> Updates the listview in the "Brows Problems" view.|
+| Exception | 3 Patient’s inputs violate a constraint <br> 3.1 System rejects inputs and informs User as to what constraint was violated. <br> 3.2 Go to 3 |
 
 ***
 
@@ -212,11 +152,7 @@
 | Trigger: | User indicates they want to view a problem |
 | Precondition:  | User logged in, User specifies specific problem |
 | Postcondition: | Show details about problem and list of record |
-#### Basic flow
-	1. User clicks on a problem list item from list view
-	2. System displays problem details (title, date, description, number of records) and its records
-	3. User can interact with records to go to use case “View a Medical Record”.  
-       If they are a Patient, they can also trigger use cases “Modifying Medical Record” or "Delete Medical Record".
+| Basic flow | 1. User clicks on a problem list item from list view <br> 2. System displays problem details (title, date, description, number of records) and its records <br> 3. User can interact with records to go to use case “View a Medical Record”.  <br> If they are a Patient, they can also trigger use cases “Modifying Medical Record” or "Delete Medical Record". |
 ***
 
 | Use case name: | 12) Modify Problem <img width=1000/> |
@@ -228,14 +164,8 @@
 | Postcondition: | Problem modified |
 | Constraints: | title < 30 chars; description < 300 chars |
 | Related Artifacts: | US 01.03.01, US 08.01.01 |
-#### Basic flow
-	1. Patient edits title, date, description and hits save.
-	2. System saves changed problem and its details into database.  Returns Patient to "Browse Problems".
-       Updates the listview in the "Browse Problems" view.
-#### Exception
-	1 Patient inputs violate constraint 
-	1.1 System rejects inputs with descriptive message about the violated constraint
-	1.2 Go to 1 
+| Basic flow | 1. Patient edits title, date, description and hits save.<br> 2. System saves changed problem and its details into database.  Returns Patient to "Browse Problems". <br> Updates the listview in the "Browse Problems" view. |
+| Exception | 1 Patient inputs violate constraint <br> 1.1 System rejects inputs with descriptive message about the violated constraint <br> 1.2 Go to 1 |
 
 ***
 
@@ -247,14 +177,7 @@
 | Precondition: | Patient logged in, problem exists |
 | Postcondition: | Problem and its related records are deleted from Patient's profile |
 |  Related Artifacts:| US 01.04.01 |
-#### Basic flow
-	1. Patient long clicks a problem to be deleted
-	2. An edit and a delete button appears on the record list item.
-	3. Patient clicks delete button.
-	4. A popup confirmation dialog box opens.
-	5. Patient clicks yes
-	6. System deletes the problem and its related records from Patient profile in the database.  
-       Problem list activity is updated.  Patient is returned to "Browse Problems"
+| Basic flow | 1. Patient long clicks a problem to be deleted <br> 2. An edit and a delete button appears on the record list item. <br> 3. Patient clicks delete button. <br> 4. A popup confirmation dialog box opens. <br> 5. Patient clicks yes <br> 6. System deletes the problem and its related records from Patient profile in the database. <br> Problem list activity is updated.  Patient is returned to "Browse Problems" | 
 
 ***
 
@@ -266,10 +189,7 @@
 | Precondition: |  User logged in, selected a problem |
 | Postcondition: |  See all records related  to a specific problem of a specific Patient |
 |  Related Artifacts: | US 02.01.01 |
-
-#### Basic flow
-	1. System displays all records related to a specific problem of a specific Patient
-	2. User can choose to select a specific record -> go to use cases “View a Medical Record”
+| Basic flow | 1. System displays all records related to a specific problem of a specific Patient <br> 2. User can choose to select a specific record -> go to use cases “View a Medical Record” | 
 
 ***
 
@@ -281,10 +201,7 @@
 | Precondition: | User logged in, record exists |
 | Postcondition: | Show details about record|
 | Related Artifacts: | US 02.03.01,US 02.04.01,US 02.05.01,US 02.06.01, US 02.07.01, US 02.08.01, US 11.04.01, US 10.02.01, US 09.02.01 | 
-#### Basic flow
-	1. System displays record (title, comment, date, description, geolocation, body photos, photos)
-	2. User can choose to open map("View Geolocation") or display photo("View a Photo") . 
-	3. System display map or photo according to User’s choice
+| Basic flow | 1. System displays record (title, comment, date, description, geolocation, body photos, photos) <br> 2. User can choose to open map("View Geolocation") or display photo("View a Photo") .  <br> 3. System display map or photo according to User’s choice |
 
 ***
 
@@ -298,14 +215,8 @@
 | Constraints: | number of photos, size of photo <  65536 bytes, number of body photos >= 2 | 
 | Related Artifacts: | US 01.05.01, US 02.02.01, US 02.03.01,US 02.04.01,US 02.05.01,US 02.06.01, US 02.08.01, US 08.01.01, US 09.01.01, US 09.01.02, US 09.03.01, US 11.01.01, US 11.02.01, US 11.03.01 |
 | Notes: | offline add  Open Issues|
-#### Basic flow
-	1. Patient inputs geolocation, title, comment, body photos, photos
-	2. System generates date, saves record and its details into database and returns user to "Browse Records".
-       Updates the listview in the "Browse Records" view.
-#### Exception
-	1 Patient’s inputs violate constraint 
-	1.1 System rejects inputs and notifies User as to which constraints were violated.
-	1.2 Go to 1 
+| Basic flow | 1. Patient inputs geolocation, title, comment, body photos, photos <br> 2. System generates date, saves record and its details into database and returns user to "Browse Records". <br> Updates the listview in the "Browse Records" view. | 
+| Exception | 1 Patient’s inputs violate constraint  <br> 1.1 System rejects inputs and notifies User as to which constraints were violated. <br> 1.2 Go to 1  | 
 
 ***
 
@@ -318,10 +229,7 @@
 | Precondition: | Provider logged in, know what they want to put in the medical record, problem exists, record exists  |
 | Postcondition: | Comment Record created |
 | Related Artifacts: | US 07.01.03, US 02.07.01 |
-#### Basic flow
-	1. Provider inputs comment
-	2. System generates date, saves record, its comment to a specific problem into database.  
-       Returns to "Browse Records"
+| Basic flow | 1. Provider inputs comment <br> 2. System generates date, saves record, its comment to a specific problem into database.  <br> Returns to "Browse Records" | 
 
 ***
 
@@ -335,15 +243,8 @@
 | Postcondition: | Record modified |
 | Constraints:| number of photos, size of photo <  65536 bytes, number of body photos >= 2 |
 | Related Artifacts: |US 01.05.01, US 02.02.01, US 02.03.01,US 02.04.01,US 02.05.01,US 02.06.01, US 02.08.01, US 08.01.01, US 09.01.01, US 09.01.02, US 09.03.01, US 11.01.01, US 11.02.01, US 11.03.01 | 
-#### Basic flow
-	1. Patient edits geolocation, title, comment, body photos, photos
-	2. System saves changed record, its details to a specific problem into database and returns 
-       Patient to "Browse Records".
-       Updates the listview in the "Browse Records" view.
-#### Exception
-	1 Patient’s inputs violate constraint 
-	1.1 System rejects inputs 
-	1.2 Go to 1 
+| Basic flow | 1. Patient edits geolocation, title, comment, body photos, photos <br> 2. System saves changed record, its details to a specific problem into database and returns  <br> Patient to "Browse Records". <br> Updates the listview in the "Browse Records" view. | 
+| Exception | 1 Patient’s inputs violate constraint <br> 1.1 System rejects inputs <br> 1.2 Go to 1 |
 
 ***
 
@@ -356,14 +257,7 @@
 | Precondition:| Patient logged in, know what they want to put in the medical record, problem exists, record exists |
 | Postcondition:| Record deleted from database|
 | Related Artifacts: |US 02.02.01|
-#### Basic flow
-	1. Patient long clicks on record list item to be deleted.
-	2. An edit and a delete button appears on the record list item.
-	3. Patient clicks delete button.
-	4. A popup confirmation dialog box opens.
-	5. Patient clicks yes
-	6. System deletes the record from Patient profile in the database
-	7. Record list activity is updated
+| Basic flow| 1. Patient long clicks on record list item to be deleted. <br> 2. An edit and a delete button appears on the record list item. <br> 3. Patient clicks delete button. <br> 4. A popup confirmation dialog box opens. <br> 5. Patient clicks yes <br> 6. System deletes the record from Patient profile in the database <br> 7. Record list activity is updated | 
 
 
 ***
@@ -377,15 +271,8 @@
 | Precondition: | User logged in, User specifies specific problem, specific record,  record exists |
 | Postcondition: | Show records’ photos |
 | Related Artifacts: | US 02.06.01, US 09.02.01 |
-#### Basic flow
-	1. System displays records’ photos in a slideshow view
-	2. User indicates they have finished interacting with photos
-	3. System returns User to "View a record"
-
-#### Exception
-    1. No photos to display
-    1.1 System displays "No Photos"
-    1.2 Go to 3.
+| Basic flow | 1. System displays records’ photos in a slideshow view <br> 2. User indicates they have finished interacting with photos <br> 3. System returns User to "View a record"|
+| Exception | 1. No photos to display <br> 1.1 System displays "No Photos" <br> 1.2 Go to 3. |
 	
 ***
 
@@ -398,9 +285,7 @@
 | Postcondition: | Record’s photo deleted from database |
 | Related Artifact: | US 09.02.01 |
 | Notes: | Not in the story board but will be implemented in the future. |
-#### Basic flow
-	1. User selects and delete a record’s photo
-	2. System delete the photo from database. Updates record's view.
+| Basic flow | 1. User selects and delete a record’s photo <br> 2. System delete the photo from database. Updates record's view. |
 
 ***
 
@@ -412,15 +297,8 @@
 | Precondition: | Patient logged in, Patient specifies specific problem, specific record,  record exists |
 | Postcondition: | Record’s photo added into database |
 | Related Artifact: | US 02.06.01, US 09.01.01, US 09.01.02, US 09.03.01 |
-#### Basic flow
-	1. Patient adds a record’s photo and hits save
-	2. System add record’s photo into database. Updates record's view.
-
-#### Exception
-	1 Patient added more than 10 photos / Patient added a photo > 65536 bytes
-	1.1 If Patient added more than 10 photos -> System raises “Too many photos for a record” error; 
-        If Patient added a photo > 65536 bytes -> System raises “Size of photo is too big” error 
-	1.2 Returns to 1
+| Basic flow | 1. Patient adds a record’s photo and hits save <br> 2. System add record’s photo into database. Updates record's view.|
+| Exception| 1 Patient added more than 10 photos / Patient added a photo > 65536 bytes<br>1.1 If Patient added more than 10 photos -> System raises “Too many photos for a record” error; <br> If Patient added a photo > 65536 bytes -> System raises “Size of photo is too big” error <br> 1.2 Returns to 1 | 
 ***
 
 | Use case name: | 23) View geolocation <img width=1000/> |
@@ -431,14 +309,8 @@
 | Precondition: | User logged in, User specifies specific problem, specific record,  record exists |
 | Postcondition: | A marker that indicates where the records was recorded is displayed on the map |
 | Related Artifacts: | US 10.02.01 |
-#### Basic flow
-	1. System displays marker of record on map
-	2. User indicates they have finished interacting with map
-	3. System returns User to "View a record"
-#### Exception
-    1. No geolocation to display
-    1.1 System displays "No location set"
-    1.2 Go to 3.
+| Basic flow | 1. System displays marker of record on map <br> 2. User indicates they have finished interacting with map <br> 3. System returns User to "View a record" | 
+| Exception | 1. No geolocation to display <br> 1.1 System displays "No location set" <br> 1.2 Go to 3. |
 
 ***
 
@@ -450,9 +322,7 @@
 | Precondition: | User logged in, User specifies specific problem, specific record,  record exists |
 | Postcondition: | Geolocation for specific record is saved into database |
 | Related Artifacts: | US 10.01.01, US 02.03.01 |
-#### Basic flow
-	1. User inputs map data
-	2. System saves that map data into record and into database
+| Basic flow | 1. User inputs map data <br> 2. System saves that map data into record and into database|
 
 ***
  
@@ -464,9 +334,7 @@
 | Precondition: | Patient logged in, Patient specifies specific problem, specific record, record exists |
 | Postcondition: | Geolocation for specific record is saved into database |
 | Related Artifacts: | US 08.01.01, US 10.01.01 |
-#### Basic flow
-	1. Patient inputs modified map data and hits save
-	2. System saves that modified map data into record and into database and returns Patient to "Modify a Record"
+| Basic flow | 1. Patient inputs modified map data and hits save <br> 2. System saves that modified map data into record and into database and returns Patient to "Modify a Record" |
 
 ***
 
@@ -479,9 +347,7 @@
 | Postcondition:| Geolocation for specific record is deleted from database|
 | Related Artifacts:| US 02.03.01|
 | Notes: |Not included in the storyboard, will be implemented in the future.|
-#### Basic flow
-	1. System removes specific record’s specific geolocation from database.Updated the record's view.
-
+| Basic flow| 1. System removes specific record’s specific geolocation from database.Updated the record's view. |
 ***
 
 | Use case name:| 27) View a Body location <img width=1000/>|
@@ -492,10 +358,7 @@
 | Precondition: |User logged in, User specifies specific problem, specific record,  record exists|
 | Postcondition: |Show  body location data|
 | Related Artifacts: |US 02.04.01,US 11.02.01, US 11.04.01|
-#### Basic flow
-	1. System displays body location data
-	2. User indicates they have finished interacting with body locations
-	3. System returns User to "View a record"
+| Basic flow | 1. System displays body location data <br> 2. User indicates they have finished interacting with body locations <br> 3. System returns User to "View a record" | 
 ***
 
 | Use case name: | 28) Modify a Body location <img width=1000/> |
@@ -567,7 +430,6 @@
 | Postcondition: | Display all photos for that problem in a slide show |
 | Related Artifacts: | US 02.10.01 |
 | Basic flow | 1. System displays all all photos for that problem in a slide show <br> 2. User decides exit out of slideshow. <br> 3. System displays "View a Problem." | 
- 
 | Exception | 1. No photos to display <br> 1.1 System displays "No Photos" <br>1.2 Go to 3 | 
 
 ***
@@ -615,8 +477,8 @@
 | Postcondition: | Notification alarms displayed |
 | Related Artifacts: | US 02.09.01 |
 | Basic flow | 1. System displays notification alarms for problem selected <br>2. Patient is able to add, modify or delete an alarm |
-
 | Exception| 1 No alarm set for problem <br> 1.1 System displays "No alarm set for problem" <br> 1.2 Go to 2 |
+
 ***
 
 | Use case name: | 38) Modify Notification Alarm <img width=1000/> |
