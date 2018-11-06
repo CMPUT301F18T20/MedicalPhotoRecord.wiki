@@ -484,7 +484,7 @@
 | Participating Actors: | Patient |
 | Goal: | Patient deletes a notification alarm. |
 | Trigger: | Patient indicates they want to delete an alarm |
-| Precondition: Patient logged in, Problem selected  |
+| Precondition: | Patient logged in, Problem selected  |
 | Postcondition: | Notification alarm deleted | 
 | Related Artifacts: | US 02.09.01 | 
 | Basic flow | 1. Patient selects alarm to be deleted. <br> 2. System deletes alarm, updates database and "Browse Notification Alarms" view.|
