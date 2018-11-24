@@ -55,9 +55,11 @@ As a patient, I want some method of helping me take consistent photos, so that w
 
 
 
+
 US 02.10.01
 
 As a patient, I need to have a slideshow mode whereby photo records of a problem can be browsed by clicking. So I could "animate” changes to a doctor.
+
 
 
 User Profile
@@ -77,6 +79,25 @@ As a patient, I want to edit the contact information in my profile.
 US 03.03.01
 As a patient or care provider, I want to, whenever a username is shown, be able to retrieve and see its corresponding contact information.
 
+US 03.04.01 *new*
+
+As a patient or care provider, I do not want to have to ever use a password, remember a password, or have to care about a password. If I need security tokens or anything like that it must be hidden from me.
+
+US 03.05.01 *new*
+
+As a patient or care provider, when I use a new device I want to be able to use the same profile.
+
+US 03.06.01 *new*
+
+As a patient, I want to be able to share a very short code, or something visually scannable by a photo camera, with a care provider so they can add my profile.
+
+US 03.07.01 *new*
+
+As a patient, I want to be able to share a very short code, or something visually scannable by a photo camera, with myself so I can enable a new device to browse as me.
+
+
+
+
 Searching
 
 US 04.01.01
@@ -85,7 +106,7 @@ As a patient or care provider, I want to specify a set of keywords, and search f
 US 04.02.01
 As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular Geo-location.
 
-US 04.02.01
+US 04.03.01
 As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular body-location.
 
 Patient Assigned
@@ -99,11 +120,11 @@ US 07.01.01
 
 As a care provider, I want to add patients that I am assigned to.
 
-US 07.01.01
+US 07.01.02
 
 As a care provider, I want to want to browse my patients problems.
 
-US 07.01.01
+US 07.01.03
 
 As a care provider, I want to add comment records to my patients' problems
 
@@ -155,3 +176,35 @@ US 11.04.01
 
 As a patient, when I view a body location it should be a clear indicator of a point on a body-location picture.
 
+US 11.05.01 *new*
+
+As a patient, when making a record I want to choose from available body locations to associate with a photo or a record.
+
+US 11.06.01 *new*
+
+As a patient, I should be able to add body location photos.
+
+US 11.07.01 *new*
+
+As a patient, I should be able to remove body location photos.
+
+US 11.08.01 *new*
+
+As a patient, I should be able to label body location photos.
+
+US 11.09.01 *new*
+
+As a patient, I want body-location photos stored locally on my device (and remotely) so that access to them is fast.
+
+Sys-admin
+
+US 12.01.01 *new*
+
+As a sysadmin, I want to use a Free/Libre Open Source Software service-side tool such as Elasticsearch to host this application. No proprietary software for data-hosting.
+
+"Wow" Factor
+Non-trivial, visible requirement(s) of your choice that fit with the app, on approval from your TA. This should be decided for the initial use cases.
+
+An example could be a nice UI for the paper-cut-out-doll view. Another could be dealing with records (that have locations) from a map view.
+
+Another wow factor could be encryption---if you can encrypt photos that are uploaded.
